@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands - Sort & Pagination Addresses and Bulk Actions"
-weight: 4
+weight: 6
 ---
 
 # BO - Catalog - Brands - Sort & Pagination Addresses and Bulk Actions

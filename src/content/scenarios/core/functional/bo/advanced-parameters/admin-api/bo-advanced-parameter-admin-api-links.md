@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameter - Admin API - Links"
-weight: 4
+weight: 2
 ---
 
 # BO - Advanced Parameter - Admin API - Links

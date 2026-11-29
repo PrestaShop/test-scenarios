@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Do a backup"
-weight: 10
+weight: 4
 ---
 
 # Autoupgrade - Web Version - Do a backup

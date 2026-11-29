@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Condition - Case 7 - Carrier selection"
-weight: 10
+weight: 9
 ---
 
 # BO - Cart rules - Condition - Case 7 - Carrier selection

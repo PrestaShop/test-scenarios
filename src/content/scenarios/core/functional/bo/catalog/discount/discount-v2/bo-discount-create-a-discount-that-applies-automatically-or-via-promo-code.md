@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Create a discount that applies automatically or via promo code "
-weight: 16
+weight: 14
 ---
 
 # BO - Discount - Create a discount that applies automatically or via promo code 

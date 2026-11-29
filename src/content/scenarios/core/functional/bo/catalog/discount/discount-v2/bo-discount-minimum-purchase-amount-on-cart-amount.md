@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Minimum purchase amount (On cart amount)"
-weight: 22
+weight: 24
 ---
 
 # BO - Discount - Minimum purchase amount (On cart amount)

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products - Add Standard Product"
-weight: 1
+weight: 5
 ---
 
 # BO - Catalog - Products - Add Standard Product

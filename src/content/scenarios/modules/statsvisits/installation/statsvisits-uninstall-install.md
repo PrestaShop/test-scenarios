@@ -1,6 +1,6 @@
 ---
 title: "statsvisits - Uninstall/Install"
-weight: 3
+weight: 2
 ---
 
 # statsvisits - Uninstall/Install
@@ -9,3 +9,7 @@ weight: 3
 * **Status** : [TEST] IN PROGRESS
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-7478
 
+## Steps
+| Step Description | Expected result |
+| ----- | ----- |
+|  |  |

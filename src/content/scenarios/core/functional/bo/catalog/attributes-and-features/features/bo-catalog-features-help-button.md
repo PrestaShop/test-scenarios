@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Features - Help button"
-weight: 6
+weight: 5
 ---
 
 # BO - Catalog - Features - Help button

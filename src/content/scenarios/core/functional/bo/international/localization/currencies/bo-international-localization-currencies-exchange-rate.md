@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Currencies - Exchange rate"
-weight: 1
+weight: 2
 ---
 
 # BO - International - Localization - Currencies - Exchange rate

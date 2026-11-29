@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Minimum purchase amount (On Free shipping)"
-weight: 20
+weight: 18
 ---
 
 # BO - Discount - Minimum purchase amount (On Free shipping)

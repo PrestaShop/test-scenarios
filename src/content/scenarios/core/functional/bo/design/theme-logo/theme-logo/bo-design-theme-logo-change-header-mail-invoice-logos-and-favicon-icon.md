@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo - Change Header / Mail / Invoice logos and Favicon icon"
-weight: 4
+weight: 5
 ---
 
 # BO - Design - Theme & Logo - Change Header / Mail / Invoice logos and Favicon icon

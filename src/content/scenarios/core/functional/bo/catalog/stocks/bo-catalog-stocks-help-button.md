@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks - Help Button"
-weight: 8
+weight: 5
 ---
 
 # BO - Catalog - Stocks - Help Button

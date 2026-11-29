@@ -1,6 +1,6 @@
 ---
 title: "Reset the search"
-weight: 4
+weight: 14
 ---
 
 # Reset the search

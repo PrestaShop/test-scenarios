@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template - Sub-categories filter"
-weight: 20
+weight: 3
 ---
 
 # Faceted search module - Edit template - Sub-categories filter

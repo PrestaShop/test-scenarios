@@ -1,6 +1,6 @@
 ---
 title: "Enable/Disable notification new order"
-weight: 7
+weight: 2
 ---
 
 # Enable/Disable notification new order

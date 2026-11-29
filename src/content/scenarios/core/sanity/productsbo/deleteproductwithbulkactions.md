@@ -1,6 +1,6 @@
 ---
 title: "DeleteProductWithBulkActions"
-weight: 5
+weight: 3
 ---
 
 # DeleteProductWithBulkActions

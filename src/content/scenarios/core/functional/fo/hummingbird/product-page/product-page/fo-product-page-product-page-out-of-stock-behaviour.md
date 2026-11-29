@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Out of stock behaviour"
-weight: 7
+weight: 6
 ---
 
 # FO - Product page - Product page : Out of stock behaviour

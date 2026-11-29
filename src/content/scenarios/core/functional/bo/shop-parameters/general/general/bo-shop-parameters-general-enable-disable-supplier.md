@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General - Enable / Disable Supplier"
-weight: 7
+weight: 4
 ---
 
 # BO - Shop Parameters - General - Enable / Disable Supplier
