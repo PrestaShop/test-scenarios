@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Disable / Enable desktop and mobile"
-weight: 3
+weight: 10
 ---
 
 # BO - Modules - Disable / Enable desktop and mobile

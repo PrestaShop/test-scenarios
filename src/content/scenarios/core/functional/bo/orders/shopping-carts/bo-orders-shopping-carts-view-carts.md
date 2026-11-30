@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Shopping carts - View carts"
-weight: 2
+weight: 4
 ---
 
 # BO - Orders - Shopping carts - View carts

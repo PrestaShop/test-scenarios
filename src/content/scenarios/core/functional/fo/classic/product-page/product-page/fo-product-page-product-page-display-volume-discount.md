@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Display volume discount"
-weight: 7
+weight: 15
 ---
 
 # FO - Product page - Product page : Display volume discount

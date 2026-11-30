@@ -1,6 +1,6 @@
 ---
 title: "BO - Delete product"
-weight: 18
+weight: 4
 ---
 
 # BO - Delete product

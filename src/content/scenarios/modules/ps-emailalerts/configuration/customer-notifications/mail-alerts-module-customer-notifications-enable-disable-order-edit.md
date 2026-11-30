@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Customer notifications - Enable/Disable order edit"
-weight: 3
+weight: 5
 ---
 
 # Mail alerts module - Customer notifications - Enable/Disable order edit

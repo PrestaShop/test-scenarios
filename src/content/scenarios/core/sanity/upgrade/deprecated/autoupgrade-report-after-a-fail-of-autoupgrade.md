@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Report after a fail of autoupgrade"
-weight: 7
+weight: 12
 ---
 
 # Autoupgrade - Report after a fail of autoupgrade

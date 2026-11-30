@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Enable/disable the vote on a comment"
-weight: 3
+weight: 7
 ---
 
 # productcomments - Enable/disable the vote on a comment

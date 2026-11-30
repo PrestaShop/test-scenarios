@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Team - Employees - Bulk Actions"
-weight: 1
+weight: 5
 ---
 
 # BO - Advanced parameters - Team - Employees - Bulk Actions

@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Information - Case 2 - Create a cart partial use enabled / Disabled"
-weight: 4
+weight: 1
 ---
 
 # BO - Cart rules - Information - Case 2 - Create a cart partial use enabled / Disabled

@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/products/images/{imageId}"
-weight: 9
+weight: 10
 ---
 
 # GET /admin-api/products/images/{imageId}

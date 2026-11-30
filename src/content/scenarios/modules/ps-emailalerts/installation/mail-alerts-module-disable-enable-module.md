@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Disable/Enable module"
-weight: 6
+weight: 2
 ---
 
 # Mail alerts module - Disable/Enable module

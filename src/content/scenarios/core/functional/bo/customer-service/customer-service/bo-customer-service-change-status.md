@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service - Change status"
-weight: 2
+weight: 5
 ---
 
 # BO - Customer Service - Change status

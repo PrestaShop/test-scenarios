@@ -1,6 +1,6 @@
 ---
 title: "New products block module - Configure settings of \"Products to display\" field"
-weight: 2
+weight: 1
 ---
 
 # New products block module - Configure settings of \"Products to display\" field

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks - Filter Stocks by Supplier and Categories"
-weight: 2
+weight: 1
 ---
 
 # BO - Catalog - Stocks - Filter Stocks by Supplier and Categories

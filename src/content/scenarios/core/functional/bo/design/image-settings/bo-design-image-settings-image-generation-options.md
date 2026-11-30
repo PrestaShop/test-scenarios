@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings : Image Generation options"
-weight: 2
+weight: 8
 ---
 
 # BO - Design - Image Settings : Image Generation options

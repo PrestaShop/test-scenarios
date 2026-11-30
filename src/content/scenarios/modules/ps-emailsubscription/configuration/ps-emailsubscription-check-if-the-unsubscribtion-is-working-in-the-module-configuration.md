@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check if the unsubscribtion is working in the module configuration"
-weight: 5
+weight: 10
 ---
 
 # ps_emailsubscription - Check if the unsubscribtion is working in the module configuration

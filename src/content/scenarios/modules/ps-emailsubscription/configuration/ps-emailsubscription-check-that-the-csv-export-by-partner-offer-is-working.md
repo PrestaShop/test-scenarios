@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check that the CSV export by partner offer is working"
-weight: 1
+weight: 16
 ---
 
 # ps_emailsubscription - Check that the CSV export by partner offer is working

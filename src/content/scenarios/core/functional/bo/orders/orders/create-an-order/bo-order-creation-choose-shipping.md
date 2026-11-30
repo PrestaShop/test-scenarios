@@ -1,6 +1,6 @@
 ---
 title: "BO - Order creation - Choose Shipping"
-weight: 5
+weight: 7
 ---
 
 # BO - Order creation - Choose Shipping

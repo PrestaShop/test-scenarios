@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General - Disable / Enable Front office security"
-weight: 7
+weight: 9
 ---
 
 # BO - Shop Parameters - General - Disable / Enable Front office security

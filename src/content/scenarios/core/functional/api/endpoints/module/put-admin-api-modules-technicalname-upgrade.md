@@ -1,6 +1,6 @@
 ---
 title: "PUT /admin-api/modules/{technicalName}/upgrade"
-weight: 10
+weight: 7
 ---
 
 # PUT /admin-api/modules/{technicalName}/upgrade

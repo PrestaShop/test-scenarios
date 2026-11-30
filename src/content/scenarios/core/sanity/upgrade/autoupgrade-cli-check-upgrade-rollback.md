@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - CLI - Check/Upgrade/Rollback "
-weight: 14
+weight: 16
 ---
 
 # Autoupgrade - CLI - Check/Upgrade/Rollback 
