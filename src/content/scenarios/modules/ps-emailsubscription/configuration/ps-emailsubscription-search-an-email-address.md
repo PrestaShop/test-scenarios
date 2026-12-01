@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Search an email address"
-weight: 18
+weight: 6
 ---
 
 # ps_emailsubscription - Search an email address

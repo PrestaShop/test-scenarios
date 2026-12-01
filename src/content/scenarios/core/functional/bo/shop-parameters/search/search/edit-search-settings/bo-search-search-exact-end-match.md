@@ -1,6 +1,6 @@
 ---
 title: "BO - Search - Search exact end match"
-weight: 4
+weight: 8
 ---
 
 # BO - Search - Search exact end match

@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template - Color filter"
-weight: 4
+weight: 5
 ---
 
 # Faceted search module - Edit template - Color filter

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Category used in breadcrumbs"
-weight: 7
+weight: 8
 ---
 
 # BO - Shop Parameters - Product Settings - Category used in breadcrumbs

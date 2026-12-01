@@ -1,6 +1,6 @@
 ---
 title: "Advanced Parameters"
-weight: 11
+weight: 3
 ---
 
 # Advanced Parameters

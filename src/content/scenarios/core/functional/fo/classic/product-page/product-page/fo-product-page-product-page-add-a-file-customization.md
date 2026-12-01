@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Add a file customization"
-weight: 7
+weight: 6
 ---
 
 # FO - Product page - Product page : Add a file customization

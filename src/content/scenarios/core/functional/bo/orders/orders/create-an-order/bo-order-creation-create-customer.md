@@ -1,6 +1,6 @@
 ---
 title: "BO - Order creation - Create customer"
-weight: 13
+weight: 3
 ---
 
 # BO - Order creation - Create customer

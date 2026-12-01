@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Database - DB Backup - Help card"
-weight: 3
+weight: 4
 ---
 
 # BO - Advanced Parameters - Database - DB Backup - Help card

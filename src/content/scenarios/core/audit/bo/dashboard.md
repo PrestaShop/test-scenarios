@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-weight: 1
+weight: 2
 ---
 
 # Dashboard

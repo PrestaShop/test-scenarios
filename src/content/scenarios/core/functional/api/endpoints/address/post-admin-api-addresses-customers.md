@@ -1,6 +1,6 @@
 ---
 title: "POST /admin-api/addresses/customers"
-weight: 4
+weight: 2
 ---
 
 # POST /admin-api/addresses/customers

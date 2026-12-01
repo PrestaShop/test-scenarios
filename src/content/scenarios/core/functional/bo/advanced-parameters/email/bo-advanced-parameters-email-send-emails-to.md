@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - Send emails to"
-weight: 2
+weight: 5
 ---
 
 # BO - Advanced parameters - Email - Send emails to

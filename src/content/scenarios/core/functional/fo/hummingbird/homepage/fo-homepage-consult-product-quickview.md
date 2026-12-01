@@ -1,6 +1,6 @@
 ---
 title: "FO - Homepage - Consult product quickview"
-weight: 5
+weight: 2
 ---
 
 # FO - Homepage - Consult product quickview

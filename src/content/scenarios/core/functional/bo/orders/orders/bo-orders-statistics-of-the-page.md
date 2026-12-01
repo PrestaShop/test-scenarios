@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Statistics of the page"
-weight: 12
+weight: 6
 ---
 
 # BO - Orders - Statistics of the page

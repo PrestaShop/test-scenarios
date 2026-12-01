@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings : Check stores image format"
-weight: 1
+weight: 6
 ---
 
 # BO - Design - Image Settings : Check stores image format

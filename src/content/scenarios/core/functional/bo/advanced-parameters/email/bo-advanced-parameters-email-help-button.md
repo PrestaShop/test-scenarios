@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - Help button"
-weight: 3
+weight: 6
 ---
 
 # BO - Advanced parameters - Email - Help button

@@ -1,6 +1,6 @@
 ---
 title: "FO - Search - Search a product and validate"
-weight: 2
+weight: 1
 ---
 
 # FO - Search - Search a product and validate

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings - CRUD"
-weight: 13
+weight: 4
 ---
 
 # BO - Design - Image Settings - CRUD

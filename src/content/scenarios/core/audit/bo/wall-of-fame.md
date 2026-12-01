@@ -1,6 +1,6 @@
 ---
 title: "Wall of Fame"
-weight: 9
+weight: 7
 ---
 
 # Wall of Fame

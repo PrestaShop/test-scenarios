@@ -1,6 +1,6 @@
 ---
 title: "blockreassurance - Drag and drop bloc"
-weight: 3
+weight: 5
 ---
 
 # blockreassurance - Drag and drop bloc

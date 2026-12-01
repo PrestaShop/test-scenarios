@@ -1,6 +1,6 @@
 ---
 title: "Shipping"
-weight: 2
+weight: 6
 ---
 
 # Shipping

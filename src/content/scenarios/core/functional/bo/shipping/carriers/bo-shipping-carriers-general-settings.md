@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers - General Settings"
-weight: 8
+weight: 4
 ---
 
 # BO - Shipping - Carriers - General Settings

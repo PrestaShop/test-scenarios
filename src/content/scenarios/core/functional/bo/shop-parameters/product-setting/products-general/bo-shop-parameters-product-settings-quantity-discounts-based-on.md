@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Quantity discounts based on"
-weight: 8
+weight: 5
 ---
 
 # BO - Shop Parameters - Product Settings - Quantity discounts based on

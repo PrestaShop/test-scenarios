@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Shipping tab"
-weight: 5
+weight: 19
 ---
 
 # BO - Catalog - Products : Shipping tab

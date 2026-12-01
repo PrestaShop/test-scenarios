@@ -88,11 +88,10 @@ disableToc: true
 | Modules > ps_categoryproducts > Configuration | 3 | - | - | - | - | 2 | - | 1 | - | 
 | Modules > psgdpr > Installation | 5 | - | - | - | - | 3 | - | - | - | 
 | Modules > psgdpr > Configuration | 8 | - | - | - | - | 3 | - | 5 | - | 
-| Modules > ps_faviconnotificationbo > Installation | 3 | - | - | - | - | - | - | - | - | 
 | Modules > ps_imageslider > Configuration | 1 | - | - | - | - | 1 | - | - | - | 
 | Modules > ps_viewedproduct > Configuration | 1 | - | - | - | - | 1 | - | - | - | 
 | Modules > ps_mainmenu > configuration | 2 | - | - | - | - | 2 | - | - | - | 
 | Modules > ps_supplierlist > configure | 1 | - | - | - | - | - | - | 1 | - | 
 | Modules > ps_apiresources > Installation | 2 | - | - | - | - | - | - | 2 | - | 
-| **Total** | **302** | **0** | **0** | **8** | **0** | **106** | **0** | **58** | **33** | 
-| **Total** |  | **0%** | **0%** | **2.65%** | **0%** | **35.10%** | **0%** | **19.21%** | **0%** | 
+| **Total** | **299** | **0** | **0** | **8** | **0** | **106** | **0** | **58** | **33** | 
+| **Total** |  | **0%** | **0%** | **2.68%** | **0%** | **35.45%** | **0%** | **19.40%** | **0%** | 

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Administration : Upload quota"
-weight: 1
+weight: 3
 ---
 
 # BO - Advanced Parameters - Administration : Upload quota

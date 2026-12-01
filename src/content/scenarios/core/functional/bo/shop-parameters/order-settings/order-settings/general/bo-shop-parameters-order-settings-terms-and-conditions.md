@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings - Terms and conditions"
-weight: 9
+weight: 6
 ---
 
 # BO - Shop Parameters - Order Settings - Terms and conditions

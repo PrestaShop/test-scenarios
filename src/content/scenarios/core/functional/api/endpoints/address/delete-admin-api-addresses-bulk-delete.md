@@ -1,6 +1,6 @@
 ---
 title: "DELETE /admin-api/addresses/bulk-delete"
-weight: 6
+weight: 10
 ---
 
 # DELETE /admin-api/addresses/bulk-delete
