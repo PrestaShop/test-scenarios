@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page : Change quantity"
-weight: 13
+weight: 7
 ---
 
 # FO - Product page : Change quantity

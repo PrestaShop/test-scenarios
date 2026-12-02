@@ -1,6 +1,6 @@
 ---
 title: "[FO] Upgrade from 1.7.5 to last build and then exploratory test on FO"
-weight: 8
+weight: 12
 ---
 
 # [FO] Upgrade from 1.7.5 to last build and then exploratory test on FO

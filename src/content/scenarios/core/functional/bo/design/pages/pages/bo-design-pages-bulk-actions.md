@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages - Bulk Actions"
-weight: 3
+weight: 1
 ---
 
 # BO - Design - Pages - Bulk Actions

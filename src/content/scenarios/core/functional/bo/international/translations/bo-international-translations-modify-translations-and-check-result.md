@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Translations : Modify translations and check result"
-weight: 1
+weight: 3
 ---
 
 # BO - International - Translations : Modify translations and check result

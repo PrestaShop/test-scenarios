@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Show unavailable, out of stock last\'s field configuration"
-weight: 12
+weight: 10
 ---
 
 # Faceted search module - Show unavailable, out of stock last\'s field configuration

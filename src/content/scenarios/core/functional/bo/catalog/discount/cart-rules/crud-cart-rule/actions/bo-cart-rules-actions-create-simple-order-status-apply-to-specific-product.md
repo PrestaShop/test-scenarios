@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions - Create simple order status Apply to specific product"
-weight: 7
+weight: 8
 ---
 
 # BO - Cart rules - Actions - Create simple order status Apply to specific product

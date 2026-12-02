@@ -1,6 +1,6 @@
 ---
 title: "[BO] Upgrade from 1.7.4 to last build and then exploratory test on BO"
-weight: 9
+weight: 5
 ---
 
 # [BO] Upgrade from 1.7.4 to last build and then exploratory test on BO

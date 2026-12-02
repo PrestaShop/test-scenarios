@@ -1,6 +1,6 @@
 ---
 title: "PATCH /admin-api/products/{productId}/shops"
-weight: 9
+weight: 4
 ---
 
 # PATCH /admin-api/products/{productId}/shops

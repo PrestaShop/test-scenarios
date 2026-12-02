@@ -1,6 +1,6 @@
 ---
 title: "BO - Pack Tab"
-weight: 15
+weight: 10
 ---
 
 # BO - Pack Tab

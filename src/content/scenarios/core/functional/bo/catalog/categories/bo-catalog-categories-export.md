@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Export"
-weight: 8
+weight: 5
 ---
 
 # BO - Catalog - Categories - Export

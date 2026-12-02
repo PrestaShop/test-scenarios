@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Features - Multishop - Display Feature page"
-weight: 2
+weight: 5
 ---
 
 # BO - Catalog - Features - Multishop - Display Feature page

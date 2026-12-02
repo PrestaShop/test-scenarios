@@ -1,6 +1,6 @@
 ---
 title: "Official GDPR module - Upgrade module"
-weight: 2
+weight: 4
 ---
 
 # Official GDPR module - Upgrade module

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Delivery time of in-stock products"
-weight: 2
+weight: 3
 ---
 
 # BO - Shop Parameters - Product Settings - Delivery time of in-stock products

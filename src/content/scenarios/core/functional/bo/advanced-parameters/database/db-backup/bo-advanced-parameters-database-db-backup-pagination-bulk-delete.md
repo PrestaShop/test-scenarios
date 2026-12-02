@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Database - DB Backup - Pagination , Bulk Delete"
-weight: 1
+weight: 2
 ---
 
 # BO - Advanced Parameters - Database - DB Backup - Pagination , Bulk Delete

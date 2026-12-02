@@ -1,6 +1,6 @@
 ---
 title: "FO - Reorder order from details"
-weight: 1
+weight: 3
 ---
 
 # FO - Reorder order from details

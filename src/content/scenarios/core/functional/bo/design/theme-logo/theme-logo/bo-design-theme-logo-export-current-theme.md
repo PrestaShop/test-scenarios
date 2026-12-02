@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo : Export current theme"
-weight: 6
+weight: 5
 ---
 
 # BO - Design - Theme & Logo : Export current theme

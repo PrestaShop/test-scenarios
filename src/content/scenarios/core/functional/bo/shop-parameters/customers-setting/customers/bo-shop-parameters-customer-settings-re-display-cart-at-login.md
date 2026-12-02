@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings - Re-display cart at login"
-weight: 3
+weight: 1
 ---
 
 # BO - Shop Parameters - Customer Settings - Re-display cart at login

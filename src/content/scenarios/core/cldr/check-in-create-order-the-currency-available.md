@@ -1,6 +1,6 @@
 ---
 title: "Check in create order the currency available"
-weight: 15
+weight: 8
 ---
 
 # Check in create order the currency available

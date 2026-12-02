@@ -1,6 +1,6 @@
 ---
 title: "DELETE /admin-api/attributes/groups/{attributeGroupId}"
-weight: 3
+weight: 5
 ---
 
 # DELETE /admin-api/attributes/groups/{attributeGroupId}

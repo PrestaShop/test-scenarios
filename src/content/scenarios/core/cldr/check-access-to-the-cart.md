@@ -1,6 +1,6 @@
 ---
 title: "Check access to the cart"
-weight: 1
+weight: 10
 ---
 
 # Check access to the cart

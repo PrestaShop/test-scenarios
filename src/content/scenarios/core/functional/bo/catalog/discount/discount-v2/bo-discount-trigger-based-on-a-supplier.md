@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Trigger based on a supplier"
-weight: 15
+weight: 13
 ---
 
 # BO - Discount - Trigger based on a supplier

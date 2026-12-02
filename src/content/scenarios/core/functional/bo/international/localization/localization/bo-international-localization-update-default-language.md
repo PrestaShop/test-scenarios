@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Update default language"
-weight: 6
+weight: 5
 ---
 
 # BO - International - Localization - Update default language

@@ -1,6 +1,6 @@
 ---
 title: " BO - Advanced parameters - Import - Force all ID numbers"
-weight: 10
+weight: 4
 ---
 
 #  BO - Advanced parameters - Import - Force all ID numbers
