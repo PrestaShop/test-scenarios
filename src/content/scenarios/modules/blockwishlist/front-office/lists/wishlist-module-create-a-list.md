@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Create a list"
-weight: 2
+weight: 3
 ---
 
 # Wishlist module - Create a list

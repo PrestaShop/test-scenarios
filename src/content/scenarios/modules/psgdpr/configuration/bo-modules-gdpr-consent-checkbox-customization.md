@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Consent checkbox customization"
-weight: 2
+weight: 6
 ---
 
 # BO - Modules - GDPR - Consent checkbox customization

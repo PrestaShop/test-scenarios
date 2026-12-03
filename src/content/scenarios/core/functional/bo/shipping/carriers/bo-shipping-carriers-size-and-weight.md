@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers - Size and weight"
-weight: 8
+weight: 3
 ---
 
 # BO - Shipping - Carriers - Size and weight

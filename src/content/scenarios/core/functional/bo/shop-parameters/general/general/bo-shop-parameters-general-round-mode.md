@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General : Round mode"
-weight: 7
+weight: 8
 ---
 
 # BO - Shop Parameters - General : Round mode

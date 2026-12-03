@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules - CRUD - Currency"
-weight: 1
+weight: 6
 ---
 
 # BO - Catalog price Rules - CRUD - Currency

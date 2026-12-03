@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Merchant notifications - Configure email addresses"
-weight: 6
+weight: 8
 ---
 
 # Mail alerts module - Merchant notifications - Configure email addresses

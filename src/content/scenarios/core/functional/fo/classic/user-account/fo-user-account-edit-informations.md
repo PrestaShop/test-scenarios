@@ -1,6 +1,6 @@
 ---
 title: "FO - User account - Edit informations"
-weight: 2
+weight: 4
 ---
 
 # FO - User account - Edit informations

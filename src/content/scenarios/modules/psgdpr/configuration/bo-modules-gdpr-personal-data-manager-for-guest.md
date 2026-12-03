@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Personal data manager for guest"
-weight: 5
+weight: 1
 ---
 
 # BO - Modules - GDPR - Personal data manager for guest

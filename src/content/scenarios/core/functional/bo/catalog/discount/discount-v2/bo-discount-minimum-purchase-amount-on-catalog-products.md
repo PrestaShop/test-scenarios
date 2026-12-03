@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Minimum purchase amount (On catalog products)"
-weight: 16
+weight: 2
 ---
 
 # BO - Discount - Minimum purchase amount (On catalog products)

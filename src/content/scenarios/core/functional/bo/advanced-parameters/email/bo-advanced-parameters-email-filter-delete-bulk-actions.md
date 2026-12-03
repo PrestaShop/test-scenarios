@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - Filter + Delete + Bulk actions"
-weight: 1
+weight: 2
 ---
 
 # BO - Advanced parameters - Email - Filter + Delete + Bulk actions

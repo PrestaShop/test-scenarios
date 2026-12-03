@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions - Exclude discounted products"
-weight: 2
+weight: 10
 ---
 
 # BO - Cart rules - Actions - Exclude discounted products

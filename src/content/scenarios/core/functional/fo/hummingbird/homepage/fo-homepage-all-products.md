@@ -1,6 +1,6 @@
 ---
 title: "FO - Homepage - All products"
-weight: 3
+weight: 2
 ---
 
 # FO - Homepage - All products

@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Payment block"
-weight: 10
+weight: 11
 ---
 
 # BO - Order details - Payment block

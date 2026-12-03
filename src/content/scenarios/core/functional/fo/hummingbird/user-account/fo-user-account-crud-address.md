@@ -1,6 +1,6 @@
 ---
 title: "FO - User account - CRUD address"
-weight: 6
+weight: 4
 ---
 
 # FO - User account - CRUD address

@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Create error on Welcome Page"
-weight: 3
+weight: 23
 ---
 
 # Autoupgrade - Web Version - Create error on Welcome Page

@@ -1,6 +1,6 @@
 ---
 title: "BO - CRUD Pack of products"
-weight: 2
+weight: 4
 ---
 
 # BO - CRUD Pack of products

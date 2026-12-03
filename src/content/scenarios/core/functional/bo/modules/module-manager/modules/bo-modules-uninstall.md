@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Uninstall"
-weight: 5
+weight: 3
 ---
 
 # BO - Modules - Uninstall

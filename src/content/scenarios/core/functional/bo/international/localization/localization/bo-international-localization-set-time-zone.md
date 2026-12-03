@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Set time zone"
-weight: 1
+weight: 6
 ---
 
 # BO - International - Localization - Set time zone

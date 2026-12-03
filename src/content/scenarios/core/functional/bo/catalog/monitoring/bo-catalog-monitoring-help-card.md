@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Monitoring - Help card"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Monitoring - Help card

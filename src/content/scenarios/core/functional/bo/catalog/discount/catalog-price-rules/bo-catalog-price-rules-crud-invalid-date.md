@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules - CRUD - Invalid date"
-weight: 5
+weight: 10
 ---
 
 # BO - Catalog price Rules - CRUD - Invalid date

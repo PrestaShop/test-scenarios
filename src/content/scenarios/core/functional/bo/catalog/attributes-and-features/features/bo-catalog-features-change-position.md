@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Features - Change position"
-weight: 7
+weight: 2
 ---
 
 # BO - Catalog - Features - Change position

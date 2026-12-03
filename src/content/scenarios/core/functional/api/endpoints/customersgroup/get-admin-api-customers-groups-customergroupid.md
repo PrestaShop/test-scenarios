@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/customers/groups/{customerGroupId}"
-weight: 4
+weight: 1
 ---
 
 # GET /admin-api/customers/groups/{customerGroupId}

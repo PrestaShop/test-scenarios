@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check that the CSV export by subscriber is working"
-weight: 12
+weight: 9
 ---
 
 # ps_emailsubscription - Check that the CSV export by subscriber is working

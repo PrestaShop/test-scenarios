@@ -1,6 +1,6 @@
 ---
 title: "Orders : CRUD"
-weight: 5
+weight: 2
 ---
 
 # Orders : CRUD

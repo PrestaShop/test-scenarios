@@ -1,6 +1,6 @@
 ---
 title: "BO - Dashboard - Forecast"
-weight: 5
+weight: 3
 ---
 
 # BO - Dashboard - Forecast

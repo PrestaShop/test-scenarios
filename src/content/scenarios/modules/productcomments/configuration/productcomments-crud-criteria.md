@@ -1,6 +1,6 @@
 ---
 title: "productcomments - CRUD criteria"
-weight: 3
+weight: 4
 ---
 
 # productcomments - CRUD criteria

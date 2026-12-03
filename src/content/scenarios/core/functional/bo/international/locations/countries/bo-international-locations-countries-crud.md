@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Locations - Countries - CRUD"
-weight: 1
+weight: 2
 ---
 
 # BO - International - Locations - Countries - CRUD
