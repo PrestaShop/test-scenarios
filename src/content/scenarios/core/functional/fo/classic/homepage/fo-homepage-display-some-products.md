@@ -1,6 +1,6 @@
 ---
 title: "FO - Homepage - Display some products"
-weight: 5
+weight: 2
 ---
 
 # FO - Homepage - Display some products

@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Change Color when changing combination"
-weight: 1
+weight: 14
 ---
 
 # FO - Product page - Product page : Change Color when changing combination

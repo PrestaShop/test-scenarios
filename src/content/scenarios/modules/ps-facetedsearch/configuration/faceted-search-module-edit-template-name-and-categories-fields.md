@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template - Name and categories fields"
-weight: 16
+weight: 12
 ---
 
 # Faceted search module - Edit template - Name and categories fields

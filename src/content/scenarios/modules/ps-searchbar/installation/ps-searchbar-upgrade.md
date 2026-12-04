@@ -1,6 +1,6 @@
 ---
 title: "ps_searchbar - Upgrade"
-weight: 2
+weight: 1
 ---
 
 # ps_searchbar - Upgrade

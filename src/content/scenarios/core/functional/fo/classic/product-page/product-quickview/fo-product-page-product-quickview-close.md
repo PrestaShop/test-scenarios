@@ -1,6 +1,6 @@
 ---
 title: "FO - Product Page - Product Quickview - Close"
-weight: 4
+weight: 7
 ---
 
 # FO - Product Page - Product Quickview - Close

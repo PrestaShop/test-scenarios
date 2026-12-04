@@ -1,6 +1,6 @@
 ---
 title: "DELETE /addresses/{addressId}"
-weight: 7
+weight: 2
 ---
 
 # DELETE /addresses/{addressId}

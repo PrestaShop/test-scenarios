@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General : Enable/Disable Allow iframes on HTML field"
-weight: 1
+weight: 6
 ---
 
 # BO - Shop Parameters - General : Enable/Disable Allow iframes on HTML field

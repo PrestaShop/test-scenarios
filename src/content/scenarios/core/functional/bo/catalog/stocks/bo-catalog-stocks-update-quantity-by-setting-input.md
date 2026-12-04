@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks - Update Quantity by setting input"
-weight: 8
+weight: 3
 ---
 
 # BO - Catalog - Stocks - Update Quantity by setting input

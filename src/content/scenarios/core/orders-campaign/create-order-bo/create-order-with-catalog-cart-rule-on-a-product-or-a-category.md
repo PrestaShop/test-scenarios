@@ -1,6 +1,6 @@
 ---
 title: "Create order with catalog cart rule on a product or a category"
-weight: 1
+weight: 7
 ---
 
 # Create order with catalog cart rule on a product or a category

@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Approve/Disapprove a comment"
-weight: 9
+weight: 1
 ---
 
 # productcomments - Approve/Disapprove a comment

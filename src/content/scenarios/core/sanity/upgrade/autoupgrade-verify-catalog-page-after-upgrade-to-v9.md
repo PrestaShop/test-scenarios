@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Verify catalog page after upgrade to V9"
-weight: 5
+weight: 16
 ---
 
 # Autoupgrade - Verify catalog page after upgrade to V9

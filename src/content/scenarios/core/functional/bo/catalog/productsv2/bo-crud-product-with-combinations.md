@@ -1,6 +1,6 @@
 ---
 title: "BO - CRUD Product with combinations"
-weight: 22
+weight: 9
 ---
 
 # BO - CRUD Product with combinations

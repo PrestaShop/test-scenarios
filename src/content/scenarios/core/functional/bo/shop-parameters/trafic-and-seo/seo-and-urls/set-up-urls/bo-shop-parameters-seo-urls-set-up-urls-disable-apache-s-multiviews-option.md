@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - SEO & URLs - Set up URLs - Disable Apache\'s MultiViews option"
-weight: 6
+weight: 2
 ---
 
 # BO - Shop Parameters - SEO & URLs - Set up URLs - Disable Apache\'s MultiViews option

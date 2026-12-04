@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Display Specific delivery time"
-weight: 4
+weight: 10
 ---
 
 # FO - Product page - Product page : Display Specific delivery time

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General - Enable / Disable Brands"
-weight: 3
+weight: 9
 ---
 
 # BO - Shop Parameters - General - Enable / Disable Brands
