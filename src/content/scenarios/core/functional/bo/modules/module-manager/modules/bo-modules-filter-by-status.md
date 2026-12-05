@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Filter by status"
-weight: 1
+weight: 6
 ---
 
 # BO - Modules - Filter by status

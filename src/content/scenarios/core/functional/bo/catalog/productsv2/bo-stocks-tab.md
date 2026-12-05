@@ -1,6 +1,6 @@
 ---
 title: "BO - Stocks Tab"
-weight: 22
+weight: 10
 ---
 
 # BO - Stocks Tab

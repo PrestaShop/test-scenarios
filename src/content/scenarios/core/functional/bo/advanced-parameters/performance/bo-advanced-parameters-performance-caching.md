@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Performance - Caching"
-weight: 1
+weight: 8
 ---
 
 # BO - Advanced Parameters - Performance - Caching

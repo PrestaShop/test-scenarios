@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Extra Properties - Creation d\'un string sur product"
-weight: 1
+weight: 2
 ---
 
 # BO - Advanced Parameters - Extra Properties - Creation d\'un string sur product

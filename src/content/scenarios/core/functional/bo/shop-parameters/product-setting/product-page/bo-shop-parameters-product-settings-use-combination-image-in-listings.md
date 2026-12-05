@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Use combination image in listings"
-weight: 3
+weight: 7
 ---
 
 # BO - Shop Parameters - Product Settings - Use combination image in listings

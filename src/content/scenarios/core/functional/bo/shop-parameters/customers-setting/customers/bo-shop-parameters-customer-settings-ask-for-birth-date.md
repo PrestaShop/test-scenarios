@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings - Ask for birth date"
-weight: 2
+weight: 4
 ---
 
 # BO - Shop Parameters - Customer Settings - Ask for birth date

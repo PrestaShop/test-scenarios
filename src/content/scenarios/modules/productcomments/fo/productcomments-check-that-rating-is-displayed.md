@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Check that rating is displayed"
-weight: 1
+weight: 5
 ---
 
 # productcomments - Check that rating is displayed

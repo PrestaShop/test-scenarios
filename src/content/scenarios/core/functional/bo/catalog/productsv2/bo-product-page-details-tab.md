@@ -1,6 +1,6 @@
 ---
 title: "BO - Product Page - Details Tab"
-weight: 2
+weight: 9
 ---
 
 # BO - Product Page - Details Tab

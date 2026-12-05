@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Bulk Actions"
-weight: 3
+weight: 8
 ---
 
 # BO - Catalog - Categories - Bulk Actions

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General - Enable / Disable Best sellers"
-weight: 3
+weight: 1
 ---
 
 # BO - Shop Parameters - General - Enable / Disable Best sellers

@@ -1,6 +1,6 @@
 ---
 title: " BO - Advanced parameters - Import - Language of the file"
-weight: 6
+weight: 1
 ---
 
 #  BO - Advanced parameters - Import - Language of the file

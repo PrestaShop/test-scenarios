@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Carriers tab"
-weight: 10
+weight: 6
 ---
 
 # BO - Order details - Carriers tab

@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Documents tab"
-weight: 13
+weight: 10
 ---
 
 # BO - Order details - Documents tab

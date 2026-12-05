@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands - Filter Brand Addresses"
-weight: 6
+weight: 1
 ---
 
 # BO - Catalog - Brands - Filter Brand Addresses

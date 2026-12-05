@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Team - Employees - Filter and Quick Edit"
-weight: 2
+weight: 4
 ---
 
 # BO - Advanced parameters - Team - Employees - Filter and Quick Edit

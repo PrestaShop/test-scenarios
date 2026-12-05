@@ -1,6 +1,6 @@
 ---
 title: "BO - dashboard : Help card in dashboard page"
-weight: 5
+weight: 2
 ---
 
 # BO - dashboard : Help card in dashboard page

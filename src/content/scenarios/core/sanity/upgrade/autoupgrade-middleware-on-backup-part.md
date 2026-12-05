@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Middleware on Backup Part"
-weight: 23
+weight: 11
 ---
 
 # Autoupgrade - Middleware on Backup Part

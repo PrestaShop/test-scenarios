@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Filter by category"
-weight: 3
+weight: 4
 ---
 
 # BO - Modules - Filter by category

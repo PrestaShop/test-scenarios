@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Multistore"
-weight: 2
+weight: 8
 ---
 
 # BO - Modules - GDPR - Multistore

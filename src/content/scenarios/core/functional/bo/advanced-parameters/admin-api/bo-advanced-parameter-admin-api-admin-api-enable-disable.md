@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameter - Admin API - Admin API Enable/Disable"
-weight: 2
+weight: 3
 ---
 
 # BO - Advanced Parameter - Admin API - Admin API Enable/Disable

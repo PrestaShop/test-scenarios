@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Message block"
-weight: 12
+weight: 9
 ---
 
 # BO - Order details - Message block

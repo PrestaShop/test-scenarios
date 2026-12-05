@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Team - Employees - Employees options"
-weight: 1
+weight: 3
 ---
 
 # BO - Advanced parameters - Team - Employees - Employees options

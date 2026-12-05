@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Customer activity tracking"
-weight: 3
+weight: 1
 ---
 
 # BO - Modules - GDPR - Customer activity tracking

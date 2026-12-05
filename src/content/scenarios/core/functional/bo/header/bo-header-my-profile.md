@@ -1,6 +1,6 @@
 ---
 title: "BO - Header - My Profile"
-weight: 3
+weight: 2
 ---
 
 # BO - Header - My Profile

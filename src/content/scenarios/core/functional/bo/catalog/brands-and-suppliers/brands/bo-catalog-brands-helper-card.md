@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands - Helper card"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Brands - Helper card

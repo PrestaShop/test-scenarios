@@ -1,6 +1,6 @@
 ---
 title: "ps_googleanalytics - Upgrade"
-weight: 3
+weight: 1
 ---
 
 # ps_googleanalytics - Upgrade
