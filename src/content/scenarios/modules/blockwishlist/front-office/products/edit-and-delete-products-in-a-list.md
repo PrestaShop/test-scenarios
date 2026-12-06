@@ -1,6 +1,6 @@
 ---
 title: "Edit and delete products in a list"
-weight: 3
+weight: 6
 ---
 
 # Edit and delete products in a list

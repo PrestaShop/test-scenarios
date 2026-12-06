@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Share a list"
-weight: 6
+weight: 5
 ---
 
 # Wishlist module - Share a list

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers - Shipping locations and costs"
-weight: 3
+weight: 8
 ---
 
 # BO - Shipping - Carriers - Shipping locations and costs

@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Configure module"
-weight: 8
+weight: 2
 ---
 
 # BO - Modules - Configure module

@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Verify the experimented featured"
-weight: 3
+weight: 15
 ---
 
 # Autoupgrade - Verify the experimented featured

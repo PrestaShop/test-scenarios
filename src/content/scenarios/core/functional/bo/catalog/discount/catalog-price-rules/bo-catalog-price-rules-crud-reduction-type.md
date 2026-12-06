@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules : CRUD - Reduction type"
-weight: 9
+weight: 7
 ---
 
 # BO - Catalog price Rules : CRUD - Reduction type

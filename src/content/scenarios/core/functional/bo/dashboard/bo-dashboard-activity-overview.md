@@ -1,6 +1,6 @@
 ---
 title: "BO - Dashboard : Activity overview"
-weight: 5
+weight: 1
 ---
 
 # BO - Dashboard : Activity overview

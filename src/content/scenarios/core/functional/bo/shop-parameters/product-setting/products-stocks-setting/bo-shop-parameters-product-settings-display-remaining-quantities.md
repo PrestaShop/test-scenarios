@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Display remaining quantities"
-weight: 2
+weight: 1
 ---
 
 # BO - Shop Parameters - Product Settings - Display remaining quantities

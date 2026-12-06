@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Show products from subcategories\'s field configuration"
-weight: 14
+weight: 8
 ---
 
 # Faceted search module - Show products from subcategories\'s field configuration

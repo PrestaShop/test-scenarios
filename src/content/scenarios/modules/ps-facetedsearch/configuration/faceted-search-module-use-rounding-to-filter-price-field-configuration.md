@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Use rounding to filter price field configuration"
-weight: 17
+weight: 3
 ---
 
 # Faceted search module - Use rounding to filter price field configuration

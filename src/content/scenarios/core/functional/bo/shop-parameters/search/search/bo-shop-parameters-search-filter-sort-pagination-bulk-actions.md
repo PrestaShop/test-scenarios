@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search - Filter, sort, pagination, Bulk actions"
-weight: 4
+weight: 5
 ---
 
 # BO - Shop Parameters - Search - Filter, sort, pagination, Bulk actions

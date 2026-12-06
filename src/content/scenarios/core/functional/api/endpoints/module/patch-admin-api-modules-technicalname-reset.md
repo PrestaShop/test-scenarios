@@ -1,6 +1,6 @@
 ---
 title: "PATCH /admin-api/modules/{technicalName}/reset"
-weight: 3
+weight: 5
 ---
 
 # PATCH /admin-api/modules/{technicalName}/reset

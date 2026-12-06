@@ -1,6 +1,6 @@
 ---
 title: "BO - Search - Fuzzy search"
-weight: 3
+weight: 1
 ---
 
 # BO - Search - Fuzzy search

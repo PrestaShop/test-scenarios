@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Import - Help button"
-weight: 7
+weight: 6
 ---
 
 # BO - Advanced parameters - Import - Help button

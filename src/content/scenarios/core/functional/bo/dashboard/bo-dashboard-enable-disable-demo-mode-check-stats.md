@@ -1,6 +1,6 @@
 ---
 title: "BO - Dashboard - Enable/Disable demo mode + check stats"
-weight: 4
+weight: 5
 ---
 
 # BO - Dashboard - Enable/Disable demo mode + check stats
