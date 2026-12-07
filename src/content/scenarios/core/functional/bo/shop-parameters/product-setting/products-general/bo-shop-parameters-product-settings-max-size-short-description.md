@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Max size short description"
-weight: 1
+weight: 9
 ---
 
 # BO - Shop Parameters - Product Settings - Max size short description

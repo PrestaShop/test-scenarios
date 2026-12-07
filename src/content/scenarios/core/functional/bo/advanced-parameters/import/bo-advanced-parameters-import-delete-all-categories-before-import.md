@@ -1,6 +1,6 @@
 ---
 title: " BO - Advanced parameters - Import - Delete all categories before import"
-weight: 9
+weight: 1
 ---
 
 #  BO - Advanced parameters - Import - Delete all categories before import

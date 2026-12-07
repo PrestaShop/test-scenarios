@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Default currency"
-weight: 1
+weight: 5
 ---
 
 # BO - International - Localization - Default currency

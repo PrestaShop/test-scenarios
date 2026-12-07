@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Reset module"
-weight: 4
+weight: 2
 ---
 
 # Faceted search module - Reset module

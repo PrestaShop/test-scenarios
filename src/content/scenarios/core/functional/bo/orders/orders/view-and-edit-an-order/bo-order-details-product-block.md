@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Product block"
-weight: 2
+weight: 7
 ---
 
 # BO - Order details - Product block

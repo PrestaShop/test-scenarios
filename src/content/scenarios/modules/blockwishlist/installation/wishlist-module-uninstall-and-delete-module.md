@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Uninstall and delete module"
-weight: 5
+weight: 1
 ---
 
 # Wishlist module - Uninstall and delete module

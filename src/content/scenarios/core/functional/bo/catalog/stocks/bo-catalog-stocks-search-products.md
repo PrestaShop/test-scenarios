@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks - search products"
-weight: 6
+weight: 3
 ---
 
 # BO - Catalog - Stocks - search products

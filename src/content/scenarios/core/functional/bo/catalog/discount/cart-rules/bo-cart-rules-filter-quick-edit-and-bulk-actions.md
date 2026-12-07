@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart Rules - Filter, Quick Edit and bulk actions"
-weight: 3
+weight: 1
 ---
 
 # BO - Cart Rules - Filter, Quick Edit and bulk actions

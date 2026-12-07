@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Display \"On sale\" label"
-weight: 6
+weight: 1
 ---
 
 # FO - Product page - Product page : Display \"On sale\" label

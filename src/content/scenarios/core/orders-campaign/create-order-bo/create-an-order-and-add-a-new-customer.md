@@ -1,6 +1,6 @@
 ---
 title: "Create an order and add a new customer"
-weight: 3
+weight: 6
 ---
 
 # Create an order and add a new customer

@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Minimum purchase amount (Free gift)"
-weight: 19
+weight: 18
 ---
 
 # BO - Discount - Minimum purchase amount (Free gift)

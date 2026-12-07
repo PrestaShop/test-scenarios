@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Uninstall/Install module"
-weight: 5
+weight: 3
 ---
 
 # Faceted search module - Uninstall/Install module

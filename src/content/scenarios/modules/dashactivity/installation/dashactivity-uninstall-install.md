@@ -1,6 +1,6 @@
 ---
 title: "dashactivity - Uninstall/Install"
-weight: 3
+weight: 1
 ---
 
 # dashactivity - Uninstall/Install

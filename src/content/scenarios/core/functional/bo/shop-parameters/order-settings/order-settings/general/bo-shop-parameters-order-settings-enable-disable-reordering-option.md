@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings - Enable / disable reordering option"
-weight: 5
+weight: 1
 ---
 
 # BO - Shop Parameters - Order Settings - Enable / disable reordering option

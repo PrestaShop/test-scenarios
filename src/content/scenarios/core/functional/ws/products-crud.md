@@ -1,6 +1,6 @@
 ---
 title: "Products : CRUD"
-weight: 1
+weight: 2
 ---
 
 # Products : CRUD

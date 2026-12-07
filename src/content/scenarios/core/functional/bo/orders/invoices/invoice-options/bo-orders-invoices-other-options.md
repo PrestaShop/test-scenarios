@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices - Other Options"
-weight: 6
+weight: 2
 ---
 
 # BO - Orders - Invoices - Other Options

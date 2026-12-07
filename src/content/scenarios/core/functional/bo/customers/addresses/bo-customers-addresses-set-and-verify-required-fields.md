@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Addresses - Set and verify required fields"
-weight: 1
+weight: 4
 ---
 
 # BO - Customers - Addresses - Set and verify required fields

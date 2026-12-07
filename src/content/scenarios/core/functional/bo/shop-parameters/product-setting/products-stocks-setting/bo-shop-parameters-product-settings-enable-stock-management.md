@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Enable stock management"
-weight: 3
+weight: 8
 ---
 
 # BO - Shop Parameters - Product Settings - Enable stock management

@@ -1,6 +1,6 @@
 ---
 title: "BO - Hall of Fame - How to contribute"
-weight: 3
+weight: 5
 ---
 
 # BO - Hall of Fame - How to contribute

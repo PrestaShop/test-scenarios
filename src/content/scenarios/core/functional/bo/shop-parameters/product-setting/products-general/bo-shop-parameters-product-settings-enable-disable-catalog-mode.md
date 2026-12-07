@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Enable, disable catalog mode"
-weight: 7
+weight: 1
 ---
 
 # BO - Shop Parameters - Product Settings - Enable, disable catalog mode

@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Outstanding - Pagination"
-weight: 5
+weight: 2
 ---
 
 # BO - Customers - Outstanding - Pagination

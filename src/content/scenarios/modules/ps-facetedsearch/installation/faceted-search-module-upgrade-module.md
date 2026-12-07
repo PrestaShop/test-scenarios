@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Upgrade module"
-weight: 3
+weight: 5
 ---
 
 # Faceted search module - Upgrade module
