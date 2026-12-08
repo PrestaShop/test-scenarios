@@ -1,6 +1,6 @@
 ---
 title: "FO - Product Page - Change image"
-weight: 12
+weight: 7
 ---
 
 # FO - Product Page - Change image

@@ -1,6 +1,6 @@
 ---
 title: "statsvisits - Uninstall/Install"
-weight: 1
+weight: 2
 ---
 
 # statsvisits - Uninstall/Install

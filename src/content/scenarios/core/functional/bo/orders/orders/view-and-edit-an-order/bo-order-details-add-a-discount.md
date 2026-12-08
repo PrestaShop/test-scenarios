@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Add a discount"
-weight: 11
+weight: 7
 ---
 
 # BO - Order details - Add a discount

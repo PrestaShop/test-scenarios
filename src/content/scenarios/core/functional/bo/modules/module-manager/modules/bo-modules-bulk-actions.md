@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Bulk actions"
-weight: 6
+weight: 2
 ---
 
 # BO - Modules - Bulk actions

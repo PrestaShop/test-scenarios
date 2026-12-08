@@ -1,6 +1,6 @@
 ---
 title: "BO - Order creation - Add a product to the cart"
-weight: 9
+weight: 8
 ---
 
 # BO - Order creation - Add a product to the cart

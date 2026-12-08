@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Multistore"
-weight: 5
+weight: 15
 ---
 
 # BO - Catalog - Products : Multistore

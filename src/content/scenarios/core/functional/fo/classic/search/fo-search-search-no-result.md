@@ -1,6 +1,6 @@
 ---
 title: "FO - Search - Search no result"
-weight: 5
+weight: 2
 ---
 
 # FO - Search - Search no result

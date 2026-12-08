@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Verify the database after upgrade to V9"
-weight: 8
+weight: 14
 ---
 
 # Autoupgrade - Verify the database after upgrade to V9

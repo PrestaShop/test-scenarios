@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Import - Download sample files"
-weight: 8
+weight: 7
 ---
 
 # BO - Advanced parameters - Import - Download sample files

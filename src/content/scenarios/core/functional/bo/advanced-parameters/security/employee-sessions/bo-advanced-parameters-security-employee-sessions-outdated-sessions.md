@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Security - Employee sessions - Outdated sessions"
-weight: 3
+weight: 1
 ---
 
 # BO - Advanced parameters - Security - Employee sessions - Outdated sessions

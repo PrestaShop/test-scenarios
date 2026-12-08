@@ -1,6 +1,6 @@
 ---
 title: "Add a currency pre-saved"
-weight: 3
+weight: 4
 ---
 
 # Add a currency pre-saved

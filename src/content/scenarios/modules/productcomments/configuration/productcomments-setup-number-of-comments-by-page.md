@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Setup number of comments by page"
-weight: 9
+weight: 7
 ---
 
 # productcomments - Setup number of comments by page

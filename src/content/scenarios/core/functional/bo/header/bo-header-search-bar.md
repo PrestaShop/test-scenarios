@@ -1,6 +1,6 @@
 ---
 title: "BO - Header - Search bar"
-weight: 1
+weight: 3
 ---
 
 # BO - Header - Search bar

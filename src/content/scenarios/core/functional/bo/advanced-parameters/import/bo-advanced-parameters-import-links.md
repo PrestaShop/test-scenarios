@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Import - Links"
-weight: 4
+weight: 3
 ---
 
 # BO - Advanced parameters - Import - Links

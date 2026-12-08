@@ -1,6 +1,6 @@
 ---
 title: "BO - SEO Tab"
-weight: 14
+weight: 16
 ---
 
 # BO - SEO Tab

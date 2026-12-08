@@ -1,6 +1,6 @@
 ---
 title: "Configure the email address to receive notification"
-weight: 10
+weight: 1
 ---
 
 # Configure the email address to receive notification
