@@ -134,11 +134,11 @@
       <description> BO - Discount - Add product level discount Details Status : To Do Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8493 </description>
     </item>
     <item>
-      <title>BO - Discount - Minimum purchase amount (On Free shipping)</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-minimum-purchase-amount-on-free-shipping.html</link>
+      <title>BO - Discount - Trigger based on the total quantity of products in the cart</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-trigger-based-on-the-total-quantity-of-products-in-the-cart.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-minimum-purchase-amount-on-free-shipping.html</guid>
-      <description>BO - Discount - Minimum purchase amount (On Free shipping) Details Status : Automated Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8487 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/03_catalog/07_discounts/03_discountV2/04_minimumPurchaseAmountOnFreeShipping.ts Steps Step Description Expected result BO &amp;gt; Catalog &amp;gt; Discounts Discounts page should be displayed&#xA;empty discount list Click to Create discount Select discount page displayed Choose type and click to &amp;ldquo;Create discount&amp;rdquo; Create cart discount displayed Fill form and save Discount page displayed&#xA;Error Message: The form contains errors.</description>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-trigger-based-on-the-total-quantity-of-products-in-the-cart.html</guid>
+      <description>BO - Discount - Trigger based on the total quantity of products in the cart Details Status : Automated Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8464 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/https://github.com/PrestaShop/PrestaShop/blob/develop/tests/UI/campaigns/functional/BO/03_catalog/07_discounts/03_discountV2/09_triggerBasedOnProductsQuantity.ts.ts Steps Step Description Expected result BO &amp;gt; Catalog &amp;gt; Discounts Discounts page should be displayed&#xA;empty discount list Click to Create discount&#xA;Choose &amp;ldquo;On cart amount&amp;rdquo; Create cart discount displayed Fill form and save Discount page displayed&#xA;Error Message: The field names is required at least in your default language.</description>
     </item>
     <item>
       <title>BO - Discount - Trigger based on a supplier</title>
@@ -162,11 +162,11 @@
       <description>BO - Discount - Display an automatic catalog discount in the product catalog Details Status : [TEST] IN PROGRESS Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8459 Steps Step Description Expected result BO &amp;gt; Catalog &amp;gt; Discounts Discounts page should be displayed&#xA;empty discount list Click to Create discount &amp;ndash;&amp;gt; on product catalog Create cart discount displayed Fill form and save Discount page displayed&#xA;Notification :&#xA;Successful update&#xA;The discount has been created&#xA;Discount list = 1 Go to FO Product catalog displayed</description>
     </item>
     <item>
-      <title>BO - Discount - Trigger based on the total quantity of products in the cart</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-trigger-based-on-the-total-quantity-of-products-in-the-cart.html</link>
+      <title>BO - Discount - Minimum purchase amount (On Free shipping)</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-minimum-purchase-amount-on-free-shipping.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-trigger-based-on-the-total-quantity-of-products-in-the-cart.html</guid>
-      <description>BO - Discount - Trigger based on the total quantity of products in the cart Details Status : Automated Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8464 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/https://github.com/PrestaShop/PrestaShop/blob/develop/tests/UI/campaigns/functional/BO/03_catalog/07_discounts/03_discountV2/09_triggerBasedOnProductsQuantity.ts.ts Steps Step Description Expected result BO &amp;gt; Catalog &amp;gt; Discounts Discounts page should be displayed&#xA;empty discount list Click to Create discount&#xA;Choose &amp;ldquo;On cart amount&amp;rdquo; Create cart discount displayed Fill form and save Discount page displayed&#xA;Error Message: The field names is required at least in your default language.</description>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/functional/bo/catalog/discount/discount-v2/bo-discount-minimum-purchase-amount-on-free-shipping.html</guid>
+      <description>BO - Discount - Minimum purchase amount (On Free shipping) Details Status : Automated Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8487 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/03_catalog/07_discounts/03_discountV2/04_minimumPurchaseAmountOnFreeShipping.ts Steps Step Description Expected result BO &amp;gt; Catalog &amp;gt; Discounts Discounts page should be displayed&#xA;empty discount list Click to Create discount Select discount page displayed Choose type and click to &amp;ldquo;Create discount&amp;rdquo; Create cart discount displayed Fill form and save Discount page displayed&#xA;Error Message: The form contains errors.</description>
     </item>
   </channel>
 </rss>
