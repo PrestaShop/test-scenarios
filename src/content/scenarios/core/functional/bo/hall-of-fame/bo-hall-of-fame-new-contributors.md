@@ -1,6 +1,6 @@
 ---
 title: "BO - Hall of Fame - New contributors"
-weight: 1
+weight: 5
 ---
 
 # BO - Hall of Fame - New contributors

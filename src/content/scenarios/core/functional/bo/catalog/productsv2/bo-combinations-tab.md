@@ -1,6 +1,6 @@
 ---
 title: "BO - Combinations Tab"
-weight: 19
+weight: 2
 ---
 
 # BO - Combinations Tab

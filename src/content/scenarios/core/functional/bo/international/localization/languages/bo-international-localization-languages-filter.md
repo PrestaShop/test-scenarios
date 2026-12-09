@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Languages - Filter"
-weight: 5
+weight: 2
 ---
 
 # BO - International - Localization - Languages - Filter

@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Rollback "
-weight: 21
+weight: 15
 ---
 
 # Autoupgrade - Web Version - Rollback 

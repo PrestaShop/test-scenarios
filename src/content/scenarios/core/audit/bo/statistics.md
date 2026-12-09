@@ -1,6 +1,6 @@
 ---
 title: "Statistics"
-weight: 13
+weight: 11
 ---
 
 # Statistics

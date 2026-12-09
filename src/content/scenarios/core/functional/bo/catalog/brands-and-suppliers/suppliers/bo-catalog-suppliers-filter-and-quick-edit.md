@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Suppliers - Filter and Quick Edit"
-weight: 4
+weight: 3
 ---
 
 # BO - Catalog - Suppliers - Filter and Quick Edit

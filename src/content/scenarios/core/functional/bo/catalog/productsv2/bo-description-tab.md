@@ -1,6 +1,6 @@
 ---
 title: "BO - Description Tab"
-weight: 2
+weight: 15
 ---
 
 # BO - Description Tab

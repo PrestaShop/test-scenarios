@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Translations - Export a language"
-weight: 1
+weight: 4
 ---
 
 # BO - International - Translations - Export a language

@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template - Property filter"
-weight: 8
+weight: 1
 ---
 
 # Faceted search module - Edit template - Property filter

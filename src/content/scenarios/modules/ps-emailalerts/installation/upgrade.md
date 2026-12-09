@@ -1,6 +1,6 @@
 ---
 title: "Upgrade"
-weight: 4
+weight: 6
 ---
 
 # Upgrade

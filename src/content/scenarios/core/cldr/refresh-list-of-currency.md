@@ -1,6 +1,6 @@
 ---
 title: "Refresh list of currency"
-weight: 14
+weight: 1
 ---
 
 # Refresh list of currency

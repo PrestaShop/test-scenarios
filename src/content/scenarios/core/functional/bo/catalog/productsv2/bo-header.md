@@ -1,6 +1,6 @@
 ---
 title: "BO - Header"
-weight: 12
+weight: 3
 ---
 
 # BO - Header

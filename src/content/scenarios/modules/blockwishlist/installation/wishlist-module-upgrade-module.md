@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Upgrade module"
-weight: 3
+weight: 4
 ---
 
 # Wishlist module - Upgrade module

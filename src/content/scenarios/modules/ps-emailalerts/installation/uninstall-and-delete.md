@@ -1,6 +1,6 @@
 ---
 title: "Uninstall and delete"
-weight: 3
+weight: 8
 ---
 
 # Uninstall and delete

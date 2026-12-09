@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions - Apply a discount percent(%)"
-weight: 11
+weight: 7
 ---
 
 # BO - Cart rules - Actions - Apply a discount percent(%)

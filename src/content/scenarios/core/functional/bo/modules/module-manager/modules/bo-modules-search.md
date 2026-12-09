@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Search"
-weight: 4
+weight: 1
 ---
 
 # BO - Modules - Search
