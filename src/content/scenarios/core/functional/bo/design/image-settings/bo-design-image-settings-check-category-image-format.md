@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings : Check category image format"
-weight: 10
+weight: 8
 ---
 
 # BO - Design - Image Settings : Check category image format

@@ -1,6 +1,6 @@
 ---
 title: "BO - Delete product with bulk actions"
-weight: 1
+weight: 4
 ---
 
 # BO - Delete product with bulk actions

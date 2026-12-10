@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Positions - Transplant a module"
-weight: 5
+weight: 1
 ---
 
 # BO - Design - Positions - Transplant a module

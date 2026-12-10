@@ -1,6 +1,6 @@
 ---
 title: "Product comments - Uninstall/Install"
-weight: 1
+weight: 3
 ---
 
 # Product comments - Uninstall/Install

@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Condition - Case 8 - Group customer selection"
-weight: 7
+weight: 6
 ---
 
 # BO - Cart rules - Condition - Case 8 - Group customer selection

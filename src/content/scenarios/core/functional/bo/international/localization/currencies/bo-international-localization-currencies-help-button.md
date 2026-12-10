@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Currencies - Help button"
-weight: 2
+weight: 1
 ---
 
 # BO - International - Localization - Currencies - Help button

@@ -47,7 +47,3 @@ weight: 7
 | Filter list by firstName | 1 record is  displayed |
 | Delete brand address | Success message is displayed |
 | Reset all filters | Number of addresses = number of addresses |
-| In BO, Go to Advanced Parameters > Authorization Server | Authorization Server Page is displayed correctly.<br>1 record found in the table |
-| On the first row, click on the button “Three points” | The dropdown is displayed |
-| Click on the Delete Button in the dropdown | A modal appeared |
-| Click on the Confirm Button in the modal | The message “Successful deletion” is displayed<br>No records found in the table |

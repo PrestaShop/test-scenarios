@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - Test email configuration"
-weight: 8
+weight: 4
 ---
 
 # BO - Advanced parameters - Email - Test email configuration

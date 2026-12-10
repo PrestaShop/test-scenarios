@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Configuration settings for backup part  to On"
-weight: 4
+weight: 7
 ---
 
 # Autoupgrade - Web Version - Configuration settings for backup part  to On

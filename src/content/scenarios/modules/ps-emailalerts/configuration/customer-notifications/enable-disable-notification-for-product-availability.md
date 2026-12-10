@@ -1,6 +1,6 @@
 ---
 title: "Enable/Disable notification for product availability"
-weight: 3
+weight: 4
 ---
 
 # Enable/Disable notification for product availability

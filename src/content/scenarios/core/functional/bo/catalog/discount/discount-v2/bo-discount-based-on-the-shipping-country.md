@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - based on the shipping country"
-weight: 7
+weight: 18
 ---
 
 # BO - Discount - based on the shipping country

@@ -1,6 +1,6 @@
 ---
 title: "New products block module - Upgrade module"
-weight: 1
+weight: 4
 ---
 
 # New products block module - Upgrade module
