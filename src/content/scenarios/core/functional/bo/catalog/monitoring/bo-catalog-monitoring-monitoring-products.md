@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Monitoring - Monitoring products"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Monitoring - Monitoring products

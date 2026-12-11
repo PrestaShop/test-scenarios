@@ -1,6 +1,6 @@
 ---
 title: "FO - Homepage - Select color on product list"
-weight: 5
+weight: 4
 ---
 
 # FO - Homepage - Select color on product list

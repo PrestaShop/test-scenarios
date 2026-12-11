@@ -1,6 +1,6 @@
 ---
 title: "FO - Order confirmation : List of ordered products"
-weight: 5
+weight: 6
 ---
 
 # FO - Order confirmation : List of ordered products

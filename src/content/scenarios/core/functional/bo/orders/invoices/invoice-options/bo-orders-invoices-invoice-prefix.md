@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices - Invoice Prefix"
-weight: 2
+weight: 3
 ---
 
 # BO - Orders - Invoices - Invoice Prefix

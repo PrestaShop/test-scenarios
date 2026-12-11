@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Enable, disable default activation status"
-weight: 5
+weight: 1
 ---
 
 # BO - Shop Parameters - Product Settings - Enable, disable default activation status

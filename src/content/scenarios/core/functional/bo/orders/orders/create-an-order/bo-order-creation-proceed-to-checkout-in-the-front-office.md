@@ -1,6 +1,6 @@
 ---
 title: "BO - Order creation - Proceed to checkout in the front office"
-weight: 12
+weight: 2
 ---
 
 # BO - Order creation - Proceed to checkout in the front office

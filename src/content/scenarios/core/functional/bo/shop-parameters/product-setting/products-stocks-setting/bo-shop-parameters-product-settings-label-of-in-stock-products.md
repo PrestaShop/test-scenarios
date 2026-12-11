@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Label of in-stock products"
-weight: 5
+weight: 7
 ---
 
 # BO - Shop Parameters - Product Settings - Label of in-stock products

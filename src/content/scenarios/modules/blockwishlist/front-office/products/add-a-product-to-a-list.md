@@ -1,6 +1,6 @@
 ---
 title: "Add a product to a list"
-weight: 6
+weight: 5
 ---
 
 # Add a product to a list

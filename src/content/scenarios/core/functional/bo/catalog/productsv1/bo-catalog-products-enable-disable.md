@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products - Enable & Disable"
-weight: 2
+weight: 1
 ---
 
 # BO - Catalog - Products - Enable & Disable

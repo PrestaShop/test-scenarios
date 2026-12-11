@@ -1,6 +1,6 @@
 ---
 title: "Edit a currency"
-weight: 3
+weight: 16
 ---
 
 # Edit a currency

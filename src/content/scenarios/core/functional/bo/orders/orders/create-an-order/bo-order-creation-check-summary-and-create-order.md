@@ -1,6 +1,6 @@
 ---
 title: "BO - Order creation - Check Summary and create order"
-weight: 13
+weight: 3
 ---
 
 # BO - Order creation - Check Summary and create order

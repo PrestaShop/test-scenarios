@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions - Apply a discount to Selected product(s) "
-weight: 3
+weight: 2
 ---
 
 # BO - Cart rules - Actions - Apply a discount to Selected product(s) 

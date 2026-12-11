@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Enable, disable display available quantities"
-weight: 7
+weight: 5
 ---
 
 # BO - Shop Parameters - Product Settings - Enable, disable display available quantities

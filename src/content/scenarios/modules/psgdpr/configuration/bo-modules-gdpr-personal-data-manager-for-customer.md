@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Personal data manager for customer"
-weight: 1
+weight: 4
 ---
 
 # BO - Modules - GDPR - Personal data manager for customer

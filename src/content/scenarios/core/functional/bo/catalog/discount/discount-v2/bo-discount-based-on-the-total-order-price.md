@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - based on the total order price"
-weight: 9
+weight: 11
 ---
 
 # BO - Discount - based on the total order price

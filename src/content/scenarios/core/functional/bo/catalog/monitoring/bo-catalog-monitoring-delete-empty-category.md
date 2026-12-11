@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Monitoring - Delete Empty Category"
-weight: 2
+weight: 1
 ---
 
 # BO - Catalog - Monitoring - Delete Empty Category

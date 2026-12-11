@@ -1,6 +1,6 @@
 ---
 title: "UpgradeShop"
-weight: 12
+weight: 18
 ---
 
 # UpgradeShop

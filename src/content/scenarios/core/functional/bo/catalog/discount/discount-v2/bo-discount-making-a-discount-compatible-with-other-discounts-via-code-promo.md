@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Making a discount compatible with other discounts (via code promo)"
-weight: 3
+weight: 14
 ---
 
 # BO - Discount - Making a discount compatible with other discounts (via code promo)

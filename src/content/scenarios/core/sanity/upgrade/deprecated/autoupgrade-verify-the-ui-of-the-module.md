@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Verify the UI of the module"
-weight: 9
+weight: 5
 ---
 
 # Autoupgrade - Verify the UI of the module

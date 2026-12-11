@@ -1,6 +1,6 @@
 ---
 title: "Check FO public pages"
-weight: 2
+weight: 1
 ---
 
 # Check FO public pages

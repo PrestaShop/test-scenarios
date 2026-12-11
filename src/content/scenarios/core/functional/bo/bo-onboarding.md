@@ -1,6 +1,6 @@
 ---
 title: "BO - Onboarding"
-weight: 3
+weight: 4
 ---
 
 # BO - Onboarding

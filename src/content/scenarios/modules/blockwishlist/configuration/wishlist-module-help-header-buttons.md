@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Help header buttons"
-weight: 3
+weight: 4
 ---
 
 # Wishlist module - Help header buttons

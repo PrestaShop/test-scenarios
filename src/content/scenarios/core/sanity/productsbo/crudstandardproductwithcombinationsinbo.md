@@ -1,6 +1,6 @@
 ---
 title: "CRUDStandardProductWithCombinationsInBO"
-weight: 1
+weight: 2
 ---
 
 # CRUDStandardProductWithCombinationsInBO

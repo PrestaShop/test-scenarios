@@ -1,6 +1,6 @@
 ---
 title: "Payment"
-weight: 14
+weight: 10
 ---
 
 # Payment

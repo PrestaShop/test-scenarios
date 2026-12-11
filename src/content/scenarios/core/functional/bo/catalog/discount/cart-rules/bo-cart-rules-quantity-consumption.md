@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart Rules : Quantity consumption"
-weight: 2
+weight: 1
 ---
 
 # BO - Cart Rules : Quantity consumption

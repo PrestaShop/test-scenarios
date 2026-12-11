@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Languages - Bulk actions"
-weight: 5
+weight: 6
 ---
 
 # BO - International - Localization - Languages - Bulk actions
