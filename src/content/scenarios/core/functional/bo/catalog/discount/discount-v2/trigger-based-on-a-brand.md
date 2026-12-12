@@ -1,6 +1,6 @@
 ---
 title: "Trigger based on a brand"
-weight: 21
+weight: 6
 ---
 
 # Trigger based on a brand

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Default behavior for disabled products"
-weight: 4
+weight: 3
 ---
 
 # BO - Shop Parameters - Product Settings - Default behavior for disabled products

@@ -1,6 +1,6 @@
 ---
 title: "DELETE /admin-api/discounts/{discountId}"
-weight: 3
+weight: 2
 ---
 
 # DELETE /admin-api/discounts/{discountId}
@@ -9,7 +9,7 @@ weight: 3
 * **Status** : Automated
 * **Automated on** : 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8556
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/discount/02_postDiscounts.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/discount/02_deleteDiscountsDiscountsId.ts
 
 ## Steps
 | Step Description | Expected result |

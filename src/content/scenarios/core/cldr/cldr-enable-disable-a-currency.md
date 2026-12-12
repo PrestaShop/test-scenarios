@@ -1,6 +1,6 @@
 ---
 title: "CLDR : Enable/Disable a currency"
-weight: 10
+weight: 12
 ---
 
 # CLDR : Enable/Disable a currency

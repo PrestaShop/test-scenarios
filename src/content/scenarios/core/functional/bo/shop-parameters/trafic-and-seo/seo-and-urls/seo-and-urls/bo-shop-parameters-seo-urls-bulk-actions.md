@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - SEO & URLs - Bulk actions"
-weight: 5
+weight: 4
 ---
 
 # BO - Shop Parameters - SEO & URLs - Bulk actions

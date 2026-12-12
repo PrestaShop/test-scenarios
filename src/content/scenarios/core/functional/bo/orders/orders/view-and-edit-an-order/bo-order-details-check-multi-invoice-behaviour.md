@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Check multi invoice behaviour"
-weight: 12
+weight: 2
 ---
 
 # BO - Order details - Check multi invoice behaviour

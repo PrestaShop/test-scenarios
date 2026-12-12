@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/attributes/groups/{attributeGroupId}"
-weight: 3
+weight: 5
 ---
 
 # GET /admin-api/attributes/groups/{attributeGroupId}
@@ -9,7 +9,7 @@ weight: 3
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8470
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/02_attributesGroup/02_getAttributesGroupsId.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/attribute/08_getAttributesGroupId.ts
 
 ## Steps
 | Step Description | Expected result |

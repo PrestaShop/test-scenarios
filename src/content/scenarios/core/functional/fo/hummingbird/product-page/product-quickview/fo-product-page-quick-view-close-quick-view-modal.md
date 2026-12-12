@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Quick view : Close quick view modal"
-weight: 7
+weight: 5
 ---
 
 # FO - Product page - Quick view : Close quick view modal

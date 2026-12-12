@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/addresses/customers/{addressId}"
-weight: 11
+weight: 5
 ---
 
 # GET /admin-api/addresses/customers/{addressId}

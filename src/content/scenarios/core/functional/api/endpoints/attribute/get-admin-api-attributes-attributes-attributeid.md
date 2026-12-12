@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/attributes/attributes/{attributeId}"
-weight: 6
+weight: 8
 ---
 
 # GET /admin-api/attributes/attributes/{attributeId}
@@ -9,7 +9,7 @@ weight: 6
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8481
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/02_attribute/02_getAttributesAttributeId.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/attribute/02_getAttributesAttributeId.ts
 
 ## Steps
 | Step Description | Expected result |

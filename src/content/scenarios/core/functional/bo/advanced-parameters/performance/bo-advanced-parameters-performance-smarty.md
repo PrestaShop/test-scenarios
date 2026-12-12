@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Performance - Smarty"
-weight: 8
+weight: 3
 ---
 
 # BO - Advanced Parameters - Performance - Smarty

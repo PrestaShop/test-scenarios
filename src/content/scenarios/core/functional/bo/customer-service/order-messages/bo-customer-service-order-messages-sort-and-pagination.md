@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service - Order Messages - Sort and Pagination"
-weight: 4
+weight: 1
 ---
 
 # BO - Customer Service - Order Messages - Sort and Pagination

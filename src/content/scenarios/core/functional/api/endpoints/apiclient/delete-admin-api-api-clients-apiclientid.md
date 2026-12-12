@@ -1,6 +1,6 @@
 ---
 title: "DELETE /admin-api/api-clients/{apiClientId}"
-weight: 4
+weight: 5
 ---
 
 # DELETE /admin-api/api-clients/{apiClientId}
@@ -9,7 +9,7 @@ weight: 4
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8361
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/01_apiClient/02_deleteApiClientsId.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/apiClient/02_deleteApiClientId.ts
 
 ## Steps
 | Step Description | Expected result |

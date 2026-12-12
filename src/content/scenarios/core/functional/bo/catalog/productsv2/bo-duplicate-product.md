@@ -1,6 +1,6 @@
 ---
 title: "BO - Duplicate product"
-weight: 6
+weight: 1
 ---
 
 # BO - Duplicate product

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameter - Admin API - Edit API Client"
-weight: 1
+weight: 4
 ---
 
 # BO - Advanced Parameter - Admin API - Edit API Client

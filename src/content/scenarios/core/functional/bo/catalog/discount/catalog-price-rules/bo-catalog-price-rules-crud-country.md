@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules - CRUD - Country"
-weight: 6
+weight: 1
 ---
 
 # BO - Catalog price Rules - CRUD - Country

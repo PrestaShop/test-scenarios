@@ -9,7 +9,7 @@ weight: 9
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8458
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/08_product/05_patchProductsIdShops.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/product/06_patchProductIdShops.ts
 
 ## Steps
 | Step Description | Expected result |

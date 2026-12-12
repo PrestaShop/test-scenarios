@@ -1,6 +1,6 @@
 ---
 title: "DELETE /admin-api/categories/{categoryId}/{deleteMode}"
-weight: 1
+weight: 2
 ---
 
 # DELETE /admin-api/categories/{categoryId}/{deleteMode}
@@ -9,7 +9,7 @@ weight: 1
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8479
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/03_category/05_deleteCategoriesIdDeleteMode.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/category/07_deleteCategoryIdDeleteMode.ts
 
 ## Steps
 | Step Description | Expected result |

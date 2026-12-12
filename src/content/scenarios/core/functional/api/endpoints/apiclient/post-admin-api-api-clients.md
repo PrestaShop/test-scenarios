@@ -1,6 +1,6 @@
 ---
 title: "POST /admin-api/api-clients"
-weight: 3
+weight: 6
 ---
 
 # POST /admin-api/api-clients
@@ -9,7 +9,7 @@ weight: 3
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8365
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/01_apiClient/05_postApiClient.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/apiClient/05_postApiClient.ts
 
 ## Steps
 | Step Description | Expected result |

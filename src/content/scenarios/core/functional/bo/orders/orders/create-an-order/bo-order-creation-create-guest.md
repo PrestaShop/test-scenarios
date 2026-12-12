@@ -1,6 +1,6 @@
 ---
 title: "BO - Order creation - Create Guest"
-weight: 13
+weight: 12
 ---
 
 # BO - Order creation - Create Guest

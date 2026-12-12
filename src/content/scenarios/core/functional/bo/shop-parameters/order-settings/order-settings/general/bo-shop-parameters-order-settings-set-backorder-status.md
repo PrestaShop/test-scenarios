@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings - Set backorder status"
-weight: 6
+weight: 2
 ---
 
 # BO - Shop Parameters - Order Settings - Set backorder status

@@ -1,6 +1,6 @@
 ---
 title: "Create an order with a cart rule using % + Gift + free shipping"
-weight: 5
+weight: 7
 ---
 
 # Create an order with a cart rule using % + Gift + free shipping

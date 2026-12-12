@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/products"
-weight: 3
+weight: 4
 ---
 
 # GET /admin-api/products
@@ -9,7 +9,7 @@ weight: 3
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8372
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/08_product/11_getProducts.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/product/12_getProducts.ts
 
 ## Steps
 | Step Description | Expected result |

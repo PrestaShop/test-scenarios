@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/modules/{technicalName}"
-weight: 11
+weight: 9
 ---
 
 # GET /admin-api/modules/{technicalName}
@@ -9,7 +9,7 @@ weight: 11
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8375
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/07_module/08_getModulesTechnicalName.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/module/08_getModuleTechnicalName.ts
 
 ## Steps
 | Step Description | Expected result |

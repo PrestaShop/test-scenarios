@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/discount-types"
-weight: 4
+weight: 3
 ---
 
 # GET /admin-api/discount-types
@@ -9,7 +9,7 @@ weight: 4
 * **Status** : Automated
 * **Automated on** : 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8554
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/10_discount/01_getDiscountTypes.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/discount/01_getDiscountTypes.ts
 
 ## Steps
 | Step Description | Expected result |

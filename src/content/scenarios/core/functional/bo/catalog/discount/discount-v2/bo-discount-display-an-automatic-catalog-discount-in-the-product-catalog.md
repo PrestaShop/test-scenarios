@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Display an automatic catalog discount in the product catalog"
-weight: 22
+weight: 3
 ---
 
 # BO - Discount - Display an automatic catalog discount in the product catalog

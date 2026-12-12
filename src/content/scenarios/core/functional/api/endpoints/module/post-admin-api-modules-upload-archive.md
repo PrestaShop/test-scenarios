@@ -1,6 +1,6 @@
 ---
 title: "POST /admin-api/modules/upload-archive"
-weight: 10
+weight: 8
 ---
 
 # POST /admin-api/modules/upload-archive
@@ -9,7 +9,7 @@ weight: 10
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8407
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/06_module/01_postModulesUploadArchive.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/API/02_endpoints/module/01_postModuleUploadArchive.ts
 
 ## Steps
 | Step Description | Expected result |

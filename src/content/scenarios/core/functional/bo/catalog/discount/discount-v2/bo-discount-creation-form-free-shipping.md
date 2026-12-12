@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Creation Form (Free Shipping)"
-weight: 9
+weight: 15
 ---
 
 # BO - Discount - Creation Form (Free Shipping)
