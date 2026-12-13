@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Autoupgrade"
-weight: 1
+weight: 8
 ---
 
 # BO - Modules - GDPR - Autoupgrade

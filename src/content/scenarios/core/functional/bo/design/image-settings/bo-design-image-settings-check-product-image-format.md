@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings : Check product image format"
-weight: 10
+weight: 5
 ---
 
 # BO - Design - Image Settings : Check product image format

@@ -1,6 +1,6 @@
 ---
 title: "contactform - Uninstall and delete"
-weight: 1
+weight: 3
 ---
 
 # contactform - Uninstall and delete

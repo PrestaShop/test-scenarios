@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo - Reset  to default"
-weight: 3
+weight: 5
 ---
 
 # BO - Design - Theme & Logo - Reset  to default

@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - based on the carrier"
-weight: 18
+weight: 13
 ---
 
 # BO - Discount - based on the carrier

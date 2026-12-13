@@ -1,6 +1,6 @@
 ---
 title: "Select a bloc in the picture & Configure a module"
-weight: 7
+weight: 6
 ---
 
 # Select a bloc in the picture & Configure a module

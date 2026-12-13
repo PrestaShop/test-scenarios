@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Currencies - Create Official Currency"
-weight: 2
+weight: 4
 ---
 
 # BO - International - Localization - Currencies - Create Official Currency

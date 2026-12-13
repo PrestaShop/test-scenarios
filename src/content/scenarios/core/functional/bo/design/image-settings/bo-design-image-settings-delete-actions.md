@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings - Delete actions"
-weight: 1
+weight: 12
 ---
 
 # BO - Design - Image Settings - Delete actions

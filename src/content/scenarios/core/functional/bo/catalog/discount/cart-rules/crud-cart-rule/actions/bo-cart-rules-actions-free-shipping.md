@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions - Free shipping"
-weight: 3
+weight: 5
 ---
 
 # BO - Cart rules - Actions - Free shipping

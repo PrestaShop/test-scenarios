@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Check the name of a deleted user"
-weight: 6
+weight: 3
 ---
 
 # productcomments - Check the name of a deleted user

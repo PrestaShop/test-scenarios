@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Locations - Countries - Bulk actions"
-weight: 4
+weight: 1
 ---
 
 # BO - International - Locations - Countries - Bulk actions

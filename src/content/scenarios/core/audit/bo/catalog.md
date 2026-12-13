@@ -1,6 +1,6 @@
 ---
 title: "Catalog"
-weight: 13
+weight: 6
 ---
 
 # Catalog

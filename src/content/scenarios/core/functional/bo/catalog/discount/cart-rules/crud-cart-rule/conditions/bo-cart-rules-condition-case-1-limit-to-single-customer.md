@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Condition - Case 1 - Limit to single customer"
-weight: 10
+weight: 11
 ---
 
 # BO - Cart rules - Condition - Case 1 - Limit to single customer

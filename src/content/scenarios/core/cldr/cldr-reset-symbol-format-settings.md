@@ -1,6 +1,6 @@
 ---
 title: "CLDR : Reset symbol / format settings"
-weight: 1
+weight: 13
 ---
 
 # CLDR : Reset symbol / format settings

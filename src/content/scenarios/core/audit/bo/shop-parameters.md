@@ -1,6 +1,6 @@
 ---
 title: "Shop Parameters"
-weight: 8
+weight: 5
 ---
 
 # Shop Parameters

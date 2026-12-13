@@ -1,6 +1,6 @@
 ---
 title: "Check FO pages in the checkout process"
-weight: 1
+weight: 3
 ---
 
 # Check FO pages in the checkout process

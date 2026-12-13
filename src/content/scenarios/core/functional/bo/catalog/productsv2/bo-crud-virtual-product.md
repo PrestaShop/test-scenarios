@@ -1,6 +1,6 @@
 ---
 title: "BO - CRUD Virtual product"
-weight: 20
+weight: 10
 ---
 
 # BO - CRUD Virtual product
