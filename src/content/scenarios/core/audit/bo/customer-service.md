@@ -1,6 +1,6 @@
 ---
 title: "Customer Service"
-weight: 9
+weight: 7
 ---
 
 # Customer Service

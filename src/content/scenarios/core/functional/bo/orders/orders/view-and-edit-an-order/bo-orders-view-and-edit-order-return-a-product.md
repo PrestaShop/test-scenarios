@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Return a product"
-weight: 11
+weight: 3
 ---
 
 # BO - Orders - View and edit order : Return a product

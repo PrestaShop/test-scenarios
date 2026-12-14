@@ -1,6 +1,6 @@
 ---
 title: "PATCH /admin-api/api-clients/{apiClientId}"
-weight: 2
+weight: 4
 ---
 
 # PATCH /admin-api/api-clients/{apiClientId}

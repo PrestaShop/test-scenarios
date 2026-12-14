@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Pagination and Sort"
-weight: 10
+weight: 5
 ---
 
 # BO - Customers - Pagination and Sort

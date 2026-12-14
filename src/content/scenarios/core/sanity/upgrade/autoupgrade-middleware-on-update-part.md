@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Middleware on update Part"
-weight: 16
+weight: 9
 ---
 
 # Autoupgrade - Middleware on update Part

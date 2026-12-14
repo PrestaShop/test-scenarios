@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Set period "
-weight: 10
+weight: 23
 ---
 
 # BO - Discount - Set period 

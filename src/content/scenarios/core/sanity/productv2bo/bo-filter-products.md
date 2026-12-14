@@ -1,6 +1,6 @@
 ---
 title: "BO - Filter Products"
-weight: 5
+weight: 3
 ---
 
 # BO - Filter Products

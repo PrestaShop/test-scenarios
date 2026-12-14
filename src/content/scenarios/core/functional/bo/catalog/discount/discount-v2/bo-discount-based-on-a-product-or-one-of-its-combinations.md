@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - based on a product (or one of its combinations)"
-weight: 12
+weight: 18
 ---
 
 # BO - Discount - based on a product (or one of its combinations)

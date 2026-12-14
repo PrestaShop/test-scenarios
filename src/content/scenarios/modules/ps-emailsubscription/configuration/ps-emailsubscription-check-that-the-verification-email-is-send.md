@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check that the verification email is send"
-weight: 16
+weight: 12
 ---
 
 # ps_emailsubscription - Check that the verification email is send

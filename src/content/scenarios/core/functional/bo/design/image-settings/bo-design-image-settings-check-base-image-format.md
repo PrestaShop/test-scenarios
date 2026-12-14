@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings - Check base image format "
-weight: 7
+weight: 5
 ---
 
 # BO - Design - Image Settings - Check base image format 

@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Help"
-weight: 5
+weight: 1
 ---
 
 # BO - Modules - GDPR - Help

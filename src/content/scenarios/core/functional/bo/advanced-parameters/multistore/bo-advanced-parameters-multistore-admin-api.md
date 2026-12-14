@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Multistore - Admin API"
-weight: 1
+weight: 10
 ---
 
 # BO - Advanced Parameters - Multistore - Admin API

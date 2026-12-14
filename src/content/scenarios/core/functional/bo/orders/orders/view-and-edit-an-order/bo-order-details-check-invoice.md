@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Check invoice"
-weight: 8
+weight: 5
 ---
 
 # BO - Order details - Check invoice

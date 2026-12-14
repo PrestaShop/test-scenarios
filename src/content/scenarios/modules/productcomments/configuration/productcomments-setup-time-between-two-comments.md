@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Setup time between two comments"
-weight: 9
+weight: 1
 ---
 
 # productcomments - Setup time between two comments

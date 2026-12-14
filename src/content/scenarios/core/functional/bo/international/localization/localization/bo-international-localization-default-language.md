@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Default language"
-weight: 2
+weight: 7
 ---
 
 # BO - International - Localization - Default language

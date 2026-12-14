@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Reset"
-weight: 1
+weight: 3
 ---
 
 # BO - Modules - Reset
