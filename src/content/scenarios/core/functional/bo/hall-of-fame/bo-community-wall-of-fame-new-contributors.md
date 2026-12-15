@@ -1,12 +1,13 @@
 ---
-title: "BO - Hall of Fame - New contributors"
+title: "BO - Community : Wall of Fame - New Contributors"
 weight: 2
 ---
 
-# BO - Hall of Fame - New contributors
+# BO - Community : Wall of Fame - New Contributors
 ## Details
 * **Status** : Automated
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8550
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/16_wallOfFame/04_newContributors.ts
 
 ## Steps
 | Step Description | Expected result |

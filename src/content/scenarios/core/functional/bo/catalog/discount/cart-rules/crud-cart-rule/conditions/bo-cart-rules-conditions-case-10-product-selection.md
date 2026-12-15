@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Conditions - Case 10 - Product selection"
-weight: 9
+weight: 7
 ---
 
 # BO - Cart rules - Conditions - Case 10 - Product selection

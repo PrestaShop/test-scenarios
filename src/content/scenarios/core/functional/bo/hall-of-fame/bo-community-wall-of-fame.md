@@ -1,9 +1,9 @@
 ---
-title: "BO - Hall of Fame - Community Heroes"
-weight: 4
+title: "BO - Community - Wall of Fame"
+weight: 1
 ---
 
-# BO - Hall of Fame - Community Heroes
+# BO - Community - Wall of Fame
 ## Details
 * **Component** : Core
 * **Status** : Automated

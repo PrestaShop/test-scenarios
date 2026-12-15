@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - Sort and pagination"
-weight: 3
+weight: 5
 ---
 
 # BO - Advanced parameters - Email - Sort and pagination

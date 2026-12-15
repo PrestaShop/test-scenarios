@@ -1,9 +1,9 @@
 ---
-title: "GET /admin-api/discounts"
+title: "API : GET /admin-api/discounts"
 weight: 4
 ---
 
-# GET /admin-api/discounts
+# API : GET /admin-api/discounts
 ## Details
 * **Component** : Core
 * **Status** : Automated

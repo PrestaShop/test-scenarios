@@ -1,9 +1,9 @@
 ---
-title: "DELETE /admin-api/categories/{categoryId}/cover"
-weight: 3
+title: "API : DELETE /admin-api/categories/{categoryId}/cover"
+weight: 1
 ---
 
-# DELETE /admin-api/categories/{categoryId}/cover
+# API : DELETE /admin-api/categories/{categoryId}/cover
 ## Details
 * **Component** : Core
 * **Status** : Automated

@@ -1,13 +1,13 @@
 ---
 title: "BO - Discount - Trigger based on the total quantity of products in the cart"
-weight: 3
+weight: 19
 ---
 
 # BO - Discount - Trigger based on the total quantity of products in the cart
 ## Details
 * **Status** : Automated
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8464
-* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/https://github.com/PrestaShop/PrestaShop/blob/develop/tests/UI/campaigns/functional/BO/03_catalog/07_discounts/03_discountV2/09_triggerBasedOnProductsQuantity.ts.ts
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/03_catalog/07_discounts/03_discountV2/09_triggerBasedOnProductsQuantity.ts
 
 ## Steps
 | Step Description | Expected result |

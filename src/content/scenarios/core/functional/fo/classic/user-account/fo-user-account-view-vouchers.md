@@ -1,6 +1,6 @@
 ---
 title: "FO - User account - View vouchers"
-weight: 6
+weight: 4
 ---
 
 # FO - User account - View vouchers

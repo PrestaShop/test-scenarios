@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search - CRUD"
-weight: 5
+weight: 3
 ---
 
 # BO - Shop Parameters - Search - CRUD

@@ -1,9 +1,9 @@
 ---
-title: "Wall of Fame"
+title: "BO - Wall of Fame"
 weight: 10
 ---
 
-# Wall of Fame
+# BO - Wall of Fame
 ## Details
 * **Component** : Core
 * **Status** : Automated

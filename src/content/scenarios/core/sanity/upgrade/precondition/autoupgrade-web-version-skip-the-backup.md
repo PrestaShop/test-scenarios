@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Skip the backup"
-weight: 3
+weight: 5
 ---
 
 # Autoupgrade - Web Version - Skip the backup

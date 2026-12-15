@@ -1,12 +1,13 @@
 ---
-title: "BO - Hall of Fame - Top contributors"
-weight: 1
+title: "BO - Community : Wall of Fame - Top Contributors"
+weight: 3
 ---
 
-# BO - Hall of Fame - Top contributors
+# BO - Community : Wall of Fame - Top Contributors
 ## Details
 * **Status** : Automated
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8547
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/16_wallOfFame/03_topContributors.ts
 
 ## Steps
 | Step Description | Expected result |

@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Merchandise returns tab"
-weight: 2
+weight: 13
 ---
 
 # BO - Order details - Merchandise returns tab

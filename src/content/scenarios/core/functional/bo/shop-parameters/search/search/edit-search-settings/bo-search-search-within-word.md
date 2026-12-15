@@ -1,6 +1,6 @@
 ---
 title: "BO - Search - Search within word"
-weight: 3
+weight: 5
 ---
 
 # BO - Search - Search within word

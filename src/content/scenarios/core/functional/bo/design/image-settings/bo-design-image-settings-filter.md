@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings - Filter"
-weight: 12
+weight: 14
 ---
 
 # BO - Design - Image Settings - Filter

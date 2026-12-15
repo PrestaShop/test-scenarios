@@ -1,9 +1,9 @@
 ---
-title: "Advanced Parameters"
+title: "BO - Advanced Parameters"
 weight: 11
 ---
 
-# Advanced Parameters
+# BO - Advanced Parameters
 ## Details
 * **Component** : Core
 * **Status** : Automated

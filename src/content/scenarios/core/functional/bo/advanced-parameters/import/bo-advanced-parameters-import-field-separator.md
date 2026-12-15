@@ -1,6 +1,6 @@
 ---
 title: " BO - Advanced parameters - Import - Field separator"
-weight: 5
+weight: 8
 ---
 
 #  BO - Advanced parameters - Import - Field separator

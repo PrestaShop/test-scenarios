@@ -7,6 +7,7 @@ weight: 5
 ## Details
 * **Status** : Automated
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8548
+* **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/16_wallOfFame/02_topCompanies.ts
 
 ## Steps
 | Step Description | Expected result |

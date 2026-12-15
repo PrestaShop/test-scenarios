@@ -1,6 +1,6 @@
 ---
 title: "Add a custom currency"
-weight: 8
+weight: 2
 ---
 
 # Add a custom currency

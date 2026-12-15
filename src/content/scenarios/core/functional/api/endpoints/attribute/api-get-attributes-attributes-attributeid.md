@@ -1,9 +1,9 @@
 ---
-title: "GET /admin-api/attributes/attributes/{attributeId}"
-weight: 7
+title: "API : GET /attributes/attributes/{attributeId}"
+weight: 2
 ---
 
-# GET /admin-api/attributes/attributes/{attributeId}
+# API : GET /attributes/attributes/{attributeId}
 ## Details
 * **Component** : Core
 * **Status** : Automated

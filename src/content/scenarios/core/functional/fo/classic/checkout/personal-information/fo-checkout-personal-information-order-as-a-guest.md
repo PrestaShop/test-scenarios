@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Personal Information : Order as a guest"
-weight: 3
+weight: 2
 ---
 
 # FO - Checkout - Personal Information : Order as a guest

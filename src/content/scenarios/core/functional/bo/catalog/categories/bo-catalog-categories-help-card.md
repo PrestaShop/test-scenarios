@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Help card"
-weight: 5
+weight: 4
 ---
 
 # BO - Catalog - Categories - Help card

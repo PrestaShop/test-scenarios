@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Edit and delete product in a list"
-weight: 6
+weight: 1
 ---
 
 # Wishlist module - Edit and delete product in a list

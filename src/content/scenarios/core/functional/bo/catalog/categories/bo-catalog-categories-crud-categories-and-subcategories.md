@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - CRUD Categories And Subcategories"
-weight: 7
+weight: 3
 ---
 
 # BO - Catalog - Categories - CRUD Categories And Subcategories

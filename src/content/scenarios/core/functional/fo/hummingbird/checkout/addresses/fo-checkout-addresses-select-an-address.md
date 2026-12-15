@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Addresses - Select an address"
-weight: 4
+weight: 2
 ---
 
 # FO - Checkout - Addresses - Select an address

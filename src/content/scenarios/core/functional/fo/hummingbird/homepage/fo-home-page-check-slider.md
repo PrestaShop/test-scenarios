@@ -1,6 +1,6 @@
 ---
 title: "FO - Home Page : Check slider"
-weight: 5
+weight: 1
 ---
 
 # FO - Home Page : Check slider

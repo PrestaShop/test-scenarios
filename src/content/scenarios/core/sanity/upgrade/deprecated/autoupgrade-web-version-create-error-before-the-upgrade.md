@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Create error before the upgrade"
-weight: 15
+weight: 12
 ---
 
 # Autoupgrade - Web Version - Create error before the upgrade

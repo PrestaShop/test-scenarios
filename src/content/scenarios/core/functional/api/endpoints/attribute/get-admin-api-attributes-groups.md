@@ -1,6 +1,6 @@
 ---
 title: "GET /admin-api/attributes/groups"
-weight: 9
+weight: 7
 ---
 
 # GET /admin-api/attributes/groups
