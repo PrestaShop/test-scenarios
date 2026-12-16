@@ -1,6 +1,6 @@
 ---
 title: "BO - Order details - Change order status with dropdown"
-weight: 9
+weight: 13
 ---
 
 # BO - Order details - Change order status with dropdown

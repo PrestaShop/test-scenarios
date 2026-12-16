@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Languages - Sort"
-weight: 5
+weight: 3
 ---
 
 # BO - International - Localization - Languages - Sort

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Security - Employee sessions - Filter and sort"
-weight: 3
+weight: 5
 ---
 
 # BO - Advanced parameters - Security - Employee sessions - Filter and sort

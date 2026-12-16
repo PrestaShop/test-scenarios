@@ -1,9 +1,9 @@
 ---
-title: "Categories - CRUD"
-weight: 3
+title: "WS - Categories : CRUD"
+weight: 1
 ---
 
-# Categories - CRUD
+# WS - Categories : CRUD
 ## Details
 * **Component** : Core
 * **Status** : Automated

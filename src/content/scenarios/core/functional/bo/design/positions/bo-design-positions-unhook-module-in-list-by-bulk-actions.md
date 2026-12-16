@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Positions - Unhook module in list by Bulk actions"
-weight: 2
+weight: 6
 ---
 
 # BO - Design - Positions - Unhook module in list by Bulk actions

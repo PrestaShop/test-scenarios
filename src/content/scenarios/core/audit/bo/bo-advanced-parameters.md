@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters"
-weight: 11
+weight: 3
 ---
 
 # BO - Advanced Parameters

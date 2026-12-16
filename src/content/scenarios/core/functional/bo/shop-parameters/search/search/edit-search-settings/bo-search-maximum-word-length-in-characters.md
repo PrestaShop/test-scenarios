@@ -1,6 +1,6 @@
 ---
 title: "BO - Search - Maximum word length (in characters)"
-weight: 4
+weight: 5
 ---
 
 # BO - Search - Maximum word length (in characters)

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Suppliers - CRUD"
-weight: 3
+weight: 2
 ---
 
 # BO - Catalog - Suppliers - CRUD

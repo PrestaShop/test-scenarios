@@ -1,6 +1,6 @@
 ---
 title: "BO - Wall of Fame"
-weight: 10
+weight: 2
 ---
 
 # BO - Wall of Fame

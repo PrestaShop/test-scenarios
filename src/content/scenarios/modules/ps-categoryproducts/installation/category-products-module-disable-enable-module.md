@@ -1,6 +1,6 @@
 ---
 title: "Category products module - Disable/Enable module"
-weight: 5
+weight: 3
 ---
 
 # Category products module - Disable/Enable module

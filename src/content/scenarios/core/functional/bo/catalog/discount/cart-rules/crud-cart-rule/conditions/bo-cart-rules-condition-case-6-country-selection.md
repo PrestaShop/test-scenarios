@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Condition - Case 6 - Country selection"
-weight: 11
+weight: 3
 ---
 
 # BO - Cart rules - Condition - Case 6 - Country selection

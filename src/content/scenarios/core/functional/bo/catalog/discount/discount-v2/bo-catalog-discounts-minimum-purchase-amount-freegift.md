@@ -1,9 +1,9 @@
 ---
-title: "BO - Discount - Minimum purchase amount (Free gift)"
-weight: 8
+title: "BO - Catalog - Discounts : Minimum purchase amount (FreeGift)"
+weight: 21
 ---
 
-# BO - Discount - Minimum purchase amount (Free gift)
+# BO - Catalog - Discounts : Minimum purchase amount (FreeGift)
 ## Details
 * **Status** : Automated
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8488

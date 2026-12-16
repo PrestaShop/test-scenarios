@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Email Theme - Configuration of the whole page"
-weight: 1
+weight: 3
 ---
 
 # BO - Design - Email Theme - Configuration of the whole page

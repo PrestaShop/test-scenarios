@@ -1,9 +1,9 @@
 ---
-title: "DELETE /admin-api/products/images/{imageId}"
-weight: 3
+title: "API : DELETE /admin-api/products/images/{imageId}"
+weight: 10
 ---
 
-# DELETE /admin-api/products/images/{imageId}
+# API : DELETE /admin-api/products/images/{imageId}
 ## Details
 * **Component** : Core
 * **Status** : Automated

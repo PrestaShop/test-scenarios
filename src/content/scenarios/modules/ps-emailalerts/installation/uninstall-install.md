@@ -1,6 +1,6 @@
 ---
 title: "Uninstall/Install"
-weight: 1
+weight: 8
 ---
 
 # Uninstall/Install

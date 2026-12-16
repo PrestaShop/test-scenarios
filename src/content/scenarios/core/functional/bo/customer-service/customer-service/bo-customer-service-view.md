@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service - View"
-weight: 2
+weight: 1
 ---
 
 # BO - Customer Service - View

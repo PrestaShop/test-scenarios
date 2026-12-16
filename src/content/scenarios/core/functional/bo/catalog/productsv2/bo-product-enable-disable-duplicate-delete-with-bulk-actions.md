@@ -1,6 +1,6 @@
 ---
 title: "BO - Product enable - disable - duplicate - delete with bulk actions"
-weight: 6
+weight: 10
 ---
 
 # BO - Product enable - disable - duplicate - delete with bulk actions

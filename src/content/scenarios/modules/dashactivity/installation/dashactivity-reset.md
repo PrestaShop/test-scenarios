@@ -1,6 +1,6 @@
 ---
 title: "dashactivity - Reset"
-weight: 3
+weight: 2
 ---
 
 # dashactivity - Reset

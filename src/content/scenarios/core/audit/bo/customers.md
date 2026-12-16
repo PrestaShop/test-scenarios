@@ -1,6 +1,6 @@
 ---
 title: "Customers"
-weight: 13
+weight: 8
 ---
 
 # Customers

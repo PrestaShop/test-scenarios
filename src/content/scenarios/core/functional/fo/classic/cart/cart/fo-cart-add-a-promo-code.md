@@ -1,6 +1,6 @@
 ---
 title: "FO - Cart - Add a promo code"
-weight: 3
+weight: 2
 ---
 
 # FO - Cart - Add a promo code

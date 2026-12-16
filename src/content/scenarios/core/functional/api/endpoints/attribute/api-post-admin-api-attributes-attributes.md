@@ -1,9 +1,9 @@
 ---
-title: "POST /admin-api/attributes/attributes"
-weight: 3
+title: "API : POST /admin-api/attributes/attributes"
+weight: 5
 ---
 
-# POST /admin-api/attributes/attributes
+# API : POST /admin-api/attributes/attributes
 ## Details
 * **Component** : Core
 * **Status** : Automated

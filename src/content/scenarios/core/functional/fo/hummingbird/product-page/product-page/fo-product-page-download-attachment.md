@@ -1,6 +1,6 @@
 ---
 title: "FO - Product Page - Download attachment"
-weight: 2
+weight: 8
 ---
 
 # FO - Product Page - Download attachment

@@ -1,9 +1,9 @@
 ---
-title: "POST /admin-api/discounts"
+title: "API : POST /admin-api/discounts"
 weight: 1
 ---
 
-# POST /admin-api/discounts
+# API : POST /admin-api/discounts
 ## Details
 * **Component** : Core
 * **Status** : Automated
