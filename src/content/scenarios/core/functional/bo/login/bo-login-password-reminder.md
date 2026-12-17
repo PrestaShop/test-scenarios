@@ -1,9 +1,9 @@
 ---
-title: "BO  - Login- Password reminder"
-weight: 4
+title: "BO - Login : Password reminder"
+weight: 2
 ---
 
-# BO  - Login- Password reminder
+# BO - Login : Password reminder
 ## Details
 * **Component** : Core
 * **Status** : Automated

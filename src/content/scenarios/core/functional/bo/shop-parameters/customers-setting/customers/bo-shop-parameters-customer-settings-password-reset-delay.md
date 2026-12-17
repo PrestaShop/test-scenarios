@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Customer Settings - Password reset delay"
-weight: 4
+title: "BO - Shop Parameters - Customer Settings : Password reset delay"
+weight: 2
 ---
 
-# BO - Shop Parameters - Customer Settings - Password reset delay
+# BO - Shop Parameters - Customer Settings : Password reset delay
 ## Details
 * **Component** : Core
 * **Status** : Automated

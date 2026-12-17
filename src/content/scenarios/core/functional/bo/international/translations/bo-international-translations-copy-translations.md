@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Translations - Copy translations"
-weight: 3
+weight: 2
 ---
 
 # BO - International - Translations - Copy translations

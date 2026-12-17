@@ -1,12 +1,12 @@
 ---
 title: "BO - Delete product"
-weight: 19
+weight: 9
 ---
 
 # BO - Delete product
 ## Details
 * **Component** : Core
-* **Status** : Automated
+* **Status** : Deprecated
 * **Automated on** : 8.1.x, 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-8192
 * **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/sanity/03_productsBO/05_deleteProduct.ts

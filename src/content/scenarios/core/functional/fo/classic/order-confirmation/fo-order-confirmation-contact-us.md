@@ -1,9 +1,9 @@
 ---
-title: "FO - Order confirmation - Contact us"
-weight: 2
+title: "FO - Order confirmation : Contact us"
+weight: 4
 ---
 
-# FO - Order confirmation - Contact us
+# FO - Order confirmation : Contact us
 ## Details
 * **Component** : Core
 * **Status** : Automated

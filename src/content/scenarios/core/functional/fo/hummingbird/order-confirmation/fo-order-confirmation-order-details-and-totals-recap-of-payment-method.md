@@ -1,9 +1,9 @@
 ---
-title: "FO - Order confirmation - Order details and totals - Recap of payment method"
-weight: 6
+title: "FO - Order confirmation : Order details and totals - Recap of payment method"
+weight: 1
 ---
 
-# FO - Order confirmation - Order details and totals - Recap of payment method
+# FO - Order confirmation : Order details and totals - Recap of payment method
 ## Details
 * **Component** : Core
 * **Status** : Automated

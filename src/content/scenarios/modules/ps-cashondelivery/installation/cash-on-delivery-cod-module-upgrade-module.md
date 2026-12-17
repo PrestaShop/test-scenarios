@@ -1,9 +1,9 @@
 ---
-title: "Cash on delivery (COD) module - Upgrade module"
+title: "Cash on delivery (COD) module: Upgrade module"
 weight: 4
 ---
 
-# Cash on delivery (COD) module - Upgrade module
+# Cash on delivery (COD) module: Upgrade module
 ## Details
 * **Component** : ps_cashondelivery
 * **Status** : Automated

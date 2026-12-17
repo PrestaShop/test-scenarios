@@ -1,9 +1,9 @@
 ---
-title: "BO - Shipping - Carriers - Quick Edit status and free shipping"
+title: "BO - Shipping - Carriers : Quick edit status and free shipping"
 weight: 8
 ---
 
-# BO - Shipping - Carriers - Quick Edit status and free shipping
+# BO - Shipping - Carriers : Quick edit status and free shipping
 ## Details
 * **Component** : Core
 * **Status** : Automated

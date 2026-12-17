@@ -1,9 +1,9 @@
 ---
-title: "BO - Cart rules - Actions - Send a free gift"
-weight: 10
+title: "BO - Cart rules - Actions : Send a free gift"
+weight: 11
 ---
 
-# BO - Cart rules - Actions - Send a free gift
+# BO - Cart rules - Actions : Send a free gift
 ## Details
 * **Component** : Core
 * **Status** : Automated

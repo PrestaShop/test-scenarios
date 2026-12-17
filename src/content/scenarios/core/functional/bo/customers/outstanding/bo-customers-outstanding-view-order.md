@@ -1,9 +1,9 @@
 ---
-title: "BO - Customers - Outstanding - View Order"
-weight: 5
+title: "BO - Customers - Outstanding : View order"
+weight: 3
 ---
 
-# BO - Customers - Outstanding - View Order
+# BO - Customers - Outstanding : View order
 ## Details
 * **Component** : Core
 * **Status** : Automated

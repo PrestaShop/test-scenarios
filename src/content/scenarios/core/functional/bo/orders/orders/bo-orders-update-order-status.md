@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Update order status"
-weight: 1
+title: "BO - orders : Update order status"
+weight: 6
 ---
 
-# BO - Orders - Update order status
+# BO - orders : Update order status
 ## Details
 * **Component** : Core
 * **Status** : Automated

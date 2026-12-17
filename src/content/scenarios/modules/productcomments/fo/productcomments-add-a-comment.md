@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Add a comment"
-weight: 3
+weight: 1
 ---
 
 # productcomments - Add a comment

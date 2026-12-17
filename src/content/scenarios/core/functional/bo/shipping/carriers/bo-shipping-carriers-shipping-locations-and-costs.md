@@ -1,9 +1,9 @@
 ---
-title: "BO - Shipping - Carriers - Shipping locations and costs"
+title: "BO - Shipping - Carriers : Shipping locations and costs"
 weight: 6
 ---
 
-# BO - Shipping - Carriers - Shipping locations and costs
+# BO - Shipping - Carriers : Shipping locations and costs
 ## Details
 * **Component** : Core
 * **Status** : Automated

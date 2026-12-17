@@ -1,9 +1,9 @@
 ---
-title: "BO - Modules - GDPR - Customer activity tracking"
-weight: 5
+title: "BO - Modules - GDPR: Customer activity tracking"
+weight: 1
 ---
 
-# BO - Modules - GDPR - Customer activity tracking
+# BO - Modules - GDPR: Customer activity tracking
 ## Details
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x

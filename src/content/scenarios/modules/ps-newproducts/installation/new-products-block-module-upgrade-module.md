@@ -1,9 +1,9 @@
 ---
-title: "New products block module - Upgrade module"
-weight: 5
+title: "New products block module: Upgrade module"
+weight: 4
 ---
 
-# New products block module - Upgrade module
+# New products block module: Upgrade module
 ## Details
 * **Component** : ps_newproducts
 * **Status** : Automated

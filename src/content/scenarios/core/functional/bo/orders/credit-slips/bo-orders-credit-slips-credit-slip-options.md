@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Credit Slips - Credit Slip Options"
-weight: 2
+title: "BO - Orders - Credit slips: Credit slip options"
+weight: 4
 ---
 
-# BO - Orders - Credit Slips - Credit Slip Options
+# BO - Orders - Credit slips: Credit slip options
 ## Details
 * **Component** : Core
 * **Status** : Automated

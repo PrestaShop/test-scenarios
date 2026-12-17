@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Order Settings - Statuses : CRUD Order Status"
-weight: 4
+title: "BO - Shop Parameters - Order Settings - Statuses : CRUD order status"
+weight: 3
 ---
 
-# BO - Shop Parameters - Order Settings - Statuses : CRUD Order Status
+# BO - Shop Parameters - Order Settings - Statuses : CRUD order status
 ## Details
 * **Component** : Core
 * **Status** : Automated

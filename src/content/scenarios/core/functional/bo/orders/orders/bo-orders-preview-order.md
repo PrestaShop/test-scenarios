@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Preview order"
-weight: 6
+title: "BO - Orders : Preview order"
+weight: 5
 ---
 
-# BO - Orders - Preview order
+# BO - Orders : Preview order
 ## Details
 * **Component** : Core
 * **Status** : Automated

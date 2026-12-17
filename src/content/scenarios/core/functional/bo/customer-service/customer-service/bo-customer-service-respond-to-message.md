@@ -1,9 +1,9 @@
 ---
-title: "BO - Customer Service - Respond to message"
+title: "BO - Customer Service : Respond to message"
 weight: 6
 ---
 
-# BO - Customer Service - Respond to message
+# BO - Customer Service : Respond to message
 ## Details
 * **Component** : Core
 * **Status** : Automated

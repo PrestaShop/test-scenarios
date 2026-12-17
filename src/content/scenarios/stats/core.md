@@ -11,7 +11,7 @@ disableToc: true
 | Core > Sanity > Upgrade > Deprecated | 18 | - | - | - | - | - | - | - | 16 | 
 | Core > Sanity > Upgrade > Precondition | 10 | - | - | - | - | - | - | - | - | 
 | Core > Sanity > InstallShop | 1 | - | - | - | - | - | - | 1 | - | 
-| Core > Sanity > ProductsBO | 5 | - | - | - | - | - | - | 5 | - | 
+| Core > Sanity > ProductsBO | 5 | - | - | - | - | - | - | - | 5 | 
 | Core > Sanity > OrdersBO | 2 | - | - | - | - | - | - | 2 | - | 
 | Core > Sanity > CatalogFO | 2 | - | - | - | - | - | - | 2 | - | 
 | Core > Sanity > CartFO | 1 | - | - | - | - | - | - | 1 | - | 
@@ -57,7 +57,7 @@ disableToc: true
 | Core > Functional > BO > Catalog > Files | 3 | - | - | - | - | - | - | 3 | - | 
 | Core > Functional > BO > Catalog > Stocks | 8 | - | - | - | - | 2 | - | 6 | - | 
 | Core > Functional > BO > Catalog > Stocks > Movements | 2 | - | - | - | - | - | - | 2 | - | 
-| Core > Functional > BO > Catalog > ProductsV2 | 22 | - | - | - | - | 1 | - | 21 | - | 
+| Core > Functional > BO > Catalog > ProductsV2 | 22 | - | - | - | - | 1 | - | 20 | 1 | 
 | Core > Functional > BO > Catalog > Attributes And Features > Attributes | 7 | - | - | - | - | 3 | - | 4 | - | 
 | Core > Functional > BO > Catalog > Attributes And Features > Features | 8 | - | - | - | - | 1 | - | 7 | - | 
 | Core > Functional > BO > Catalog > Brands and Suppliers > Brands | 7 | - | - | - | - | 1 | - | 6 | - | 
@@ -72,7 +72,7 @@ disableToc: true
 | Core > Functional > BO > Customers > Addresses | 4 | - | - | - | - | 1 | - | 3 | - | 
 | Core > Functional > BO > Customers > Outstanding | 5 | - | - | - | - | - | - | 5 | - | 
 | Core > Functional > BO > Customer Service > Customer Service | 6 | - | - | - | - | - | - | 6 | - | 
-| Core > Functional > BO > Customer Service > Order Messages | 4 | - | - | - | - | 1 | - | 3 | - | 
+| Core > Functional > BO > Customer Service > Order Messages | 4 | - | - | - | - | 1 | - | 2 | 1 | 
 | Core > Functional > BO > Customer Service > Merchandise returns | 3 | - | - | - | - | - | - | 3 | - | 
 | Core > Functional > BO > Design > Email themes | 3 | - | - | - | - | - | - | 3 | - | 
 | Core > Functional > BO > Design > Pages | 2 | - | - | - | - | - | - | 2 | - | 
@@ -97,7 +97,7 @@ disableToc: true
 | Core > Functional > BO > International > Locations > Countries | 6 | - | - | - | - | - | - | 6 | - | 
 | Core > Functional > BO > International > Locations > States | 5 | - | - | - | - | 3 | - | 2 | - | 
 | Core > Functional > BO > International > Taxes > Taxes | 5 | - | - | - | - | - | - | - | - | 
-| Core > Functional > BO > International > Taxes > Tax Rules | 4 | - | - | - | - | - | - | 4 | - | 
+| Core > Functional > BO > International > Taxes > Tax Rules | 4 | - | - | - | - | - | - | 3 | 1 | 
 | Core > Functional > BO > Advanced Parameters > Performance | 9 | - | - | - | - | 1 | - | 2 | - | 
 | Core > Functional > BO > Advanced Parameters > Informations | 1 | - | - | - | - | - | - | 1 | - | 
 | Core > Functional > BO > Advanced Parameters > Administration | 3 | - | - | - | - | - | - | 3 | - | 
@@ -203,5 +203,5 @@ disableToc: true
 | Core > Audit > BO | 14 | - | - | - | - | - | - | 14 | - | 
 | Core > Audit > FO > classic | 3 | - | - | - | - | - | - | 3 | - | 
 | Core > Audit > FO > hummingbird | 3 | - | - | - | - | - | - | 3 | - | 
-| **Total** | **1017** | **0** | **0** | **9** | **1** | **73** | **19** | **690** | **30** | 
-| **Total** |  | **0%** | **0%** | **0.88%** | **0.10%** | **7.18%** | **1.87%** | **67.85%** | **0%** | 
+| **Total** | **1017** | **0** | **0** | **9** | **1** | **73** | **19** | **682** | **38** | 
+| **Total** |  | **0%** | **0%** | **0.88%** | **0.10%** | **7.18%** | **1.87%** | **67.06%** | **0%** | 

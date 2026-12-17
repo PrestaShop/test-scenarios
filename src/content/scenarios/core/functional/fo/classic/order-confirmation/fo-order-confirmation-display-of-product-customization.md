@@ -1,9 +1,9 @@
 ---
-title: "FO - Order confirmation - Display of product customization"
-weight: 4
+title: "FO - Order confirmation : Display of product customization"
+weight: 1
 ---
 
-# FO - Order confirmation - Display of product customization
+# FO - Order confirmation : Display of product customization
 ## Details
 * **Component** : Core
 * **Status** : Automated

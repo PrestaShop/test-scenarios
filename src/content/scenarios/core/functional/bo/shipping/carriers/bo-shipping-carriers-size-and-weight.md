@@ -1,9 +1,9 @@
 ---
-title: "BO - Shipping - Carriers - Size and weight"
+title: "BO - Shipping - Carriers : Size and weight"
 weight: 7
 ---
 
-# BO - Shipping - Carriers - Size and weight
+# BO - Shipping - Carriers : Size and weight
 ## Details
 * **Component** : Core
 * **Status** : Automated

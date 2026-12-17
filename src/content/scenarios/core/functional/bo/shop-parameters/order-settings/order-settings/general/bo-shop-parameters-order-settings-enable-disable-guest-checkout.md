@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Order Settings - Enable / disable guest checkout"
-weight: 8
+title: "BO - Shop Parameters - Order Settings : Enable/Disable guest checkout"
+weight: 6
 ---
 
-# BO - Shop Parameters - Order Settings - Enable / disable guest checkout
+# BO - Shop Parameters - Order Settings : Enable/Disable guest checkout
 ## Details
 * **Component** : Core
 * **Status** : Automated

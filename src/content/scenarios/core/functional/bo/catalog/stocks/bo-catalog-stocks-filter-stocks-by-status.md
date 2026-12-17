@@ -1,9 +1,9 @@
 ---
-title: "BO - Catalog - Stocks - Filter Stocks by Status"
-weight: 5
+title: "BO - Catalog - Stocks : Filter stocks by status"
+weight: 8
 ---
 
-# BO - Catalog - Stocks - Filter Stocks by Status
+# BO - Catalog - Stocks : Filter stocks by status
 ## Details
 * **Component** : Core
 * **Status** : Automated

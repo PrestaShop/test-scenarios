@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Shopping carts - View carts"
+title: "BO - Orders - Shopping carts : View carts"
 weight: 5
 ---
 
-# BO - Orders - Shopping carts - View carts
+# BO - Orders - Shopping carts : View carts
 ## Details
 * **Component** : Core
 * **Status** : Automated

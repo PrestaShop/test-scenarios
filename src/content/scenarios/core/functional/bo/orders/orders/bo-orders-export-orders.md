@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Export Orders"
-weight: 9
+title: "BO - Orders : Export orders"
+weight: 2
 ---
 
-# BO - Orders - Export Orders
+# BO - Orders : Export orders
 ## Details
 * **Component** : Core
 * **Status** : Automated

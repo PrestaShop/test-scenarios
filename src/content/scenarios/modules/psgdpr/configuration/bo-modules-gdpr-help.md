@@ -1,9 +1,9 @@
 ---
-title: "BO - Modules - GDPR - Help"
-weight: 1
+title: "BO - Modules - GDPR: Help"
+weight: 5
 ---
 
-# BO - Modules - GDPR - Help
+# BO - Modules - GDPR: Help
 ## Details
 * **Component** : Core
 * **Status** : Automated

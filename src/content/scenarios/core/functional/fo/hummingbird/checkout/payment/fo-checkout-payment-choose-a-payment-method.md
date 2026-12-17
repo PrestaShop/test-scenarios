@@ -1,9 +1,9 @@
 ---
-title: "FO - Checkout - Payment - Choose a payment method"
+title: "FO - Checkout - Payment : Choose a payment method"
 weight: 1
 ---
 
-# FO - Checkout - Payment - Choose a payment method
+# FO - Checkout - Payment : Choose a payment method
 ## Details
 * **Component** : Core
 * **Status** : Automated

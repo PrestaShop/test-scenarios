@@ -1,9 +1,9 @@
 ---
-title: "BO - Design - Email Theme - Back to configuration link"
-weight: 1
+title: "BO - Design - Email Theme : Back to configuration link"
+weight: 3
 ---
 
-# BO - Design - Email Theme - Back to configuration link
+# BO - Design - Email Theme : Back to configuration link
 ## Details
 * **Component** : Core
 * **Status** : Automated

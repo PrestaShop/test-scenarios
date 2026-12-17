@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Product Settings - Enable, disable, force update friendly url"
-weight: 5
+title: "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL"
+weight: 2
 ---
 
-# BO - Shop Parameters - Product Settings - Enable, disable, force update friendly url
+# BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL
 ## Details
 * **Component** : Core
 * **Status** : Automated

@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Search - Indexing - Set a cron job"
+title: "BO - Shop Parameters - Search - Indexing: Set a cron job"
 weight: 3
 ---
 
-# BO - Shop Parameters - Search - Indexing - Set a cron job
+# BO - Shop Parameters - Search - Indexing: Set a cron job
 ## Details
 * **Component** : Core
 * **Status** : Automated

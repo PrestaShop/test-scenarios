@@ -1,9 +1,9 @@
 ---
-title: "FO - Contact us - Add attachment"
+title: "FO - Contact us : Add attachment"
 weight: 3
 ---
 
-# FO - Contact us - Add attachment
+# FO - Contact us : Add attachment
 ## Details
 * **Component** : Core
 * **Status** : Automated

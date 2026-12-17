@@ -1,9 +1,9 @@
 ---
-title: "BO - Advanced Parameters - Performance - Optional features"
-weight: 9
+title: "BO - Advanced Parameters - Performance : Optional features"
+weight: 5
 ---
 
-# BO - Advanced Parameters - Performance - Optional features
+# BO - Advanced Parameters - Performance : Optional features
 ## Details
 * **Component** : Core
 * **Status** : Automated

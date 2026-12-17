@@ -1,6 +1,6 @@
 ---
 title: "ps_customtext - Uninstall/Install"
-weight: 1
+weight: 2
 ---
 
 # ps_customtext - Uninstall/Install

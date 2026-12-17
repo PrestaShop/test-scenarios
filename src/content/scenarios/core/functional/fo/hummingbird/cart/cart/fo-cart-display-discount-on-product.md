@@ -1,9 +1,9 @@
 ---
-title: "FO - Cart - Display discount on product"
-weight: 4
+title: "FO - Cart : Display discount on product"
+weight: 1
 ---
 
-# FO - Cart - Display discount on product
+# FO - Cart : Display discount on product
 ## Details
 * **Component** : Core
 * **Status** : Automated

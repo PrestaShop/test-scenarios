@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Invoices - Enable/Disable Tax Breakdown"
-weight: 5
+title: "BO - Orders - Invoices : Enable/Disable tax breakdown"
+weight: 6
 ---
 
-# BO - Orders - Invoices - Enable/Disable Tax Breakdown
+# BO - Orders - Invoices : Enable/Disable tax breakdown
 ## Details
 * **Component** : Core
 * **Status** : Automated

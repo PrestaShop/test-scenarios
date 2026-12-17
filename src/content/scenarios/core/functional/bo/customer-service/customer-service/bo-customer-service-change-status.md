@@ -1,9 +1,9 @@
 ---
-title: "BO - Customer Service - Change status"
-weight: 3
+title: "BO - Customer Service : Change status"
+weight: 4
 ---
 
-# BO - Customer Service - Change status
+# BO - Customer Service : Change status
 ## Details
 * **Component** : Core
 * **Status** : Automated

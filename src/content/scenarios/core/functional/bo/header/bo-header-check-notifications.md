@@ -1,9 +1,9 @@
 ---
-title: "BO - Header - Check notifications"
-weight: 3
+title: "BO - Header : Check notifications"
+weight: 6
 ---
 
-# BO - Header - Check notifications
+# BO - Header : Check notifications
 ## Details
 * **Component** : Core
 * **Status** : Automated

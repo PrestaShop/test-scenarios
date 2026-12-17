@@ -1,9 +1,9 @@
 ---
-title: "BO - Cart rules - Actions - Apply a discount to Order (without shipping)"
-weight: 6
+title: "BO - Cart rules - Actions : Apply a discount to Order (without shipping)"
+weight: 8
 ---
 
-# BO - Cart rules - Actions - Apply a discount to Order (without shipping)
+# BO - Cart rules - Actions : Apply a discount to Order (without shipping)
 ## Details
 * **Component** : Core
 * **Status** : Automated

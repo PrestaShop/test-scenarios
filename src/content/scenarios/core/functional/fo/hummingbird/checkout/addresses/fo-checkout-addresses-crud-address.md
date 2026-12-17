@@ -1,9 +1,9 @@
 ---
-title: "FO - Checkout - Addresses - CRUD address"
+title: "FO - Checkout - Addresses : CRUD address"
 weight: 4
 ---
 
-# FO - Checkout - Addresses - CRUD address
+# FO - Checkout - Addresses : CRUD address
 ## Details
 * **Component** : Core
 * **Status** : Automated

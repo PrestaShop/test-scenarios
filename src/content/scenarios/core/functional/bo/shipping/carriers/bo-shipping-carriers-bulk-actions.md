@@ -1,9 +1,9 @@
 ---
-title: "BO - Shipping - Carriers - Bulk actions"
+title: "BO - Shipping - Carriers : Bulk actions"
 weight: 2
 ---
 
-# BO - Shipping - Carriers - Bulk actions
+# BO - Shipping - Carriers : Bulk actions
 ## Details
 * **Component** : Core
 * **Status** : Automated

@@ -1,9 +1,9 @@
 ---
-title: "BO - Cart rules - Actions - Exclude discounted products"
+title: "BO - Cart rules - Actions : Exclude discounted products"
 weight: 2
 ---
 
-# BO - Cart rules - Actions - Exclude discounted products
+# BO - Cart rules - Actions : Exclude discounted products
 ## Details
 * **Component** : Core
 * **Status** : Automated

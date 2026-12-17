@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Order Settings - Terms and conditions"
-weight: 1
+title: "BO - Shop Parameters - Order Settings : Terms and conditions"
+weight: 3
 ---
 
-# BO - Shop Parameters - Order Settings - Terms and conditions
+# BO - Shop Parameters - Order Settings : Terms and conditions
 ## Details
 * **Component** : Core
 * **Status** : Automated

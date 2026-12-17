@@ -1,9 +1,9 @@
 ---
-title: "BO - Cart rules - Actions - Apply a discount percent(%)"
-weight: 4
+title: "BO - Cart rules - Actions : Apply a discount percent(%)"
+weight: 5
 ---
 
-# BO - Cart rules - Actions - Apply a discount percent(%)
+# BO - Cart rules - Actions : Apply a discount percent(%)
 ## Details
 * **Component** : Core
 * **Status** : Automated

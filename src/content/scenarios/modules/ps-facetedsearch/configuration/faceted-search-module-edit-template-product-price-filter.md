@@ -1,9 +1,9 @@
 ---
-title: "Faceted search module - Edit template - Product price filter"
-weight: 18
+title: "Faceted search module - Edit template - Product Price filter"
+weight: 7
 ---
 
-# Faceted search module - Edit template - Product price filter
+# Faceted search module - Edit template - Product Price filter
 ## Details
 * **Component** : ps_facetedsearch
 * **Status** : Automated

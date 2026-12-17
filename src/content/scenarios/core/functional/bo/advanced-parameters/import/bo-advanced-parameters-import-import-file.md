@@ -1,9 +1,9 @@
 ---
-title: "BO - Advanced parameters - Import - Import file"
-weight: 9
+title: "BO - Advanced Parameters - Import : Import file"
+weight: 11
 ---
 
-# BO - Advanced parameters - Import - Import file
+# BO - Advanced Parameters - Import : Import file
 ## Details
 * **Component** : Core
 * **Status** : Automated

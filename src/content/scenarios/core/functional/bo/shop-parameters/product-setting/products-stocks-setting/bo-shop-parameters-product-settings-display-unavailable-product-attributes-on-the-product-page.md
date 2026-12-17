@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Product Settings - Display unavailable product attributes on the product page"
-weight: 3
+title: "BO - Shop Parameters - Product Settings : Display unavailable product attributes on the product page"
+weight: 10
 ---
 
-# BO - Shop Parameters - Product Settings - Display unavailable product attributes on the product page
+# BO - Shop Parameters - Product Settings : Display unavailable product attributes on the product page
 ## Details
 * **Component** : Core
 * **Status** : Automated

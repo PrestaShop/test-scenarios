@@ -1,9 +1,9 @@
 ---
-title: "BO - Design - Theme & Logo - Add new theme"
-weight: 4
+title: "BO - Design - Theme & Logo : Add new theme"
+weight: 6
 ---
 
-# BO - Design - Theme & Logo - Add new theme
+# BO - Design - Theme & Logo : Add new theme
 ## Details
 * **Component** : Core
 * **Status** : Automated

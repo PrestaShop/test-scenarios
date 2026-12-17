@@ -1,9 +1,9 @@
 ---
-title: "BO - Customer Service - Merchandise returns - Update status"
-weight: 2
+title: "BO - Customer Service - Merchandise Returns : Update status"
+weight: 3
 ---
 
-# BO - Customer Service - Merchandise returns - Update status
+# BO - Customer Service - Merchandise Returns : Update status
 ## Details
 * **Component** : Core
 * **Status** : Automated

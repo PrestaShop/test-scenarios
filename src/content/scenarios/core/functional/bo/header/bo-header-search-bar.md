@@ -1,9 +1,9 @@
 ---
-title: "BO - Header - Search bar"
+title: "BO - Header : Search bar"
 weight: 5
 ---
 
-# BO - Header - Search bar
+# BO - Header : Search bar
 ## Details
 * **Component** : Core
 * **Status** : Automated

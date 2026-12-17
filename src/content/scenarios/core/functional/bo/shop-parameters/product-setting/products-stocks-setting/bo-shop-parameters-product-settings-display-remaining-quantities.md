@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Product Settings - Display remaining quantities"
-weight: 6
+title: "BO - Shop Parameters - Product Settings : Display remaining quantities"
+weight: 3
 ---
 
-# BO - Shop Parameters - Product Settings - Display remaining quantities
+# BO - Shop Parameters - Product Settings : Display remaining quantities
 ## Details
 * **Component** : Core
 * **Status** : Automated

@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Product Settings - Display notifications"
-weight: 6
+title: "BO - Shop Parameters - Product Settings : Display notifications"
+weight: 1
 ---
 
-# BO - Shop Parameters - Product Settings - Display notifications
+# BO - Shop Parameters - Product Settings : Display notifications
 ## Details
 * **Component** : Core
 * **Status** : Automated

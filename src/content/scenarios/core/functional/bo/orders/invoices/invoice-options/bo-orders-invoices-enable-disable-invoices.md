@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Invoices - Enable/Disable Invoices"
-weight: 6
+title: "BO - Orders - Invoices : Enable/Disable invoices"
+weight: 1
 ---
 
-# BO - Orders - Invoices - Enable/Disable Invoices
+# BO - Orders - Invoices : Enable/Disable invoices
 ## Details
 * **Component** : Core
 * **Status** : Automated

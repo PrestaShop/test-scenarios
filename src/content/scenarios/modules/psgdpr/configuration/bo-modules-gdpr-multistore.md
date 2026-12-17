@@ -1,9 +1,9 @@
 ---
-title: "BO - Modules - GDPR - Multistore"
-weight: 2
+title: "BO - Modules - GDPR : Multistore"
+weight: 4
 ---
 
-# BO - Modules - GDPR - Multistore
+# BO - Modules - GDPR : Multistore
 ## Details
 * **Component** : psgdpr
 * **Status** : Automated

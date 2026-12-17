@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Sort orders"
-weight: 10
+title: "BO - Orders : Sort orders"
+weight: 4
 ---
 
-# BO - Orders - Sort orders
+# BO - Orders : Sort orders
 ## Details
 * **Component** : Core
 * **Status** : Automated

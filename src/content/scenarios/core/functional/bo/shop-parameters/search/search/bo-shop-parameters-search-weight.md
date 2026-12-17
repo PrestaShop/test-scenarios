@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Search - Weight"
-weight: 5
+title: "BO - Shop Parameters - Search: Weight"
+weight: 4
 ---
 
-# BO - Shop Parameters - Search - Weight
+# BO - Shop Parameters - Search: Weight
 ## Details
 * **Component** : Core
 * **Status** : Automated

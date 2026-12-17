@@ -1,9 +1,9 @@
 ---
-title: "BO - Customer Service - Merchandise returns - Delete product"
-weight: 3
+title: "BO - Customer Service - Merchandise Returns : Delete product"
+weight: 1
 ---
 
-# BO - Customer Service - Merchandise returns - Delete product
+# BO - Customer Service - Merchandise Returns : Delete product
 ## Details
 * **Component** : Core
 * **Status** : Automated

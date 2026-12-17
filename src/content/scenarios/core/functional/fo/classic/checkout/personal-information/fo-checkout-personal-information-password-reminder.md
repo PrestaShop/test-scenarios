@@ -1,9 +1,9 @@
 ---
-title: "FO - Checkout - Personal Information - Password reminder"
-weight: 3
+title: "FO - Checkout - Personal information : Password reminder"
+weight: 1
 ---
 
-# FO - Checkout - Personal Information - Password reminder
+# FO - Checkout - Personal information : Password reminder
 ## Details
 * **Component** : Core
 * **Status** : Automated

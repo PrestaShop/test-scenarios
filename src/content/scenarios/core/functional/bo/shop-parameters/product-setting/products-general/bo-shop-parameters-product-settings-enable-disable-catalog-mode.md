@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Product Settings - Enable, disable catalog mode"
-weight: 6
+title: "BO - Shop Parameters - Product Settings : Enable/Disable catalog mode"
+weight: 1
 ---
 
-# BO - Shop Parameters - Product Settings - Enable, disable catalog mode
+# BO - Shop Parameters - Product Settings : Enable/Disable catalog mode
 ## Details
 * **Component** : Core
 * **Status** : Automated

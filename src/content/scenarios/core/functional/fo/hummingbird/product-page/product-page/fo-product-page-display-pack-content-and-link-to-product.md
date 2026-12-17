@@ -1,9 +1,9 @@
 ---
-title: "FO - Product Page - Display pack content and link to product"
-weight: 10
+title: "FO - Product Page : Display pack content and link to product"
+weight: 1
 ---
 
-# FO - Product Page - Display pack content and link to product
+# FO - Product Page : Display pack content and link to product
 ## Details
 * **Component** : Core
 * **Status** : Automated

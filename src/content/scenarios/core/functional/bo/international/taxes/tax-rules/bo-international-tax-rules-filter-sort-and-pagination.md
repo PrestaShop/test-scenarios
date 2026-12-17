@@ -1,9 +1,9 @@
 ---
-title: "BO - International - Tax Rules - Filter, sort and pagination"
-weight: 4
+title: "BO - International - Tax rules : Filter, sort and pagination"
+weight: 2
 ---
 
-# BO - International - Tax Rules - Filter, sort and pagination
+# BO - International - Tax rules : Filter, sort and pagination
 ## Details
 * **Component** : Core
 * **Status** : Automated

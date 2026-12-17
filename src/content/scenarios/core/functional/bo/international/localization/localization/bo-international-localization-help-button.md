@@ -1,9 +1,9 @@
 ---
-title: "BO - International - Localization - Help button"
-weight: 4
+title: "BO - International - Localization : Help Button"
+weight: 5
 ---
 
-# BO - International - Localization - Help button
+# BO - International - Localization : Help Button
 ## Details
 * **Component** : Core
 * **Status** : Automated

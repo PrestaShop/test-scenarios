@@ -1,9 +1,9 @@
 ---
-title: "BO - Shipping - Carriers - General Settings"
+title: "BO - Shipping - Carriers : General Settings"
 weight: 1
 ---
 
-# BO - Shipping - Carriers - General Settings
+# BO - Shipping - Carriers : General Settings
 ## Details
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x

@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Invoices - Enable/Disable Current Year"
-weight: 4
+title: "BO - Orders - Invoices : Enable/Disable current year"
+weight: 2
 ---
 
-# BO - Orders - Invoices - Enable/Disable Current Year
+# BO - Orders - Invoices : Enable/Disable current year
 ## Details
 * **Component** : Core
 * **Status** : Automated

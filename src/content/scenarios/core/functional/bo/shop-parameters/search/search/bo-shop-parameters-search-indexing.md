@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Search - Indexing"
-weight: 4
+title: "BO - Shop Parameters - Search : Indexing"
+weight: 5
 ---
 
-# BO - Shop Parameters - Search - Indexing
+# BO - Shop Parameters - Search : Indexing
 ## Details
 * **Component** : Core
 * **Status** : Automated

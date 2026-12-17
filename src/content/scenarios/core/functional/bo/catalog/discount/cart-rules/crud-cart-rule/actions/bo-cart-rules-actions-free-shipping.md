@@ -1,9 +1,9 @@
 ---
-title: "BO - Cart rules - Actions - Free shipping"
+title: "BO - Cart rules - Actions : Free shipping"
 weight: 1
 ---
 
-# BO - Cart rules - Actions - Free shipping
+# BO - Cart rules - Actions : Free shipping
 ## Details
 * **Component** : Core
 * **Status** : Automated

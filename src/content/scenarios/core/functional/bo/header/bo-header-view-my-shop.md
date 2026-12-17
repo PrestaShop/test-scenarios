@@ -1,9 +1,9 @@
 ---
-title: "BO - Header - View my shop"
-weight: 6
+title: "BO - Header : View My Shop"
+weight: 2
 ---
 
-# BO - Header - View my shop
+# BO - Header : View My Shop
 ## Details
 * **Component** : Core
 * **Status** : Automated

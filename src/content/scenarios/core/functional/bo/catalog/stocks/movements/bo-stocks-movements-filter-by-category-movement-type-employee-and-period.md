@@ -1,9 +1,9 @@
 ---
-title: "BO - Stocks - Movements - Filter by category, movement type, employee and period"
-weight: 1
+title: "BO - Stocks - Movements : Filter by category, movement type, employee and period"
+weight: 2
 ---
 
-# BO - Stocks - Movements - Filter by category, movement type, employee and period
+# BO - Stocks - Movements : Filter by category, movement type, employee and period
 ## Details
 * **Component** : Core
 * **Status** : Automated

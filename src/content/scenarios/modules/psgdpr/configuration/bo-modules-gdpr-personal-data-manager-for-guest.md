@@ -1,9 +1,9 @@
 ---
-title: "BO - Modules - GDPR - Personal data manager for guest"
-weight: 6
+title: "BO - Modules - GDPR: Personal data manager for guest"
+weight: 8
 ---
 
-# BO - Modules - GDPR - Personal data manager for guest
+# BO - Modules - GDPR: Personal data manager for guest
 ## Details
 * **Status** : Automated
 * **Automated on** : 9.0.x, 9.1.x, 9.2.x, 9.3.x

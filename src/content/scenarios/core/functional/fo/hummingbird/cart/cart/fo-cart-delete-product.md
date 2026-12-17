@@ -1,9 +1,9 @@
 ---
-title: "FO - Cart - Delete product"
-weight: 3
+title: "FO - Cart : Delete product"
+weight: 5
 ---
 
-# FO - Cart - Delete product
+# FO - Cart : Delete product
 ## Details
 * **Component** : Core
 * **Status** : Automated

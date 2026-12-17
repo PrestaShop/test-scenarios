@@ -1,9 +1,9 @@
 ---
-title: "BO - Orders - Delivery Slips - Enable/Disable Product Image"
+title: "BO - Orders - Delivery slips : Enable/Disable product image"
 weight: 1
 ---
 
-# BO - Orders - Delivery Slips - Enable/Disable Product Image
+# BO - Orders - Delivery slips : Enable/Disable product image
 ## Details
 * **Component** : Core
 * **Status** : Automated

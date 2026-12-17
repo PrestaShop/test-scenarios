@@ -1,9 +1,9 @@
 ---
-title: "BO - International - Localization - Geolocation - Update IP address whitelist"
-weight: 1
+title: "BO - International - Localization - Geolocation: Update IP address whitelist"
+weight: 2
 ---
 
-# BO - International - Localization - Geolocation - Update IP address whitelist
+# BO - International - Localization - Geolocation: Update IP address whitelist
 ## Details
 * **Component** : Core
 * **Status** : Automated

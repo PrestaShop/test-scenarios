@@ -1,9 +1,9 @@
 ---
-title: "BO - Design - Image Settings - Check base image format "
+title: "BO - Design - Image Settings - Check base image format"
 weight: 2
 ---
 
-# BO - Design - Image Settings - Check base image format 
+# BO - Design - Image Settings - Check base image format
 ## Details
 * **Component** : Core
 * **Status** : Automated

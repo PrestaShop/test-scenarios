@@ -1,9 +1,9 @@
 ---
-title: "FO - Newsletter - Subscribe to newsletter"
+title: "FO - Newsletter : Subscribe to Newsletter"
 weight: 1
 ---
 
-# FO - Newsletter - Subscribe to newsletter
+# FO - Newsletter : Subscribe to Newsletter
 ## Details
 * **Component** : Core
 * **Status** : Automated

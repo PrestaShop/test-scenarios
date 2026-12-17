@@ -1,9 +1,9 @@
 ---
-title: "Faceted search module - Show unavailable, out of stock last\'s field configuration"
-weight: 16
+title: "Faceted search module: Show unavailable, out of stock last\'s field configuration"
+weight: 4
 ---
 
-# Faceted search module - Show unavailable, out of stock last\'s field configuration
+# Faceted search module: Show unavailable, out of stock last\'s field configuration
 ## Details
 * **Component** : ps_facetedsearch
 * **Status** : Automated

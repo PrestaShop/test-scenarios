@@ -1,9 +1,9 @@
 ---
-title: "Faceted search module - Show products only from default category\'s field configuration"
-weight: 10
+title: "Faceted search module: Show products only from default category\'s field configuration"
+weight: 21
 ---
 
-# Faceted search module - Show products only from default category\'s field configuration
+# Faceted search module: Show products only from default category\'s field configuration
 ## Details
 * **Component** : ps_facetedsearch
 * **Status** : Automated

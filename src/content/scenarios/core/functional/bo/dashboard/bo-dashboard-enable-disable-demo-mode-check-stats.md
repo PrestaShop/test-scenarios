@@ -1,9 +1,9 @@
 ---
-title: "BO - Dashboard - Enable/Disable demo mode + check stats"
-weight: 2
+title: "BO - Dashboard : Enable/Disable demo mode & check stats"
+weight: 5
 ---
 
-# BO - Dashboard - Enable/Disable demo mode + check stats
+# BO - Dashboard : Enable/Disable demo mode & check stats
 ## Details
 * **Component** : Core
 * **Status** : Automated

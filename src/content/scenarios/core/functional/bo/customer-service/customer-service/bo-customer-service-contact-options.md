@@ -1,9 +1,9 @@
 ---
-title: "BO - Customer Service - Contact options"
-weight: 2
+title: "BO - Customer Service : Contact options"
+weight: 3
 ---
 
-# BO - Customer Service - Contact options
+# BO - Customer Service : Contact options
 ## Details
 * **Component** : Core
 * **Status** : Automated

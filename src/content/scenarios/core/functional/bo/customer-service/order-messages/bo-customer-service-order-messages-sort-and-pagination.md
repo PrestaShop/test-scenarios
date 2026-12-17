@@ -1,12 +1,12 @@
 ---
 title: "BO - Customer Service - Order Messages - Sort and Pagination"
-weight: 2
+weight: 4
 ---
 
 # BO - Customer Service - Order Messages - Sort and Pagination
 ## Details
 * **Component** : Core
-* **Status** : Automated
+* **Status** : Deprecated
 * **Automated on** : 1.7.7.x, 1.7.8.x, 8.0.x, 8.1.x, 9.0.x, 9.1.x, 9.2.x, 9.3.x
 * **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-7626
 * **Test** : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/functional/BO/05_customerService/02_orderMessages/03_paginationAndSortOrderMessages.ts

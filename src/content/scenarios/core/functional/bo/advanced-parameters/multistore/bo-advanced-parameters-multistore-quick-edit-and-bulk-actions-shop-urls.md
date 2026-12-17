@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Multistore : Quick edit and bulk actions shop Urls"
-weight: 4
+weight: 2
 ---
 
 # BO - Advanced Parameters - Multistore : Quick edit and bulk actions shop Urls

@@ -1,9 +1,9 @@
 ---
-title: "BO - Advanced Parameters - Performance - Clear cache"
-weight: 1
+title: "BO - Advanced Parameters - Performance : Clear cache"
+weight: 7
 ---
 
-# BO - Advanced Parameters - Performance - Clear cache
+# BO - Advanced Parameters - Performance : Clear cache
 ## Details
 * **Component** : Core
 * **Status** : Automated

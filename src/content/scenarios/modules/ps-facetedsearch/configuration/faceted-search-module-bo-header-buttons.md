@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - BO header buttons"
-weight: 15
+weight: 16
 ---
 
 # Faceted search module - BO header buttons

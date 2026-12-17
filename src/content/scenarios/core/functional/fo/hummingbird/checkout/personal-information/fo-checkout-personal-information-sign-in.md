@@ -1,9 +1,9 @@
 ---
-title: "FO - Checkout - Personal Information - Sign in"
-weight: 4
+title: "FO - Checkout - Personal information : Sign in"
+weight: 1
 ---
 
-# FO - Checkout - Personal Information - Sign in
+# FO - Checkout - Personal information : Sign in
 ## Details
 * **Component** : Core
 * **Status** : Automated

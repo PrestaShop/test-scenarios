@@ -1,9 +1,9 @@
 ---
-title: "BO - Cart rules - Actions - Apply a discount to Selected product(s) "
-weight: 11
+title: "BO - Cart rules - Actions : Apply a discount to Selected product(s)"
+weight: 3
 ---
 
-# BO - Cart rules - Actions - Apply a discount to Selected product(s) 
+# BO - Cart rules - Actions : Apply a discount to Selected product(s)
 ## Details
 * **Component** : Core
 * **Status** : Automated

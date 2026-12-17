@@ -1,9 +1,9 @@
 ---
-title: "BO - Design - Email Theme - Configuration of the whole page"
-weight: 3
+title: "BO - Design - Email Theme : Configuration of the whole page"
+weight: 2
 ---
 
-# BO - Design - Email Theme - Configuration of the whole page
+# BO - Design - Email Theme : Configuration of the whole page
 ## Details
 * **Component** : Core
 * **Status** : Automated

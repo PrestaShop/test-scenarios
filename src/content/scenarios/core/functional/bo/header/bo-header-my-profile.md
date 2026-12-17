@@ -1,9 +1,9 @@
 ---
-title: "BO - Header - My Profile"
-weight: 1
+title: "BO - Header : My profile"
+weight: 3
 ---
 
-# BO - Header - My Profile
+# BO - Header : My profile
 ## Details
 * **Component** : Core
 * **Status** : Automated

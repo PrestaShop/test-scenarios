@@ -1,9 +1,9 @@
 ---
-title: "BO - International - Localization - Update default language"
-weight: 7
+title: "BO - International - Localization : Update default language"
+weight: 6
 ---
 
-# BO - International - Localization - Update default language
+# BO - International - Localization : Update default language
 ## Details
 * **Component** : Core
 * **Status** : Automated

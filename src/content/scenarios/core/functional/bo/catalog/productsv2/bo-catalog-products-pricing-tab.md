@@ -1,9 +1,9 @@
 ---
-title: "BO - Catalog - Products : Pricing Tab"
-weight: 13
+title: "BO - Catalog - Products : Pricing tab"
+weight: 18
 ---
 
-# BO - Catalog - Products : Pricing Tab
+# BO - Catalog - Products : Pricing tab
 ## Details
 * **Component** : Core
 * **Status** : Automated

@@ -1,9 +1,9 @@
 ---
-title: "BO - Design - Image Settings - Delete actions"
+title: "BO - Design - Image Settings : Delete Actions"
 weight: 1
 ---
 
-# BO - Design - Image Settings - Delete actions
+# BO - Design - Image Settings : Delete Actions
 ## Details
 * **Component** : Core
 * **Status** : Automated

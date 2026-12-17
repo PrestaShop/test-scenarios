@@ -1,9 +1,9 @@
 ---
-title: "BO - Shop Parameters - Order Settings - Enable / disable reordering option"
-weight: 7
+title: "BO - Shop Parameters - Order Settings : Enable/Disable reordering option"
+weight: 9
 ---
 
-# BO - Shop Parameters - Order Settings - Enable / disable reordering option
+# BO - Shop Parameters - Order Settings : Enable/Disable reordering option
 ## Details
 * **Component** : Core
 * **Status** : Automated
