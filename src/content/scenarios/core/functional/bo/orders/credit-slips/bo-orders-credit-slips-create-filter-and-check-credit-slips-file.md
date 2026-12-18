@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Credit slips : Create, filter and check credit slips file"
-weight: 1
+weight: 3
 ---
 
 # BO - Orders - Credit slips : Create, filter and check credit slips file

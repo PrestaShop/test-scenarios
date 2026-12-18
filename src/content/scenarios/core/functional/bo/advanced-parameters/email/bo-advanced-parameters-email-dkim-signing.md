@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - DKIM signing"
-weight: 8
+weight: 5
 ---
 
 # BO - Advanced parameters - Email - DKIM signing

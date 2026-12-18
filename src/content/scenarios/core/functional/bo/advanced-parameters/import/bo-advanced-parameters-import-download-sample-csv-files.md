@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Import : Download sample csv files"
-weight: 10
+weight: 8
 ---
 
 # BO - Advanced Parameters - Import : Download sample csv files

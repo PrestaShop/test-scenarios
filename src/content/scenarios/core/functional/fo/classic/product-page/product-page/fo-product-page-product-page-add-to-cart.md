@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Add to cart"
-weight: 1
+weight: 6
 ---
 
 # FO - Product page - Product page : Add to cart

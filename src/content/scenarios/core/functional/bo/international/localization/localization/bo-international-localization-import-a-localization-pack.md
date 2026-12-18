@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization : Import a localization pack"
-weight: 7
+weight: 3
 ---
 
 # BO - International - Localization : Import a localization pack

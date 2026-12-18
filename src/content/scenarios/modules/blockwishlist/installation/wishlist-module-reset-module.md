@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Reset module"
-weight: 3
+weight: 6
 ---
 
 # Wishlist module - Reset module

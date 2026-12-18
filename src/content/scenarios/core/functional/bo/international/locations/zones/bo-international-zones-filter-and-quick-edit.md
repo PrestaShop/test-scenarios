@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Zones : Filter and quick edit"
-weight: 1
+weight: 2
 ---
 
 # BO - International - Zones : Filter and quick edit

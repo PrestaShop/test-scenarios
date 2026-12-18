@@ -1,6 +1,6 @@
 ---
 title: "ps_googleanalytics - Uninstall and delete"
-weight: 2
+weight: 4
 ---
 
 # ps_googleanalytics - Uninstall and delete

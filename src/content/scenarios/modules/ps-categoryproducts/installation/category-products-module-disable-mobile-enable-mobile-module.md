@@ -1,6 +1,6 @@
 ---
 title: "Category products module - Disable Mobile/Enable Mobile module"
-weight: 6
+weight: 1
 ---
 
 # Category products module - Disable Mobile/Enable Mobile module

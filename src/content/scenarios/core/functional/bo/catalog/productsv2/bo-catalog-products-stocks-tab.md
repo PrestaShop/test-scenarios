@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Stocks tab"
-weight: 12
+weight: 22
 ---
 
 # BO - Catalog - Products : Stocks tab

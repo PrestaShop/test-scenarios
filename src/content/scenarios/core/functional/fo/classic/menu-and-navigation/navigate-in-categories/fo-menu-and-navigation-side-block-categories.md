@@ -1,6 +1,6 @@
 ---
 title: "FO - Menu and Navigation : Side block categories"
-weight: 2
+weight: 1
 ---
 
 # FO - Menu and Navigation : Side block categories

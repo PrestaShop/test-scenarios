@@ -1,6 +1,6 @@
 ---
 title: "API : DELETE /attributes/groups/bulk-delete"
-weight: 8
+weight: 1
 ---
 
 # API : DELETE /attributes/groups/bulk-delete

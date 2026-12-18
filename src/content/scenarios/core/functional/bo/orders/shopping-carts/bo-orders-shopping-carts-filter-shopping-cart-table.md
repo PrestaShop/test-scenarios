@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Shopping carts: Filter shopping cart table"
-weight: 1
+weight: 3
 ---
 
 # BO - Orders - Shopping carts: Filter shopping cart table

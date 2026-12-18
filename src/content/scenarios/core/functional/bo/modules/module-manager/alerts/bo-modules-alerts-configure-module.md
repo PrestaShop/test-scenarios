@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Alerts : Configure module"
-weight: 2
+weight: 4
 ---
 
 # BO - Modules - Alerts : Configure module

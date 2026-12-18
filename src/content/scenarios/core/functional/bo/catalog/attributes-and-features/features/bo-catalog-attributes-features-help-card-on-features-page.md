@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Attributes & Features : Help card on features page"
-weight: 2
+weight: 5
 ---
 
 # BO - Catalog - Attributes & Features : Help card on features page

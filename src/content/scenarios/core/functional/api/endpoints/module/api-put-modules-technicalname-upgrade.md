@@ -1,6 +1,6 @@
 ---
 title: "API : PUT /modules/{technicalName}/upgrade"
-weight: 4
+weight: 8
 ---
 
 # API : PUT /modules/{technicalName}/upgrade

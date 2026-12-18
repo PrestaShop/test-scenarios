@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : CRUD product with combinations"
-weight: 7
+weight: 3
 ---
 
 # BO - Catalog - Products : CRUD product with combinations

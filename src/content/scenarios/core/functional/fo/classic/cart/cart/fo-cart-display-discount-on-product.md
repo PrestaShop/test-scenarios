@@ -1,6 +1,6 @@
 ---
 title: "FO - Cart : Display discount on product"
-weight: 2
+weight: 3
 ---
 
 # FO - Cart : Display discount on product

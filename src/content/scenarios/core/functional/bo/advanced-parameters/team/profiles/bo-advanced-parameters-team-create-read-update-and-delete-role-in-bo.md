@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Create, Read, Update and Delete role in BO"
-weight: 3
+weight: 1
 ---
 
 # BO - Advanced Parameters - Team : Create, Read, Update and Delete role in BO

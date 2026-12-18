@@ -1,6 +1,6 @@
 ---
 title: "ps_categorytree - Upgrade"
-weight: 3
+weight: 1
 ---
 
 # ps_categorytree - Upgrade

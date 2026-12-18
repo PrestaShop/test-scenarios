@@ -1,6 +1,6 @@
 ---
 title: "BO - Payment - Preferences : Configure carrier restrictions and check FO"
-weight: 1
+weight: 3
 ---
 
 # BO - Payment - Preferences : Configure carrier restrictions and check FO

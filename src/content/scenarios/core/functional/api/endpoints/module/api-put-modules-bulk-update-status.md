@@ -1,6 +1,6 @@
 ---
 title: "API : PUT /modules/bulk-update-status"
-weight: 7
+weight: 2
 ---
 
 # API : PUT /modules/bulk-update-status

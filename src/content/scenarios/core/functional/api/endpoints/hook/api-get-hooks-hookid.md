@@ -1,6 +1,6 @@
 ---
 title: "API : GET /hooks/{hookId}"
-weight: 2
+weight: 1
 ---
 
 # API : GET /hooks/{hookId}

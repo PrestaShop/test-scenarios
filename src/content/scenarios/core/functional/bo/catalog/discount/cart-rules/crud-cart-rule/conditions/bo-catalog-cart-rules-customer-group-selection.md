@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Customer Group selection"
-weight: 11
+weight: 5
 ---
 
 # BO - Catalog - Cart rules : Customer Group selection

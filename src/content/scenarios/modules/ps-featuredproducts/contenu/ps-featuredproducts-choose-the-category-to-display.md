@@ -1,6 +1,6 @@
 ---
 title: "ps_featuredproducts - Choose the category to display"
-weight: 1
+weight: 3
 ---
 
 # ps_featuredproducts - Choose the category to display

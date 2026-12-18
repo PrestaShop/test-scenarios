@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template - Paper type filter"
-weight: 17
+weight: 16
 ---
 
 # Faceted search module - Edit template - Paper type filter

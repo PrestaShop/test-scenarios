@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization : Update default currency"
-weight: 4
+weight: 1
 ---
 
 # BO - International - Localization : Update default currency

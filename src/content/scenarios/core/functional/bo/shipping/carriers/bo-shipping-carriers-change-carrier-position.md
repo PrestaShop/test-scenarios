@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers : Change carrier position"
-weight: 4
+weight: 2
 ---
 
 # BO - Shipping - Carriers : Change carrier position

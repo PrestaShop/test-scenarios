@@ -1,6 +1,6 @@
 ---
 title: "BO - Payment"
-weight: 13
+weight: 1
 ---
 
 # BO - Payment

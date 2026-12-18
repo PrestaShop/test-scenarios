@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Pagination and delete roles by bulk actions"
-weight: 4
+weight: 3
 ---
 
 # BO - Advanced Parameters - Team : Pagination and delete roles by bulk actions

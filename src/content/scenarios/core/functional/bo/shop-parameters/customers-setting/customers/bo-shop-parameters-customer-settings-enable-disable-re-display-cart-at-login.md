@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Enable/Disable re-display cart at login"
-weight: 3
+weight: 4
 ---
 
 # BO - Shop Parameters - Customer Settings : Enable/Disable re-display cart at login

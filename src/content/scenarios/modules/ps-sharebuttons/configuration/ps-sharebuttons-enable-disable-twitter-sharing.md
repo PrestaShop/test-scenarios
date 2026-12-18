@@ -1,6 +1,6 @@
 ---
 title: "ps_sharebuttons - Enable / disable twitter sharing"
-weight: 3
+weight: 1
 ---
 
 # ps_sharebuttons - Enable / disable twitter sharing

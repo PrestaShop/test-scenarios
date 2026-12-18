@@ -1,6 +1,6 @@
 ---
 title: "Category products module - Uninstall and delete module"
-weight: 2
+weight: 4
 ---
 
 # Category products module - Uninstall and delete module

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Enable/Disable friendly URL"
-weight: 6
+weight: 5
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Enable/Disable friendly URL

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Filter And Quick Edit"
-weight: 7
+weight: 8
 ---
 
 # BO - Catalog - Categories - Filter And Quick Edit

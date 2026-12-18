@@ -1,6 +1,6 @@
 ---
 title: "Category products module - Display products\' prices"
-weight: 2
+weight: 3
 ---
 
 # Category products module - Display products\' prices
