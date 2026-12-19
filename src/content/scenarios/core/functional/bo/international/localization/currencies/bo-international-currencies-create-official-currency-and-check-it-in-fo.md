@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Currencies : Create official currency and check it in FO"
-weight: 4
+weight: 1
 ---
 
 # BO - International - Currencies : Create official currency and check it in FO

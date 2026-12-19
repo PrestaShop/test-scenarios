@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions : Apply a discount to Cheapest product"
-weight: 9
+weight: 11
 ---
 
 # BO - Cart rules - Actions : Apply a discount to Cheapest product

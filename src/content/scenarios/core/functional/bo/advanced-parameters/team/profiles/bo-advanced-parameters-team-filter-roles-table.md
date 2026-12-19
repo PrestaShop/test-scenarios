@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Filter roles table"
-weight: 5
+weight: 2
 ---
 
 # BO - Advanced Parameters - Team : Filter roles table

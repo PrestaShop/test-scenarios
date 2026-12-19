@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Preferences : Test handling charges for carriers in FO"
-weight: 1
+weight: 3
 ---
 
 # BO - Shipping - Preferences : Test handling charges for carriers in FO

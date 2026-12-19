@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings - Delayed shipping"
-weight: 8
+weight: 2
 ---
 
 # BO - Shop Parameters - Order Settings - Delayed shipping

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Import : Import file"
-weight: 10
+weight: 8
 ---
 
 # BO - Advanced Parameters - Import : Import file

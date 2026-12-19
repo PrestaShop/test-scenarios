@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Preferences : Update default carrier and check it in FO"
-weight: 2
+weight: 1
 ---
 
 # BO - Shipping - Preferences : Update default carrier and check it in FO

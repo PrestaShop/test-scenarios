@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check you can\'t register an email already registered"
-weight: 18
+weight: 16
 ---
 
 # ps_emailsubscription - Check you can\'t register an email already registered

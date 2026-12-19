@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Contact : Sort and pagination stores"
-weight: 5
+weight: 4
 ---
 
 # BO - Shop Parameters - Contact : Sort and pagination stores

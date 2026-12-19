@@ -1,6 +1,6 @@
 ---
 title: "API : Basic Test"
-weight: 2
+weight: 3
 ---
 
 # API : Basic Test

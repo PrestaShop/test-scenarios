@@ -1,6 +1,6 @@
 ---
 title: "FO - Contact us : Check mail link on contact us page"
-weight: 3
+weight: 2
 ---
 
 # FO - Contact us : Check mail link on contact us page

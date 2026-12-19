@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Link block : CRUD link block"
-weight: 1
+weight: 3
 ---
 
 # BO - Design - Link block : CRUD link block

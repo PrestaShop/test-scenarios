@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Search exact end match"
-weight: 3
+weight: 2
 ---
 
 # BO - Shop Parameters - Search : Search exact end match

@@ -1,6 +1,6 @@
 ---
 title: "BO - International - States : Filter and quick edit"
-weight: 5
+weight: 3
 ---
 
 # BO - International - States : Filter and quick edit

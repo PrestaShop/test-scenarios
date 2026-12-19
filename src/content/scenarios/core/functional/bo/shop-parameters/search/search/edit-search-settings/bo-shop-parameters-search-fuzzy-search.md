@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Fuzzy search"
-weight: 4
+weight: 8
 ---
 
 # BO - Shop Parameters - Search : Fuzzy search

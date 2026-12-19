@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules"
-weight: 10
+weight: 7
 ---
 
 # BO - Modules

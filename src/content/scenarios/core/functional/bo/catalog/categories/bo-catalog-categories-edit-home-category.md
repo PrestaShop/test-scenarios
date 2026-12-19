@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Edit home category"
-weight: 3
+weight: 6
 ---
 
 # BO - Catalog - Categories - Edit home category

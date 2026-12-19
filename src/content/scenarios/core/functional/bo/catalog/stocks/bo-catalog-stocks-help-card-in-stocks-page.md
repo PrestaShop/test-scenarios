@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks : Help card in stocks page"
-weight: 1
+weight: 7
 ---
 
 # BO - Catalog - Stocks : Help card in stocks page

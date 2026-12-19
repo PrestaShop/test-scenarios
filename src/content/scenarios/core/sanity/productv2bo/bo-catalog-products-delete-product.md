@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Delete product"
-weight: 5
+weight: 1
 ---
 
 # BO - Catalog - Products : Delete product

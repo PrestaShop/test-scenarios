@@ -1,6 +1,6 @@
 ---
 title: "CLDR : Search a currency by ISO code"
-weight: 3
+weight: 5
 ---
 
 # CLDR : Search a currency by ISO code

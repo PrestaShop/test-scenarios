@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Virtual tab"
-weight: 13
+weight: 18
 ---
 
 # BO - Catalog - Products : Virtual tab

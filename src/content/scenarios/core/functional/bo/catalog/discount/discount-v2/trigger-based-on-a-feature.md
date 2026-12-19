@@ -1,6 +1,6 @@
 ---
 title: "Trigger based on a feature"
-weight: 7
+weight: 19
 ---
 
 # Trigger based on a feature

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings : Enable/Disable terms of service"
-weight: 2
+weight: 8
 ---
 
 # BO - Shop Parameters - Order Settings : Enable/Disable terms of service

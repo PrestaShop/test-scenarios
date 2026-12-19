@@ -1,6 +1,6 @@
 ---
 title: "BO - Community : Wall of Fame"
-weight: 4
+weight: 5
 ---
 
 # BO - Community : Wall of Fame

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Check order carriers tab"
-weight: 7
+weight: 2
 ---
 
 # BO - Orders - View and edit order : Check order carriers tab

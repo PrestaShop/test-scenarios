@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands & Suppliers : Pagination and sort suppliers"
-weight: 4
+weight: 3
 ---
 
 # BO - Catalog - Brands & Suppliers : Pagination and sort suppliers

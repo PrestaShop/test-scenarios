@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Help card in order page"
-weight: 4
+weight: 9
 ---
 
 # BO - Orders : Help card in order page

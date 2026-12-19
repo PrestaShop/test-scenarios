@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Multistore - CRUD shop groups"
-weight: 9
+weight: 8
 ---
 
 # BO - Advanced Parameters - Multistore - CRUD shop groups

@@ -1,6 +1,6 @@
 ---
 title: "blockreassurance - Edit a bloc"
-weight: 5
+weight: 4
 ---
 
 # blockreassurance - Edit a bloc

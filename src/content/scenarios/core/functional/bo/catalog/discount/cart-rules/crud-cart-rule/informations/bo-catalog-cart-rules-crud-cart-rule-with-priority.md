@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : CRUD cart rule with priority"
-weight: 1
+weight: 4
 ---
 
 # BO - Catalog - Cart rules : CRUD cart rule with priority

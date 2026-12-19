@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Indexing"
-weight: 1
+weight: 2
 ---
 
 # BO - Shop Parameters - Search : Indexing

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store"
-weight: 1
+weight: 3
 ---
 
 # BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store

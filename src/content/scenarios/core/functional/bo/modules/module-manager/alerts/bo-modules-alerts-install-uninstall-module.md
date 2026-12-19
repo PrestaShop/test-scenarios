@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Alerts : Install/Uninstall module"
-weight: 3
+weight: 1
 ---
 
 # BO - Modules - Alerts : Install/Uninstall module

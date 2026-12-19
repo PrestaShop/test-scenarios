@@ -1,6 +1,6 @@
 ---
 title: "FO - Login : Create account"
-weight: 3
+weight: 1
 ---
 
 # FO - Login : Create account

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View Guest"
-weight: 8
+weight: 1
 ---
 
 # BO - Orders - View Guest

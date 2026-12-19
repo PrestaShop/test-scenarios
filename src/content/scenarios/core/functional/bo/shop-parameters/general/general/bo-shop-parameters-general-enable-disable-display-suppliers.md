@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General : Enable/Disable display suppliers"
-weight: 8
+weight: 6
 ---
 
 # BO - Shop Parameters - General : Enable/Disable display suppliers

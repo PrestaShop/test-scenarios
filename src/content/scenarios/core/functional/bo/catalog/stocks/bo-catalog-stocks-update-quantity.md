@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks : Update Quantity"
-weight: 7
+weight: 1
 ---
 
 # BO - Catalog - Stocks : Update Quantity

@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Add product level discount"
-weight: 22
+weight: 10
 ---
 
 # BO - Discount - Add product level discount

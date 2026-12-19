@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions : Apply a discount None"
-weight: 8
+weight: 1
 ---
 
 # BO - Cart rules - Actions : Apply a discount None

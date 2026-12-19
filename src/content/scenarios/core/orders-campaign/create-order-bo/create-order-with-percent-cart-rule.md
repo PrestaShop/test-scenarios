@@ -1,6 +1,6 @@
 ---
 title: "Create order with percent cart rule"
-weight: 7
+weight: 5
 ---
 
 # Create order with percent cart rule

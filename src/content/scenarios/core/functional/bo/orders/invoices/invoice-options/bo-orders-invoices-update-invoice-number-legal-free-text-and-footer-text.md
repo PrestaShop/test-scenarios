@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Update \'Invoice number, Legal free text and Footer text\'"
-weight: 6
+weight: 3
 ---
 
 # BO - Orders - Invoices : Update \'Invoice number, Legal free text and Footer text\'
