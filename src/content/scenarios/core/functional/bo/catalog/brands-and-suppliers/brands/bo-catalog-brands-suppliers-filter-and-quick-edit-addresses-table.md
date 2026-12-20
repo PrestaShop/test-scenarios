@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands & Suppliers : Filter and quick edit Addresses table"
-weight: 3
+weight: 7
 ---
 
 # BO - Catalog - Brands & Suppliers : Filter and quick edit Addresses table

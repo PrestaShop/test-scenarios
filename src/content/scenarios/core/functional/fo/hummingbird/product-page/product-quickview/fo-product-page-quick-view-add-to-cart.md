@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Quick view : Add to cart"
-weight: 4
+weight: 5
 ---
 
 # FO - Product page - Quick view : Add to cart

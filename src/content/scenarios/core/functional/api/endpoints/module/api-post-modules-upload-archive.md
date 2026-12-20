@@ -1,6 +1,6 @@
 ---
 title: "API : POST /modules/upload-archive"
-weight: 3
+weight: 1
 ---
 
 # API : POST /modules/upload-archive

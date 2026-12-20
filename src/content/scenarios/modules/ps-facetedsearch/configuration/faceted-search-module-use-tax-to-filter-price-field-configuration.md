@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Use tax to filter price field configuration"
-weight: 18
+weight: 20
 ---
 
 # Faceted search module - Use tax to filter price field configuration

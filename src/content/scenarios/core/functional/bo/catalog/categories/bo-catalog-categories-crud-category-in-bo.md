@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories : CRUD Category in BO"
-weight: 8
+weight: 1
 ---
 
 # BO - Catalog - Categories : CRUD Category in BO

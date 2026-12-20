@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - STORYBOOK"
-weight: 15
+weight: 13
 ---
 
 # Autoupgrade - STORYBOOK

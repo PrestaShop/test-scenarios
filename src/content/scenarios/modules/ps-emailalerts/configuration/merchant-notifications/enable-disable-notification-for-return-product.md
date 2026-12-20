@@ -1,6 +1,6 @@
 ---
 title: "Enable/Disable notification for return product"
-weight: 6
+weight: 8
 ---
 
 # Enable/Disable notification for return product

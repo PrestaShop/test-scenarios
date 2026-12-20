@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Enable/disable comment validation by employee"
-weight: 8
+weight: 4
 ---
 
 # productcomments - Enable/disable comment validation by employee

@@ -1,6 +1,6 @@
 ---
 title: "FO - Account - Order history : Consult order list"
-weight: 3
+weight: 2
 ---
 
 # FO - Account - Order history : Consult order list

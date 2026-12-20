@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version -  symlink - blocked server"
-weight: 18
+weight: 21
 ---
 
 # Autoupgrade - Web Version -  symlink - blocked server

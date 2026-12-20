@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Database : Export SQL query"
-weight: 5
+weight: 3
 ---
 
 # BO - Advanced Parameters - Database : Export SQL query

@@ -1,6 +1,6 @@
 ---
 title: "ps_contactinfo - Uninstall/Install"
-weight: 1
+weight: 2
 ---
 
 # ps_contactinfo - Uninstall/Install

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters"
-weight: 12
+weight: 13
 ---
 
 # BO - Shop Parameters

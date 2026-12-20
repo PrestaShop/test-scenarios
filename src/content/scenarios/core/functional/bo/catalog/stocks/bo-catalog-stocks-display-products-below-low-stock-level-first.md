@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks : Display products below low stock level first"
-weight: 3
+weight: 7
 ---
 
 # BO - Catalog - Stocks : Display products below low stock level first

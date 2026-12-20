@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Enable/Disable invoices"
-weight: 1
+weight: 4
 ---
 
 # BO - Orders - Invoices : Enable/Disable invoices

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Delete products with bulk actions"
-weight: 6
+weight: 7
 ---
 
 # BO - Catalog - Products : Delete products with bulk actions

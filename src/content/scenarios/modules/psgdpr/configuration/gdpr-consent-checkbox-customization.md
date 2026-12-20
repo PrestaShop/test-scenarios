@@ -1,6 +1,6 @@
 ---
 title: "GDPR : Consent checkbox customization"
-weight: 2
+weight: 6
 ---
 
 # GDPR : Consent checkbox customization

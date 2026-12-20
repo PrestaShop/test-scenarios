@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service : Contact options"
-weight: 2
+weight: 6
 ---
 
 # BO - Customer Service : Contact options

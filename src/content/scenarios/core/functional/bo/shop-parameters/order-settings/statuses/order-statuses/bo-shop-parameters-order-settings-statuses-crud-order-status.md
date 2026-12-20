@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings - Statuses : CRUD order status"
-weight: 2
+weight: 3
 ---
 
 # BO - Shop Parameters - Order Settings - Statuses : CRUD order status

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Check order documents tab"
-weight: 8
+weight: 9
 ---
 
 # BO - Orders - View and edit order : Check order documents tab

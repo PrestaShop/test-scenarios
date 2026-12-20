@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search  - Aliases - Help card"
-weight: 6
+weight: 3
 ---
 
 # BO - Shop Parameters - Search  - Aliases - Help card

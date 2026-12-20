@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Filter, sort and pagination titles"
-weight: 2
+weight: 3
 ---
 
 # BO - Shop Parameters - Customer Settings : Filter, sort and pagination titles

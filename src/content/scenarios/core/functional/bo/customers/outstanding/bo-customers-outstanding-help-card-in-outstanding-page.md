@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Outstanding : Help card in outstanding page"
-weight: 3
+weight: 5
 ---
 
 # BO - Customers - Outstanding : Help card in outstanding page

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Filter, quick edit and bulk actions cart rules"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Discounts : Filter, quick edit and bulk actions cart rules

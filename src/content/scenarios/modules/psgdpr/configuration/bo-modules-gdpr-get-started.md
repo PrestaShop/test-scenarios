@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - GDPR - Get started"
-weight: 3
+weight: 7
 ---
 
 # BO - Modules - GDPR - Get started

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Delivery slips : Enable/Disable product image"
-weight: 3
+weight: 2
 ---
 
 # BO - Orders - Delivery slips : Enable/Disable product image

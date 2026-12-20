@@ -1,6 +1,6 @@
 ---
 title: "BO - Dashboard"
-weight: 9
+weight: 5
 ---
 
 # BO - Dashboard

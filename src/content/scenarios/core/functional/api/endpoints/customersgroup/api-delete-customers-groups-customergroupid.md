@@ -1,6 +1,6 @@
 ---
 title: "API : DELETE /customers/groups/{customerGroupId}"
-weight: 1
+weight: 4
 ---
 
 # API : DELETE /customers/groups/{customerGroupId}

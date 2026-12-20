@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Module Manager : Reset module"
-weight: 5
+weight: 6
 ---
 
 # BO - Modules - Module Manager : Reset module

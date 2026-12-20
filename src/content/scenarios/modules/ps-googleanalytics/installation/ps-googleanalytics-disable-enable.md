@@ -1,6 +1,6 @@
 ---
 title: "ps_googleanalytics - Disable / Enable"
-weight: 3
+weight: 4
 ---
 
 # ps_googleanalytics - Disable / Enable

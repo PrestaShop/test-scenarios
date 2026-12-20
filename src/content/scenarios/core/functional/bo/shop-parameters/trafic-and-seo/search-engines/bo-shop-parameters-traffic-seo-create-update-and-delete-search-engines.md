@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Create, update and delete search engines"
-weight: 1
+weight: 2
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Create, update and delete search engines

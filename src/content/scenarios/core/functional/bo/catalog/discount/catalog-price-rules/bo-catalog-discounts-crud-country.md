@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : CRUD country"
-weight: 5
+weight: 4
 ---
 
 # BO - Catalog - Discounts : CRUD country

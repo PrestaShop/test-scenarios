@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Minimum purchase amount (FreeGift)"
-weight: 4
+weight: 21
 ---
 
 # BO - Catalog - Discounts : Minimum purchase amount (FreeGift)

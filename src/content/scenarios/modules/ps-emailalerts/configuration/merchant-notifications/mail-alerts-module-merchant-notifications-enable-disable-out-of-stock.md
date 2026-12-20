@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Merchant notifications : Enable/Disable out of stock"
-weight: 2
+weight: 9
 ---
 
 # Mail alerts module - Merchant notifications : Enable/Disable out of stock

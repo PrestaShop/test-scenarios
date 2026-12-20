@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Change order status"
-weight: 5
+weight: 2
 ---
 
 # BO - Orders - View and edit order : Change order status

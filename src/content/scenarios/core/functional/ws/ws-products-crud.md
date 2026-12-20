@@ -1,6 +1,6 @@
 ---
 title: "WS - Products : CRUD"
-weight: 2
+weight: 5
 ---
 
 # WS - Products : CRUD
