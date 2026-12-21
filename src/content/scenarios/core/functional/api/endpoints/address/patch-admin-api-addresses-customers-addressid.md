@@ -1,6 +1,6 @@
 ---
 title: "PATCH /admin-api/addresses/customers/{addressId}"
-weight: 7
+weight: 9
 ---
 
 # PATCH /admin-api/addresses/customers/{addressId}

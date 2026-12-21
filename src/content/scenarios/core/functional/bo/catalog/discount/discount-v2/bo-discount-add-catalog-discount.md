@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Add catalog discount"
-weight: 14
+weight: 5
 ---
 
 # BO - Discount - Add catalog discount

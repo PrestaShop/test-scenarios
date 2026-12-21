@@ -1,6 +1,6 @@
 ---
 title: "FO - Home Page : Select color on hover on product list"
-weight: 1
+weight: 5
 ---
 
 # FO - Home Page : Select color on hover on product list

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Pack Tab"
-weight: 3
+weight: 16
 ---
 
 # BO - Catalog - Products : Pack Tab

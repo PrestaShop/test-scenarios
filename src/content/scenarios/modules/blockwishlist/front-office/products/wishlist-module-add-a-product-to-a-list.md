@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Add a product to a list"
-weight: 6
+weight: 4
 ---
 
 # Wishlist module - Add a product to a list

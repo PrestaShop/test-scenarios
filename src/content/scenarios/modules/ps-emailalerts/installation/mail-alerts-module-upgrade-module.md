@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Upgrade module"
-weight: 1
+weight: 8
 ---
 
 # Mail alerts module - Upgrade module

@@ -1,6 +1,6 @@
 ---
 title: "API : POST /attributes/groups"
-weight: 8
+weight: 4
 ---
 
 # API : POST /attributes/groups

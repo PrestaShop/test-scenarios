@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Show the number of matching products\'s field configuration"
-weight: 16
+weight: 2
 ---
 
 # Faceted search module - Show the number of matching products\'s field configuration

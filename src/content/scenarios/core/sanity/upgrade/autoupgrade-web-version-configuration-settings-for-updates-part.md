@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Configuration settings for updates part "
-weight: 23
+weight: 11
 ---
 
 # Autoupgrade - Web Version - Configuration settings for updates part 

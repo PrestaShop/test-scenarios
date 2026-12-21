@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - product Settings : Set label out-of-stock with allowed/denied backorders"
-weight: 10
+weight: 5
 ---
 
 # BO - Shop Parameters - product Settings : Set label out-of-stock with allowed/denied backorders

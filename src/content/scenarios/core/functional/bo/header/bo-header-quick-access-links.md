@@ -1,6 +1,6 @@
 ---
 title: "BO - Header : Quick access links"
-weight: 3
+weight: 2
 ---
 
 # BO - Header : Quick access links

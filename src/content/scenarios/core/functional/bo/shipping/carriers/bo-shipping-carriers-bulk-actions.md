@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers : Bulk actions"
-weight: 7
+weight: 8
 ---
 
 # BO - Shipping - Carriers : Bulk actions

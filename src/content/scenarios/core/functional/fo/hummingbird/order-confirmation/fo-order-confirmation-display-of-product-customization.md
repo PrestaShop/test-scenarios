@@ -1,6 +1,6 @@
 ---
 title: "FO - Order confirmation : Display of product customization"
-weight: 6
+weight: 1
 ---
 
 # FO - Order confirmation : Display of product customization

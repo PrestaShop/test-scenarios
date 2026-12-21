@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Monitoring : Create different products and delete them from monitoring page"
-weight: 3
+weight: 2
 ---
 
 # BO - Catalog - Monitoring : Create different products and delete them from monitoring page

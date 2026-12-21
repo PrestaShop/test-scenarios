@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Module Manager : Enable/Disable module"
-weight: 8
+weight: 2
 ---
 
 # BO - Modules - Module Manager : Enable/Disable module

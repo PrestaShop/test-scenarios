@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Email : Filter, delete and bulk delete emails"
-weight: 3
+weight: 1
 ---
 
 # BO - Advanced Parameters - Email : Filter, delete and bulk delete emails

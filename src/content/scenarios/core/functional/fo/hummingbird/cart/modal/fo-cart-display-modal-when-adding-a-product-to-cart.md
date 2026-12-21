@@ -1,6 +1,6 @@
 ---
 title: "FO - Cart : Display modal when adding a product to cart"
-weight: 2
+weight: 1
 ---
 
 # FO - Cart : Display modal when adding a product to cart

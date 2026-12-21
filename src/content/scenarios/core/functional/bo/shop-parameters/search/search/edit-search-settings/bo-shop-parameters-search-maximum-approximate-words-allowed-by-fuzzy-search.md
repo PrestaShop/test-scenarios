@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Maximum approximate words allowed by fuzzy search"
-weight: 2
+weight: 6
 ---
 
 # BO - Shop Parameters - Search : Maximum approximate words allowed by fuzzy search

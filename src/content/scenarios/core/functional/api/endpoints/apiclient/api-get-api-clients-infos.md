@@ -1,6 +1,6 @@
 ---
 title: "API : GET /api-clients/infos"
-weight: 3
+weight: 1
 ---
 
 # API : GET /api-clients/infos

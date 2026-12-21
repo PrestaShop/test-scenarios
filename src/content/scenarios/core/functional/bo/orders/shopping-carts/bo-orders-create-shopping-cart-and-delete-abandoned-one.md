@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Create shopping cart and delete abandoned one"
-weight: 3
+weight: 6
 ---
 
 # BO - Orders : Create shopping cart and delete abandoned one

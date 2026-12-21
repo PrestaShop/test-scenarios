@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings - Delete Bulk actions -  feature not integrated -"
-weight: 14
+weight: 7
 ---
 
 # BO - Design - Image Settings - Delete Bulk actions -  feature not integrated -

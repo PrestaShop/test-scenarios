@@ -1,6 +1,6 @@
 ---
 title: "Category products module - Upgrade module"
-weight: 5
+weight: 1
 ---
 
 # Category products module - Upgrade module

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Update invoice prefix and check the generated invoice file name"
-weight: 3
+weight: 5
 ---
 
 # BO - Orders - Invoices : Update invoice prefix and check the generated invoice file name

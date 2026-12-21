@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Minimum purchase amount (On free shipping)"
-weight: 24
+weight: 21
 ---
 
 # BO - Catalog - Discounts : Minimum purchase amount (On free shipping)

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings : CRUD image type in BO"
-weight: 2
+weight: 8
 ---
 
 # BO - Design - Image Settings : CRUD image type in BO

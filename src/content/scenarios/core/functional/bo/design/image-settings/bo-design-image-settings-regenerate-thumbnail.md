@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings - Regenerate thumbnail"
-weight: 5
+weight: 13
 ---
 
 # BO - Design - Image Settings - Regenerate thumbnail
