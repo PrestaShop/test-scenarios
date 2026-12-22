@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Check merchandise returns tab"
-weight: 12
+weight: 1
 ---
 
 # BO - Orders - View and edit order : Check merchandise returns tab

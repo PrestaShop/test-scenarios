@@ -1,6 +1,6 @@
 ---
 title: "API : GET /attributes/groups/{attributeGroupId}"
-weight: 9
+weight: 4
 ---
 
 # API : GET /attributes/groups/{attributeGroupId}

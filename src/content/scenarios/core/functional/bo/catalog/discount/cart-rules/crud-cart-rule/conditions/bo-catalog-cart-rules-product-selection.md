@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Product selection"
-weight: 1
+weight: 6
 ---
 
 # BO - Catalog - Cart rules : Product selection

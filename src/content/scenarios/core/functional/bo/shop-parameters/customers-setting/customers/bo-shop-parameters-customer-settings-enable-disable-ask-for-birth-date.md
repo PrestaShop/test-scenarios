@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Enable/Disable ask for birth date"
-weight: 4
+weight: 3
 ---
 
 # BO - Shop Parameters - Customer Settings : Enable/Disable ask for birth date

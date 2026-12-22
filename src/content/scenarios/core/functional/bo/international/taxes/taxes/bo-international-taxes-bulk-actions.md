@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Taxes - Bulk Actions"
-weight: 5
+weight: 3
 ---
 
 # BO - International - Taxes - Bulk Actions

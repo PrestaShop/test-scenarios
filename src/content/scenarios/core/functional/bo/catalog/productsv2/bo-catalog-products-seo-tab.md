@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : SEO tab"
-weight: 20
+weight: 15
 ---
 
 # BO - Catalog - Products : SEO tab

@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Customers : Customers bulk actions"
-weight: 6
+weight: 3
 ---
 
 # BO - Customers - Customers : Customers bulk actions

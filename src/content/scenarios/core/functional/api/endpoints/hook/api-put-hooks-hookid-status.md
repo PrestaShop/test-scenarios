@@ -1,6 +1,6 @@
 ---
 title: "API : PUT /hooks/{hookId}/status"
-weight: 1
+weight: 3
 ---
 
 # API : PUT /hooks/{hookId}/status

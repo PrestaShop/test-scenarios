@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Files : Help card on files page"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Files : Help card on files page

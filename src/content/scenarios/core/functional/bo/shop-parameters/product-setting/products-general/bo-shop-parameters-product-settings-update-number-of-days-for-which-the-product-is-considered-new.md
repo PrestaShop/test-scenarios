@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Update Number of days for which the product is considered \'new\'"
-weight: 2
+weight: 8
 ---
 
 # BO - Shop Parameters - Product Settings : Update Number of days for which the product is considered \'new\'

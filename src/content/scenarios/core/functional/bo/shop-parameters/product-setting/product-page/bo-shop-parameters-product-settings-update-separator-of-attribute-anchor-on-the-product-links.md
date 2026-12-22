@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Update separator of attribute anchor on the product links"
-weight: 5
+weight: 1
 ---
 
 # BO - Shop Parameters - Product Settings : Update separator of attribute anchor on the product links

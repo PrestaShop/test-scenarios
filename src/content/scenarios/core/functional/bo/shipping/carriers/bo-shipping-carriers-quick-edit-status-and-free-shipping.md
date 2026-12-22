@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers : Quick edit status and free shipping"
-weight: 1
+weight: 4
 ---
 
 # BO - Shipping - Carriers : Quick edit status and free shipping

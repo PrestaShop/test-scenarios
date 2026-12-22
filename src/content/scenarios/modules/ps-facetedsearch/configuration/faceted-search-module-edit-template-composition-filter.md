@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template - Composition filter"
-weight: 7
+weight: 3
 ---
 
 # Faceted search module - Edit template - Composition filter

@@ -67,7 +67,6 @@ disableToc: true
 | Core > Functional > BO > Catalog > Discount > Cart rules > CRUD Cart rule > Conditions | 11 | - | - | - | - | - | - | 10 | - | 
 | Core > Functional > BO > Catalog > Discount > Cart rules > CRUD Cart rule > Actions | 11 | - | - | - | - | - | - | 11 | - | 
 | Core > Functional > BO > Catalog > Discount > Catalog price rules | 10 | - | - | 1 | - | - | 3 | 5 | - | 
-| Core > Functional > BO > Catalog > Discount > Discount v2 | 24 | - | - | 1 | 1 | - | - | 6 | - | 
 | Core > Functional > BO > Customers > Customers | 11 | - | - | - | - | 2 | - | 9 | - | 
 | Core > Functional > BO > Customers > Addresses | 4 | - | - | - | - | 1 | - | 3 | - | 
 | Core > Functional > BO > Customers > Outstanding | 5 | - | - | - | - | - | - | 5 | - | 
@@ -203,5 +202,5 @@ disableToc: true
 | Core > Audit > BO | 14 | - | - | - | - | - | - | 14 | - | 
 | Core > Audit > FO > classic | 3 | - | - | - | - | - | - | 3 | - | 
 | Core > Audit > FO > hummingbird | 3 | - | - | - | - | - | - | 3 | - | 
-| **Total** | **1017** | **0** | **0** | **9** | **1** | **73** | **19** | **682** | **38** | 
-| **Total** |  | **0%** | **0%** | **0.88%** | **0.10%** | **7.18%** | **1.87%** | **67.06%** | **0%** | 
+| **Total** | **993** | **0** | **0** | **8** | **0** | **73** | **19** | **676** | **38** | 
+| **Total** |  | **0%** | **0%** | **0.81%** | **0%** | **7.35%** | **1.91%** | **68.08%** | **0%** | 

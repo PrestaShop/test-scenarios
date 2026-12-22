@@ -1,6 +1,6 @@
 ---
 title: "Enable/Disable notification for product out of stock"
-weight: 1
+weight: 6
 ---
 
 # Enable/Disable notification for product out of stock

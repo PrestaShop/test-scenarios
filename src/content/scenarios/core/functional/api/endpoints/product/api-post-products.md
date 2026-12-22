@@ -1,6 +1,6 @@
 ---
 title: "API : POST /products"
-weight: 5
+weight: 9
 ---
 
 # API : POST /products

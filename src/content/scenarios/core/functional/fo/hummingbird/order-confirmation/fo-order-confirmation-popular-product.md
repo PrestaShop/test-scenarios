@@ -1,6 +1,6 @@
 ---
 title: "FO - Order confirmation : Popular product"
-weight: 6
+weight: 4
 ---
 
 # FO - Order confirmation : Popular product

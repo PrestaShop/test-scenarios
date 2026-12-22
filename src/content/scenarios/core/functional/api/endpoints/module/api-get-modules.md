@@ -1,6 +1,6 @@
 ---
 title: "API : GET /modules"
-weight: 5
+weight: 9
 ---
 
 # API : GET /modules

@@ -1,6 +1,6 @@
 ---
 title: "BO - Payment - Preferences : Configure country restrictions"
-weight: 3
+weight: 2
 ---
 
 # BO - Payment - Preferences : Configure country restrictions

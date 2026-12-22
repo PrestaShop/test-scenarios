@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Module Manager : Filter modules by Categories"
-weight: 4
+weight: 8
 ---
 
 # BO - Modules - Module Manager : Filter modules by Categories

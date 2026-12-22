@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Contact : Create, update and delete Store in BO"
-weight: 3
+weight: 2
 ---
 
 # BO - Shop Parameters - Contact : Create, update and delete Store in BO

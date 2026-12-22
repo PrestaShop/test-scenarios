@@ -1,6 +1,6 @@
 ---
 title: "FO - Home Page : Display all products"
-weight: 1
+weight: 5
 ---
 
 # FO - Home Page : Display all products

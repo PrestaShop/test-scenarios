@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Check Total available for each user"
-weight: 10
+weight: 2
 ---
 
 # BO - Catalog - Cart rules : Check Total available for each user

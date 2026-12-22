@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : View customer from orders page"
-weight: 3
+weight: 2
 ---
 
 # BO - Orders : View customer from orders page

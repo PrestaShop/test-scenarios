@@ -1,6 +1,6 @@
 ---
 title: "Share a list"
-weight: 4
+weight: 2
 ---
 
 # Share a list

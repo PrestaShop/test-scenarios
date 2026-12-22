@@ -1,6 +1,6 @@
 ---
 title: "ps_dataprivacy - Upgrade"
-weight: 1
+weight: 2
 ---
 
 # ps_dataprivacy - Upgrade

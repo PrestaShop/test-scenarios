@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Filter in Products Page"
-weight: 8
+weight: 6
 ---
 
 # BO - Catalog - Products : Filter in Products Page

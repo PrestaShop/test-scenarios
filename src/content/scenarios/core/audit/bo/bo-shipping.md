@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping"
-weight: 7
+weight: 12
 ---
 
 # BO - Shipping

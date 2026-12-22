@@ -1,6 +1,6 @@
 ---
 title: "API : PATCH /modules/{technicalName}/reset"
-weight: 10
+weight: 7
 ---
 
 # API : PATCH /modules/{technicalName}/reset

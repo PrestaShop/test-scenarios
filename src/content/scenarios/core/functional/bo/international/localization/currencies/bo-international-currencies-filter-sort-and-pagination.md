@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Currencies : Filter, sort and pagination"
-weight: 3
+weight: 4
 ---
 
 # BO - International - Currencies : Filter, sort and pagination

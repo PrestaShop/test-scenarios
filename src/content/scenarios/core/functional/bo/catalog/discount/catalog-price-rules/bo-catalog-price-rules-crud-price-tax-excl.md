@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules - CRUD - Price(tax excl.)"
-weight: 7
+weight: 6
 ---
 
 # BO - Catalog price Rules - CRUD - Price(tax excl.)
