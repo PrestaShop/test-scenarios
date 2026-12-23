@@ -1,6 +1,6 @@
 ---
 title: "BO - Login : Login in BO"
-weight: 3
+weight: 2
 ---
 
 # BO - Login : Login in BO

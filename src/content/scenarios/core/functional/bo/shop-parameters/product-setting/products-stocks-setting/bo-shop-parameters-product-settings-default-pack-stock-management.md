@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Default pack stock management"
-weight: 1
+weight: 4
 ---
 
 # BO - Shop Parameters - Product Settings : Default pack stock management

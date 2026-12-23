@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Search within word"
-weight: 1
+weight: 8
 ---
 
 # BO - Shop Parameters - Search : Search within word

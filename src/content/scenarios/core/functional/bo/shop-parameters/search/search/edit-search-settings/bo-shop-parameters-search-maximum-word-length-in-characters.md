@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Maximum word length (in characters)"
-weight: 6
+weight: 5
 ---
 
 # BO - Shop Parameters - Search : Maximum word length (in characters)

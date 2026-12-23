@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Webservice - Configuration"
-weight: 5
+weight: 6
 ---
 
 # BO - Advanced Parameters - Webservice - Configuration

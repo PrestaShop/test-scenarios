@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Add discount"
-weight: 12
+weight: 4
 ---
 
 # BO - Orders - View and edit order : Add discount

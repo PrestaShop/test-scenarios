@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Pagination of orders table"
-weight: 4
+weight: 2
 ---
 
 # BO - Orders : Pagination of orders table

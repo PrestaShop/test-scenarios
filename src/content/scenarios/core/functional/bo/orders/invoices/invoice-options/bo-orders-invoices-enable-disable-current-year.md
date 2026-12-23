@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Enable/Disable current year"
-weight: 5
+weight: 2
 ---
 
 # BO - Orders - Invoices : Enable/Disable current year

@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Add new template"
-weight: 9
+weight: 8
 ---
 
 # Faceted search module - Add new template

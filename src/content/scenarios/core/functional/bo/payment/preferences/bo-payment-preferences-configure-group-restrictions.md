@@ -1,6 +1,6 @@
 ---
 title: "BO - Payment - Preferences : Configure group restrictions"
-weight: 1
+weight: 3
 ---
 
 # BO - Payment - Preferences : Configure group restrictions

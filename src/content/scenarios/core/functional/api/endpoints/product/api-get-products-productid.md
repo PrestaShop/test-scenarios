@@ -1,6 +1,6 @@
 ---
 title: "API : GET /products/{productId}"
-weight: 1
+weight: 11
 ---
 
 # API : GET /products/{productId}

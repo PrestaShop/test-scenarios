@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Module Manager : Install/Uninstall module"
-weight: 5
+weight: 10
 ---
 
 # BO - Modules - Module Manager : Install/Uninstall module

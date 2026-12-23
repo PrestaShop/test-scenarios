@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Limit to single customer"
-weight: 3
+weight: 6
 ---
 
 # BO - Catalog - Cart rules : Limit to single customer

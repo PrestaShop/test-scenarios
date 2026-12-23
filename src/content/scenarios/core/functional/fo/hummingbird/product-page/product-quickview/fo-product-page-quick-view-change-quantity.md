@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Quick view : Change quantity"
-weight: 4
+weight: 2
 ---
 
 # FO - Product page - Quick view : Change quantity

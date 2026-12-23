@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Bulk delete search engine"
-weight: 3
+weight: 4
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Bulk delete search engine

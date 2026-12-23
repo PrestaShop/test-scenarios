@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Attributes & Features : Sort, pagination and bulk delete attributes"
-weight: 3
+weight: 6
 ---
 
 # BO - Catalog - Attributes & Features : Sort, pagination and bulk delete attributes

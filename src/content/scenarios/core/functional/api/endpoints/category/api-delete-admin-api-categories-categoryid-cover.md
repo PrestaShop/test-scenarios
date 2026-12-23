@@ -1,6 +1,6 @@
 ---
 title: "API : DELETE /admin-api/categories/{categoryId}/cover"
-weight: 3
+weight: 1
 ---
 
 # API : DELETE /admin-api/categories/{categoryId}/cover

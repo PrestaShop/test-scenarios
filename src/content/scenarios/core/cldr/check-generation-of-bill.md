@@ -1,6 +1,6 @@
 ---
 title: "Check generation of bill"
-weight: 4
+weight: 16
 ---
 
 # Check generation of bill

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Create order : Search, add and remove voucher"
-weight: 8
+weight: 3
 ---
 
 # BO - Orders - Create order : Search, add and remove voucher

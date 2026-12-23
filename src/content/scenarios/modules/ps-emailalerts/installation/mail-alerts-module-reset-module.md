@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Reset module"
-weight: 8
+weight: 1
 ---
 
 # Mail alerts module - Reset module

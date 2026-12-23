@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules - CRUD - Group"
-weight: 9
+weight: 3
 ---
 
 # BO - Catalog price Rules - CRUD - Group

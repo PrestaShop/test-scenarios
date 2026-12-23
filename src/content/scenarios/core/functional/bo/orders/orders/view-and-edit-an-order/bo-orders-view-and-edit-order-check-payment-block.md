@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Check payment Block"
-weight: 5
+weight: 11
 ---
 
 # BO - Orders - View and edit order : Check payment Block

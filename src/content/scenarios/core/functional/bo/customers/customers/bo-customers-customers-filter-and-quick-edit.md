@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Customers : Filter and quick edit"
-weight: 1
+weight: 9
 ---
 
 # BO - Customers - Customers : Filter and quick edit

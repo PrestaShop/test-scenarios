@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Enable, disable, duplicate and Delete products with bulk actions"
-weight: 7
+weight: 8
 ---
 
 # BO - Catalog - Products : Enable, disable, duplicate and Delete products with bulk actions

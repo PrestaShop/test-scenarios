@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Enable/Disable send a verification email after subscription"
-weight: 14
+weight: 8
 ---
 
 # Mail alerts module - Enable/Disable send a verification email after subscription

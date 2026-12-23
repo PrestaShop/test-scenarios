@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Sort and pagination seo pages"
-weight: 1
+weight: 5
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Sort and pagination seo pages

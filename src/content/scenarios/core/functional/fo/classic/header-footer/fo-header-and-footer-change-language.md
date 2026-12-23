@@ -1,6 +1,6 @@
 ---
 title: "FO - Header and Footer : Change language"
-weight: 1
+weight: 4
 ---
 
 # FO - Header and Footer : Change language

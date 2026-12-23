@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo - Page Configuration - Configure module"
-weight: 5
+weight: 1
 ---
 
 # BO - Design - Theme & Logo - Page Configuration - Configure module

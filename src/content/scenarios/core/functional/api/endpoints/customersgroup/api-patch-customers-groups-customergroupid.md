@@ -1,6 +1,6 @@
 ---
 title: "API : PATCH /customers/groups/{customerGroupId}"
-weight: 4
+weight: 1
 ---
 
 # API : PATCH /customers/groups/{customerGroupId}

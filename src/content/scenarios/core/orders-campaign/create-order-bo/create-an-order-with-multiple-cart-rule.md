@@ -1,6 +1,6 @@
 ---
 title: "Create an order with multiple cart rule"
-weight: 1
+weight: 7
 ---
 
 # Create an order with multiple cart rule

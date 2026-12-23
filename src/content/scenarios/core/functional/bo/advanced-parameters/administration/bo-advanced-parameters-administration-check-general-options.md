@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Administration : Check general options"
-weight: 3
+weight: 1
 ---
 
 # BO - Advanced Parameters - Administration : Check general options

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Apply discount to specific product"
-weight: 8
+weight: 4
 ---
 
 # BO - Catalog - Cart rules : Apply discount to specific product

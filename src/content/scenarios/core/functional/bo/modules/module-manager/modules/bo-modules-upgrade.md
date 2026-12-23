@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Upgrade"
-weight: 2
+weight: 5
 ---
 
 # BO - Modules - Upgrade

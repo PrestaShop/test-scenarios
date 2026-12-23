@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Personal information : Password reminder"
-weight: 3
+weight: 1
 ---
 
 # FO - Checkout - Personal information : Password reminder

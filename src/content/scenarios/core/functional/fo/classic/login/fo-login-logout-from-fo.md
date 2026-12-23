@@ -1,6 +1,6 @@
 ---
 title: "FO - Login : Logout from FO"
-weight: 1
+weight: 3
 ---
 
 # FO - Login : Logout from FO

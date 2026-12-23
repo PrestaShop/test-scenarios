@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Zones : CRUD zone"
-weight: 4
+weight: 1
 ---
 
 # BO - International - Zones : CRUD zone
