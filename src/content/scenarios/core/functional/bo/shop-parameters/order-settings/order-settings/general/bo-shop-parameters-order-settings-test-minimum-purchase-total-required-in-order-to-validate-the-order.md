@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings : Test minimum purchase total required in order to validate the order"
-weight: 5
+weight: 4
 ---
 
 # BO - Shop Parameters - Order Settings : Test minimum purchase total required in order to validate the order

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Contact : Configure contact details"
-weight: 4
+weight: 3
 ---
 
 # BO - Shop Parameters - Contact : Configure contact details

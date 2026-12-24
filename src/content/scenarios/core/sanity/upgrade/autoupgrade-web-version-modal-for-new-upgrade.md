@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - modal for new Upgrade "
-weight: 19
+weight: 3
 ---
 
 # Autoupgrade - Web Version - modal for new Upgrade 

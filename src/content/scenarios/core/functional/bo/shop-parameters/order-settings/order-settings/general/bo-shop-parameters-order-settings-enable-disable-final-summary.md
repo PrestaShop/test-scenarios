@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings : Enable/Disable final summary"
-weight: 7
+weight: 9
 ---
 
 # BO - Shop Parameters - Order Settings : Enable/Disable final summary

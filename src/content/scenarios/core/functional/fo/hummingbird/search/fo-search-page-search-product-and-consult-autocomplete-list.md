@@ -1,6 +1,6 @@
 ---
 title: "FO - Search Page : Search product and consult autocomplete list"
-weight: 3
+weight: 5
 ---
 
 # FO - Search Page : Search product and consult autocomplete list

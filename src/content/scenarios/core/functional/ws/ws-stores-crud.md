@@ -1,6 +1,6 @@
 ---
 title: "WS - Stores : CRUD"
-weight: 1
+weight: 2
 ---
 
 # WS - Stores : CRUD

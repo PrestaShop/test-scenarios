@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands & Suppliers : Export brands"
-weight: 3
+weight: 4
 ---
 
 # BO - Catalog - Brands & Suppliers : Export brands

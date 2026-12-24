@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Tax rules : Create, Update and Delete Tax rule"
-weight: 3
+weight: 1
 ---
 
 # BO - International - Tax rules : Create, Update and Delete Tax rule

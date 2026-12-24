@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Enable delivery time in stocks products"
-weight: 1
+weight: 2
 ---
 
 # BO - Shop Parameters - Product Settings : Enable delivery time in stocks products

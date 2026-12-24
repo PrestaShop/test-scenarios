@@ -1,6 +1,6 @@
 ---
 title: "CLDR : Search a currency by enable/disable"
-weight: 11
+weight: 8
 ---
 
 # CLDR : Search a currency by enable/disable

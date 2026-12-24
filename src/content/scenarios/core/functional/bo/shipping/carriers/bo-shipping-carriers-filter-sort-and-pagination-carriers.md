@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers : Filter, sort and pagination carriers"
-weight: 2
+weight: 4
 ---
 
 # BO - Shipping - Carriers : Filter, sort and pagination carriers

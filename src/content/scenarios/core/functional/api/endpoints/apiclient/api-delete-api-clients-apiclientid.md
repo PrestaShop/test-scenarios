@@ -1,6 +1,6 @@
 ---
 title: "API : DELETE /api-clients/{apiClientId}"
-weight: 3
+weight: 6
 ---
 
 # API : DELETE /api-clients/{apiClientId}

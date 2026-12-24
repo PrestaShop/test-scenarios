@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Quick view : Change combination"
-weight: 4
+weight: 2
 ---
 
 # FO - Product page - Quick view : Change combination

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Performance : Clear cache"
-weight: 3
+weight: 1
 ---
 
 # BO - Advanced Parameters - Performance : Clear cache

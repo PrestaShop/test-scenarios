@@ -1,6 +1,6 @@
 ---
 title: "FO - Navigation and display : Display \'On sale\' flag"
-weight: 3
+weight: 1
 ---
 
 # FO - Navigation and display : Display \'On sale\' flag

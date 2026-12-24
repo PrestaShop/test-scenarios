@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Create order : Create simple order in BO"
-weight: 5
+weight: 1
 ---
 
 # BO - Orders - Create order : Create simple order in BO

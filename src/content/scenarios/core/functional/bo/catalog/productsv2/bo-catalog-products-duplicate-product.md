@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Duplicate product"
-weight: 6
+weight: 7
 ---
 
 # BO - Catalog - Products : Duplicate product

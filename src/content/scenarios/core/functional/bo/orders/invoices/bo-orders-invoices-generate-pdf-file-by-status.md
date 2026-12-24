@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Generate PDF file by status"
-weight: 2
+weight: 1
 ---
 
 # BO - Orders - Invoices : Generate PDF file by status

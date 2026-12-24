@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Outstanding : Pagination of the outstanding page"
-weight: 2
+weight: 3
 ---
 
 # BO - Customers - Outstanding : Pagination of the outstanding page

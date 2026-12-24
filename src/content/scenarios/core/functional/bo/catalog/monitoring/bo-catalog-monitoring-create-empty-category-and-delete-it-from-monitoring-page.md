@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Monitoring : Create empty category and delete it from monitoring page"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Monitoring : Create empty category and delete it from monitoring page

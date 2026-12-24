@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders"
-weight: 4
+weight: 6
 ---
 
 # BO - Orders

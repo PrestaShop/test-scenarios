@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : CRUD cart rule with/without code"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Cart rules : CRUD cart rule with/without code

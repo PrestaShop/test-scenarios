@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Create order : Create customer from new order page"
-weight: 9
+weight: 11
 ---
 
 # BO - Orders - Create order : Create customer from new order page

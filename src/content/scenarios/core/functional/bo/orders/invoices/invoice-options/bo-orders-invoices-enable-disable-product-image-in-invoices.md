@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Enable/Disable product image in invoices"
-weight: 4
+weight: 5
 ---
 
 # BO - Orders - Invoices : Enable/Disable product image in invoices

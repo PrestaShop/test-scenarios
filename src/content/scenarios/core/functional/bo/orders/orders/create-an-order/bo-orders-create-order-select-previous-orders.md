@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Create order : Select previous orders"
-weight: 8
+weight: 10
 ---
 
 # BO - Orders - Create order : Select previous orders

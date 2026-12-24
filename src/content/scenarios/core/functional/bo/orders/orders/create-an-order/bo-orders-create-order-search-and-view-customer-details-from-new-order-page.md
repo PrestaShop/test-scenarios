@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Create order : Search and view customer details from new order page"
-weight: 6
+weight: 13
 ---
 
 # BO - Orders - Create order : Search and view customer details from new order page

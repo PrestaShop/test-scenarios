@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Help card in Employee page"
-weight: 1
+weight: 3
 ---
 
 # BO - Advanced Parameters - Team : Help card in Employee page

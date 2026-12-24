@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories : Enable/Disable/Delete categories by Bulk Actions"
-weight: 5
+weight: 1
 ---
 
 # BO - Catalog - Categories : Enable/Disable/Delete categories by Bulk Actions

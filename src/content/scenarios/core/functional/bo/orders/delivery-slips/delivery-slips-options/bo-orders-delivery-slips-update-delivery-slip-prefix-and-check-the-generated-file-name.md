@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Delivery slips : Update delivery slip prefix and check the generated file name"
-weight: 2
+weight: 3
 ---
 
 # BO - Orders - Delivery slips : Update delivery slip prefix and check the generated file name

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Image Settings : Pagination and sort image settings"
-weight: 13
+weight: 11
 ---
 
 # BO - Design - Image Settings : Pagination and sort image settings

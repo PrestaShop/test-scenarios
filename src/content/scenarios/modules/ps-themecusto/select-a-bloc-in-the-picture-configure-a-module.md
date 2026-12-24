@@ -7,7 +7,7 @@ weight: 4
 ## Details
 * **Component** : ps_themecusto
 * **Status** : Deprecated
-* **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-7322
+* **Scenario** : https://prestashop-jira.atlassian.net/browse/TEST-7318
 
 ## Steps
 | Step Description | Expected result |

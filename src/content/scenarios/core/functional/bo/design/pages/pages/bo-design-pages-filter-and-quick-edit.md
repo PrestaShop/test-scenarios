@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages - Filter and Quick Edit"
-weight: 3
+weight: 2
 ---
 
 # BO - Design - Pages - Filter and Quick Edit

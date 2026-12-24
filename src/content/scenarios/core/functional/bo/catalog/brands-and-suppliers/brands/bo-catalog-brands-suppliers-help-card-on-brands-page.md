@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands & suppliers : Help card on brands page"
-weight: 5
+weight: 6
 ---
 
 # BO - Catalog - Brands & suppliers : Help card on brands page

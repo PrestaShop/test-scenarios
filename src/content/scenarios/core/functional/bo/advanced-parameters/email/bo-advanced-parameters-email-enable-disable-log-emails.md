@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Email - Enable/Disable log emails"
-weight: 5
+weight: 7
 ---
 
 # BO - Advanced parameters - Email - Enable/Disable log emails

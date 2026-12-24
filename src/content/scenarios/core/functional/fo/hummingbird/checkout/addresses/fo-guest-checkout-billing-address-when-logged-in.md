@@ -1,6 +1,6 @@
 ---
 title: "FO - Guest checkout: Billing address when logged in"
-weight: 3
+weight: 2
 ---
 
 # FO - Guest checkout: Billing address when logged in

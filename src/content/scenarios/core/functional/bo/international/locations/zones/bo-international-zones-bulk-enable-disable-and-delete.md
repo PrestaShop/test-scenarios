@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Zones : Bulk enable, disable and delete"
-weight: 2
+weight: 1
 ---
 
 # BO - International - Zones : Bulk enable, disable and delete

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Security - Customer sessions - Filter and Sort"
-weight: 3
+weight: 1
 ---
 
 # BO - Advanced parameters - Security - Customer sessions - Filter and Sort

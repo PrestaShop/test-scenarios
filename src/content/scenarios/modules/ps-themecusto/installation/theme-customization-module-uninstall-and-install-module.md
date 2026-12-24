@@ -1,6 +1,6 @@
 ---
 title: "Theme Customization module - Uninstall and install module"
-weight: 5
+weight: 4
 ---
 
 # Theme Customization module - Uninstall and install module

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Shopping carts : Sort and pagination shopping carts"
-weight: 5
+weight: 7
 ---
 
 # BO - Orders - Shopping carts : Sort and pagination shopping carts

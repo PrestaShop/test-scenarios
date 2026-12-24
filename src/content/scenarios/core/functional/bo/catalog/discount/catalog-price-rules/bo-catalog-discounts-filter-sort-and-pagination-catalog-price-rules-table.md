@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Filter, sort and pagination catalog price rules table"
-weight: 8
+weight: 2
 ---
 
 # BO - Catalog - Discounts : Filter, sort and pagination catalog price rules table

@@ -1,6 +1,6 @@
 ---
 title: "BO - Community : Wall of Fame - Top Contributors"
-weight: 2
+weight: 1
 ---
 
 # BO - Community : Wall of Fame - Top Contributors

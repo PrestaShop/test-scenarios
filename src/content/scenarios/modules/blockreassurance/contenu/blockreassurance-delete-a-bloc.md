@@ -1,6 +1,6 @@
 ---
 title: "blockreassurance - Delete a bloc"
-weight: 2
+weight: 5
 ---
 
 # blockreassurance - Delete a bloc

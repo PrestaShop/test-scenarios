@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Currencies : Update exchange rate"
-weight: 4
+weight: 1
 ---
 
 # BO - International - Currencies : Update exchange rate

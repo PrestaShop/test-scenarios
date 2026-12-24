@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Bulk update orders status"
-weight: 8
+weight: 10
 ---
 
 # BO - Orders : Bulk update orders status
