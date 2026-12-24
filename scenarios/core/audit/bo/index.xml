@@ -8,20 +8,6 @@
     <language>en-us</language>
     <atom:link href="https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>BO - Statistics</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-statistics.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-statistics.html</guid>
-      <description>BO - Statistics Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8419 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/06_statistics.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Statistics page The Statistics page is displayed&#xA;No JS errors are triggered Go to the sub-tab &amp;ldquo;Available quantities&amp;rdquo; The sub-tab &amp;ldquo;Available quantities&amp;rdquo; is displayed</description>
-    </item>
-    <item>
-      <title>BO - International</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-international.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-international.html</guid>
-      <description>BO - International Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8426 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/11_international.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; International &amp;gt; Localization submenu The localization page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; International &amp;gt; Languages tab The languages page is displayed</description>
-    </item>
-    <item>
       <title>BO - Design</title>
       <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-design.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -29,32 +15,39 @@
       <description>BO - Design Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8423 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/08_design.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Design &amp;gt; Theme &amp;amp; Logo page The Theme &amp;amp; Logo page is displayed&#xA;No JS errors are triggered Click on the &amp;ldquo;Add new theme&amp;rdquo; button The &amp;ldquo;New theme&amp;rdquo; page is displayed</description>
     </item>
     <item>
+      <title>BO - Statistics</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-statistics.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-statistics.html</guid>
+      <description>BO - Statistics Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8419 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/06_statistics.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Statistics page The Statistics page is displayed&#xA;No JS errors are triggered Go to the sub-tab &amp;ldquo;Available quantities&amp;rdquo; The sub-tab &amp;ldquo;Available quantities&amp;rdquo; is displayed</description>
+    </item>
+    <item>
+      <title>BO - Shipping</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-shipping.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-shipping.html</guid>
+      <description>BO - Shipping Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8424 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/09_shipping.ts Steps Step Description Expected result Go to BO &amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Shipping &amp;gt; Carriers The Carriers page is displayed&#xA;No JS errors are triggered Click on Add new carrier The Add new Carriers page is displayed</description>
+    </item>
+    <item>
+      <title>BO - Payment</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-payment.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-payment.html</guid>
+      <description>BO - Payment Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8422 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/10_payment.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; Payment &amp;gt; Payment Methods The payment methods page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; Payment &amp;gt; Preferences The preferences page is displayed</description>
+    </item>
+    <item>
+      <title>BO - Customers</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customers.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customers.html</guid>
+      <description>BO - Customers Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8418 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/04_customers.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Customers &amp;gt; Customers page The Customers page is displayed&#xA;No JS errors are triggered Click on the icon &amp;ldquo;View&amp;rdquo; on the first row The &amp;ldquo;View customer&amp;rdquo; page is displayed</description>
+    </item>
+    <item>
       <title>BO - Orders</title>
       <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-orders.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-orders.html</guid>
       <description>BO - Orders Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8416 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/02_orders.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Orders &amp;gt; Orders page The Orders page is displayed&#xA;No JS errors are triggered Click on the button &amp;ldquo;Add new order&amp;rdquo; The New order page is displayed</description>
-    </item>
-    <item>
-      <title>BO - Dashboard</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-dashboard.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-dashboard.html</guid>
-      <description> BO - Dashboard Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8414 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/01_dashboard.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered </description>
-    </item>
-    <item>
-      <title>BO - Modules</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-modules.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-modules.html</guid>
-      <description>BO - Modules Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8420 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/07_modules.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Modules &amp;gt; Module Manager page The Modules &amp;gt; Module Manager page is displayed&#xA;No JS errors are triggered Go to the tab &amp;ldquo;Alerts&amp;rdquo; The tab &amp;ldquo;Alerts&amp;rdquo; is displayed</description>
-    </item>
-    <item>
-      <title>BO - Catalog</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-catalog.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-catalog.html</guid>
-      <description>BO - Catalog Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8417 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/03_catalog.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Catalog &amp;gt; Products page The Products page is displayed&#xA;No JS errors are triggered Click on the first row The product page is displayed</description>
     </item>
     <item>
       <title>BO - Wall of Fame</title>
@@ -71,25 +64,11 @@
       <description>BO - Advanced Parameters Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8513 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/13_advancedParameters.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Shop Parameters &amp;gt; General The preferences page is displayed&#xA;No JS errors are triggered Enable Multistore The multistore is enabled. Go to Advanced Parameters &amp;gt; Information The Information page is displayed</description>
     </item>
     <item>
-      <title>BO - Shipping</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-shipping.html</link>
+      <title>BO - International</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-international.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-shipping.html</guid>
-      <description>BO - Shipping Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8424 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/09_shipping.ts Steps Step Description Expected result Go to BO &amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Shipping &amp;gt; Carriers The Carriers page is displayed&#xA;No JS errors are triggered Click on Add new carrier The Add new Carriers page is displayed</description>
-    </item>
-    <item>
-      <title>BO - Customer Service</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customer-service.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customer-service.html</guid>
-      <description>BO - Customer Service Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8421 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/05_customerService.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Customer Service &amp;gt; Customer Service page The Customer Service page is displayed&#xA;No JS errors are triggered Go to Customer Service &amp;gt; Order messages page The Order messages page is displayed</description>
-    </item>
-    <item>
-      <title>BO - Customers</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customers.html</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customers.html</guid>
-      <description>BO - Customers Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8418 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/04_customers.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Customers &amp;gt; Customers page The Customers page is displayed&#xA;No JS errors are triggered Click on the icon &amp;ldquo;View&amp;rdquo; on the first row The &amp;ldquo;View customer&amp;rdquo; page is displayed</description>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-international.html</guid>
+      <description>BO - International Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8426 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/11_international.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; International &amp;gt; Localization submenu The localization page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; International &amp;gt; Languages tab The languages page is displayed</description>
     </item>
     <item>
       <title>BO - Shop Parameters</title>
@@ -99,11 +78,32 @@
       <description>BO - Shop Parameters Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8425 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/12_shopParameters.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Shop Parameters &amp;gt; General The preferences page is displayed&#xA;No JS errors are triggered Go to Maintenance tab The Maintenance page is displayed</description>
     </item>
     <item>
-      <title>BO - Payment</title>
-      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-payment.html</link>
+      <title>BO - Dashboard</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-dashboard.html</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-payment.html</guid>
-      <description>BO - Payment Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8422 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/10_payment.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; Payment &amp;gt; Payment Methods The payment methods page is displayed&#xA;No JS errors are triggered Go to BO &amp;gt; Payment &amp;gt; Preferences The preferences page is displayed</description>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-dashboard.html</guid>
+      <description> BO - Dashboard Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8414 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/01_dashboard.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered </description>
+    </item>
+    <item>
+      <title>BO - Customer Service</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customer-service.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-customer-service.html</guid>
+      <description>BO - Customer Service Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8421 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/05_customerService.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Customer Service &amp;gt; Customer Service page The Customer Service page is displayed&#xA;No JS errors are triggered Go to Customer Service &amp;gt; Order messages page The Order messages page is displayed</description>
+    </item>
+    <item>
+      <title>BO - Modules</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-modules.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-modules.html</guid>
+      <description>BO - Modules Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8420 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/07_modules.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Modules &amp;gt; Module Manager page The Modules &amp;gt; Module Manager page is displayed&#xA;No JS errors are triggered Go to the tab &amp;ldquo;Alerts&amp;rdquo; The tab &amp;ldquo;Alerts&amp;rdquo; is displayed</description>
+    </item>
+    <item>
+      <title>BO - Catalog</title>
+      <link>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-catalog.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://build.prestashop-project.org/test-scenarios/scenarios/core/audit/bo/bo-catalog.html</guid>
+      <description>BO - Catalog Details Component : Core Status : Automated Automated on : 9.0.x, 9.1.x, 9.2.x, 9.3.x Scenario : https://prestashop-jira.atlassian.net/browse/TEST-8417 Test : https://github.com/PrestaShop/PrestaShop/tree/develop/tests/UI/campaigns/audit/BO/03_catalog.ts Steps Step Description Expected result Go to BO -&amp;gt; Dashboard page The dashboard page is displayed&#xA;No JS errors are triggered Go to Catalog &amp;gt; Products page The Products page is displayed&#xA;No JS errors are triggered Click on the first row The product page is displayed</description>
     </item>
   </channel>
 </rss>
