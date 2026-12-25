@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Shopping carts - Statistics"
-weight: 6
+weight: 5
 ---
 
 # BO - Orders - Shopping carts - Statistics

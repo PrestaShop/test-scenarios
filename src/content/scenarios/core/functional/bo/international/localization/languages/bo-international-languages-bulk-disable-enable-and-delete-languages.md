@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Languages : Bulk disable, enable and delete languages"
-weight: 4
+weight: 5
 ---
 
 # BO - International - Languages : Bulk disable, enable and delete languages

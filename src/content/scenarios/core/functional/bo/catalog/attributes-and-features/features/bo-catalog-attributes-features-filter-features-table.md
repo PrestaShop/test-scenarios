@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Attributes & Features : Filter features table"
-weight: 5
+weight: 6
 ---
 
 # BO - Catalog - Attributes & Features : Filter features table

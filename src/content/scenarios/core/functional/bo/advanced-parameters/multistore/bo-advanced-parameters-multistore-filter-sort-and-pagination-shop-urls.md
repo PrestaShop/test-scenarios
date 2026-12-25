@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Multistore : Filter, sort and pagination shop Urls"
-weight: 10
+weight: 9
 ---
 
 # BO - Advanced Parameters - Multistore : Filter, sort and pagination shop Urls

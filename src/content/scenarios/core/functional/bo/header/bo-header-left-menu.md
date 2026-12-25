@@ -1,6 +1,6 @@
 ---
 title: "BO - Header : Left menu"
-weight: 1
+weight: 6
 ---
 
 # BO - Header : Left menu

@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module: Show products only from default category\'s field configuration"
-weight: 12
+weight: 15
 ---
 
 # Faceted search module: Show products only from default category\'s field configuration

@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization : Update default country"
-weight: 4
+weight: 2
 ---
 
 # BO - International - Localization : Update default country

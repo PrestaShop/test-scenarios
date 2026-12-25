@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Condition : Case 2 - Valid Date Time"
-weight: 2
+weight: 3
 ---
 
 # BO - Cart rules - Condition : Case 2 - Valid Date Time

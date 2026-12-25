@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo - Configure page layouts"
-weight: 2
+weight: 3
 ---
 
 # BO - Design - Theme & Logo - Configure page layouts

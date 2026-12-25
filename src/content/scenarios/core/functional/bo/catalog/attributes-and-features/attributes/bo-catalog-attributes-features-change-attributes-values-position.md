@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Attributes & Features : Change attributes & values position"
-weight: 1
+weight: 5
 ---
 
 # BO - Catalog - Attributes & Features : Change attributes & values position

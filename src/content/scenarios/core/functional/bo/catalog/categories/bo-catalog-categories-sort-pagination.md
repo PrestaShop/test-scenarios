@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Sort & Pagination"
-weight: 6
+weight: 1
 ---
 
 # BO - Catalog - Categories - Sort & Pagination

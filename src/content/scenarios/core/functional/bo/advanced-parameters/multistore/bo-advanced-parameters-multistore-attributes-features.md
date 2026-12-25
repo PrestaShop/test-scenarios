@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Multistore - Attributes & Features"
-weight: 9
+weight: 4
 ---
 
 # BO - Advanced Parameters - Multistore - Attributes & Features

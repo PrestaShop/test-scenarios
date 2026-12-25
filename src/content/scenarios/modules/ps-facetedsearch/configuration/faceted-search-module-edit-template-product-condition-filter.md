@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Edit template: Product condition filter"
-weight: 22
+weight: 20
 ---
 
 # Faceted search module - Edit template: Product condition filter

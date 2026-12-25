@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Performance - Media servers"
-weight: 4
+weight: 3
 ---
 
 # BO - Advanced Parameters - Performance - Media servers

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo - Change theme"
-weight: 3
+weight: 4
 ---
 
 # BO - Design - Theme & Logo - Change theme

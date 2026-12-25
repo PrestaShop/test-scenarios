@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Create, update and delete group in BO"
-weight: 2
+weight: 1
 ---
 
 # BO - Shop Parameters - Customer Settings : Create, update and delete group in BO

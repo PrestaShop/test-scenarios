@@ -1,6 +1,6 @@
 ---
 title: "BO - Dashboard : Products and sales"
-weight: 2
+weight: 5
 ---
 
 # BO - Dashboard : Products and sales

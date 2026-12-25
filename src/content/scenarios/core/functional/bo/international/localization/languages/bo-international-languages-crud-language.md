@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Languages : CRUD language"
-weight: 6
+weight: 4
 ---
 
 # BO - International - Languages : CRUD language

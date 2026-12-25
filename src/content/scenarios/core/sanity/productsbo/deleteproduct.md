@@ -1,6 +1,6 @@
 ---
 title: "DeleteProduct"
-weight: 3
+weight: 1
 ---
 
 # DeleteProduct

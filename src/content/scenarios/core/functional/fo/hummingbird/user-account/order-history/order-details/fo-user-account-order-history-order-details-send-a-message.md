@@ -1,6 +1,6 @@
 ---
 title: "FO - User account - Order history - Order details - Send a message"
-weight: 3
+weight: 4
 ---
 
 # FO - User account - Order history - Order details - Send a message

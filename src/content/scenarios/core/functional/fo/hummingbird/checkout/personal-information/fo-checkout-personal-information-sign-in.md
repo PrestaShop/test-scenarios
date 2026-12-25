@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Personal information : Sign in"
-weight: 3
+weight: 4
 ---
 
 # FO - Checkout - Personal information : Sign in

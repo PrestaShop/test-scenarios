@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Enable/Disable display discounted price"
-weight: 6
+weight: 3
 ---
 
 # BO - Shop Parameters - Product Settings : Enable/Disable display discounted price

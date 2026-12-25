@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Languages : Filter and quick edit languages"
-weight: 5
+weight: 6
 ---
 
 # BO - International - Languages : Filter and quick edit languages

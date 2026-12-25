@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Update number of product displayed on FO"
-weight: 2
+weight: 1
 ---
 
 # BO - Shop Parameters - Product Settings : Update number of product displayed on FO

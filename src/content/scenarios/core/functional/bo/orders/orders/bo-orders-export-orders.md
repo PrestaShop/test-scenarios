@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Export orders"
-weight: 9
+weight: 1
 ---
 
 # BO - Orders : Export orders

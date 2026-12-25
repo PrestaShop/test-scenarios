@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Create, update and delete search in BO"
-weight: 5
+weight: 2
 ---
 
 # BO - Shop Parameters - Search : Create, update and delete search in BO

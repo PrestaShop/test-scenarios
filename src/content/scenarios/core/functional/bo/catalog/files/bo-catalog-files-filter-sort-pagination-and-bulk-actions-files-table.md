@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Files : Filter, sort, pagination and bulk actions files table"
-weight: 1
+weight: 3
 ---
 
 # BO - Catalog - Files : Filter, sort, pagination and bulk actions files table

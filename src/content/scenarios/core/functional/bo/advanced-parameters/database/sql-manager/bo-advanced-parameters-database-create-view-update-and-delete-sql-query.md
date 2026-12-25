@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Database : Create, View, update and delete SQL query"
-weight: 3
+weight: 4
 ---
 
 # BO - Advanced Parameters - Database : Create, View, update and delete SQL query

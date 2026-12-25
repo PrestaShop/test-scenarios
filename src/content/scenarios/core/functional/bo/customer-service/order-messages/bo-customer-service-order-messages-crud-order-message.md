@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service - Order Messages : CRUD order message"
-weight: 3
+weight: 2
 ---
 
 # BO - Customer Service - Order Messages : CRUD order message

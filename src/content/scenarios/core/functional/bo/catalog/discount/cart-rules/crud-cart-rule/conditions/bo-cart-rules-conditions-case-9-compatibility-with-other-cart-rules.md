@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Conditions : Case 9 - Compatibility with other cart rules"
-weight: 10
+weight: 4
 ---
 
 # BO - Cart rules - Conditions : Case 9 - Compatibility with other cart rules

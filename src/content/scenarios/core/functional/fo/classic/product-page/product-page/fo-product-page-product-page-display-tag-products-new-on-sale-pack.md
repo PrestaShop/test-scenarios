@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Display tag products (New, On sale, Pack...)"
-weight: 2
+weight: 1
 ---
 
 # FO - Product page - Product page : Display tag products (New, On sale, Pack...)

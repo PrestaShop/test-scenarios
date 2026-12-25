@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Carrier selection"
-weight: 8
+weight: 5
 ---
 
 # BO - Catalog - Cart rules : Carrier selection

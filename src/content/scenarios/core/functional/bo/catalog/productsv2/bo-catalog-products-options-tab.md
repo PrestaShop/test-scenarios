@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Options tab"
-weight: 21
+weight: 7
 ---
 
 # BO - Catalog - Products : Options tab

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Credit slips : Generate Credit slip file by date"
-weight: 1
+weight: 2
 ---
 
 # BO - Orders - Credit slips : Generate Credit slip file by date

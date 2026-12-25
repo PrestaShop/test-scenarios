@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages : Enable/Disable/Delete pages with Bulk Actions"
-weight: 4
+weight: 1
 ---
 
 # BO - Design - Pages : Enable/Disable/Delete pages with Bulk Actions

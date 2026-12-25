@@ -1,6 +1,6 @@
 ---
 title: "WS - Categories : CRUD"
-weight: 3
+weight: 1
 ---
 
 # WS - Categories : CRUD

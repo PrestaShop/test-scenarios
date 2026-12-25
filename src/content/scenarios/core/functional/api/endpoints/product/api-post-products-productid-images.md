@@ -1,6 +1,6 @@
 ---
 title: "API : POST /products/{productId}/images"
-weight: 5
+weight: 7
 ---
 
 # API : POST /products/{productId}/images

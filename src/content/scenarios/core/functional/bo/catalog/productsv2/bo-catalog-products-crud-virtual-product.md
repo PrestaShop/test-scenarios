@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : CRUD virtual product"
-weight: 10
+weight: 20
 ---
 
 # BO - Catalog - Products : CRUD virtual product

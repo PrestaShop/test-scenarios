@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service - Merchandise Returns : Update status"
-weight: 1
+weight: 2
 ---
 
 # BO - Customer Service - Merchandise Returns : Update status

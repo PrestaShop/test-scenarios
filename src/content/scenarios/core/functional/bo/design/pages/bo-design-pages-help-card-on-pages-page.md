@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages : Help card on pages page"
-weight: 2
+weight: 1
 ---
 
 # BO - Design - Pages : Help card on pages page

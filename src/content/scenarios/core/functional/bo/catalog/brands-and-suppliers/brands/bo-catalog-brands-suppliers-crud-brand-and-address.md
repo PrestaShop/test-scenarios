@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands & suppliers : CRUD Brand and Address"
-weight: 7
+weight: 2
 ---
 
 # BO - Catalog - Brands & suppliers : CRUD Brand and Address

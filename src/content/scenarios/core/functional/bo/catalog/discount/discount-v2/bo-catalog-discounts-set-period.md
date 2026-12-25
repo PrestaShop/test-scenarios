@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Set period"
-weight: 13
+weight: 14
 ---
 
 # BO - Catalog - Discounts : Set period

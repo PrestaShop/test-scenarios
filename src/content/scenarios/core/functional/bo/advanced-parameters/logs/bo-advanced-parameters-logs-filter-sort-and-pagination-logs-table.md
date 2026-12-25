@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Logs : Filter, sort and pagination logs table"
-weight: 4
+weight: 1
 ---
 
 # BO - Advanced Parameters - Logs : Filter, sort and pagination logs table

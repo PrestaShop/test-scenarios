@@ -1,6 +1,6 @@
 ---
 title: "CLDR : Delete a currency"
-weight: 2
+weight: 15
 ---
 
 # CLDR : Delete a currency

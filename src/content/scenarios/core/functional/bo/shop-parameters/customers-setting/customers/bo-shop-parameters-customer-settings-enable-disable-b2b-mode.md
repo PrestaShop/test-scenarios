@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Enable/Disable B2B mode"
-weight: 6
+weight: 4
 ---
 
 # BO - Shop Parameters - Customer Settings : Enable/Disable B2B mode

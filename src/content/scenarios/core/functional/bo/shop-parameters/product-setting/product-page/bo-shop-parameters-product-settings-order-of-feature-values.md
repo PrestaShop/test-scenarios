@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Order of feature values"
-weight: 2
+weight: 7
 ---
 
 # BO - Shop Parameters - Product Settings - Order of feature values

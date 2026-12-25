@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General - Enable / disable SSL"
-weight: 7
+weight: 8
 ---
 
 # BO - Shop Parameters - General - Enable / disable SSL
