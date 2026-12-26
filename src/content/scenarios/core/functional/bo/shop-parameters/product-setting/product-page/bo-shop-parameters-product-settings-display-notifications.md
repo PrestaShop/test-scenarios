@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Display notifications"
-weight: 5
+weight: 4
 ---
 
 # BO - Shop Parameters - Product Settings : Display notifications

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Description tab"
-weight: 18
+weight: 9
 ---
 
 # BO - Catalog - Products : Description tab

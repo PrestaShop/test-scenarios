@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo : Reset module"
-weight: 1
+weight: 3
 ---
 
 # BO - Design - Theme & Logo : Reset module

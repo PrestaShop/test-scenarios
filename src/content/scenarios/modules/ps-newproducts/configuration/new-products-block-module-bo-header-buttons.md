@@ -1,6 +1,6 @@
 ---
 title: "New products block module - BO Header Buttons"
-weight: 2
+weight: 1
 ---
 
 # New products block module - BO Header Buttons

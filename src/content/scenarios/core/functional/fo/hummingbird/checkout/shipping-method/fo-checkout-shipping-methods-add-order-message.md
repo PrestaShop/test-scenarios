@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Shipping methods : Add order message"
-weight: 1
+weight: 2
 ---
 
 # FO - Checkout - Shipping methods : Add order message

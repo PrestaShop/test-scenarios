@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products list : Filter & Sort, Pagination, Filter by category, Position"
-weight: 10
+weight: 20
 ---
 
 # BO - Catalog - Products list : Filter & Sort, Pagination, Filter by category, Position

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages : Enable/Disable/Delete categories with Bulk Actions"
-weight: 1
+weight: 2
 ---
 
 # BO - Design - Pages : Enable/Disable/Delete categories with Bulk Actions

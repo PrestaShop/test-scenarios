@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Contacts - Stores - Filter, quick edit"
-weight: 1
+weight: 5
 ---
 
 # BO - Shop Parameters - Contacts - Stores - Filter, quick edit

@@ -1,6 +1,6 @@
 ---
 title: "FO - Account - Order details : Download invoice"
-weight: 4
+weight: 3
 ---
 
 # FO - Account - Order details : Download invoice

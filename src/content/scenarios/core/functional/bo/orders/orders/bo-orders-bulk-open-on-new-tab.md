@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Bulk open on new tab"
-weight: 11
+weight: 4
 ---
 
 # BO - Orders : Bulk open on new tab

@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : CRUD cart rule with enabled/disabled partial use"
-weight: 2
+weight: 3
 ---
 
 # BO - Catalog - Cart rules : CRUD cart rule with enabled/disabled partial use

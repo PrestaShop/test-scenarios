@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Logs - Database"
-weight: 4
+weight: 1
 ---
 
 # BO - Advanced Parameters - Logs - Database

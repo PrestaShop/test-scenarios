@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Merchant notifications : Enable/Disable returns"
-weight: 7
+weight: 8
 ---
 
 # Mail alerts module - Merchant notifications : Enable/Disable returns

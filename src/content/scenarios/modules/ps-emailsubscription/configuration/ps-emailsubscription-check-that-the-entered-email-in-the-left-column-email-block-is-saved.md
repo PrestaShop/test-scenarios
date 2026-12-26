@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check that the entered email in the left column email block is saved"
-weight: 11
+weight: 17
 ---
 
 # ps_emailsubscription - Check that the entered email in the left column email block is saved

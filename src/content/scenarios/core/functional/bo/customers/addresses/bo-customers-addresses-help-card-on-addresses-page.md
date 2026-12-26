@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Addresses - Help card on addresses page"
-weight: 3
+weight: 4
 ---
 
 # BO - Customers - Addresses - Help card on addresses page

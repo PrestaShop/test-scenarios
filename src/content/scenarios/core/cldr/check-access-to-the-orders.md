@@ -1,6 +1,6 @@
 ---
 title: "Check access to the orders"
-weight: 4
+weight: 1
 ---
 
 # Check access to the orders

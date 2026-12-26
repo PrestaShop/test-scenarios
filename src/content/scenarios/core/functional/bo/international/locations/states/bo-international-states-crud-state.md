@@ -1,6 +1,6 @@
 ---
 title: "BO - International - States : CRUD state"
-weight: 5
+weight: 3
 ---
 
 # BO - International - States : CRUD state

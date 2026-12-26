@@ -1,6 +1,6 @@
 ---
 title: "statsvisits - Upgrade"
-weight: 1
+weight: 3
 ---
 
 # statsvisits - Upgrade

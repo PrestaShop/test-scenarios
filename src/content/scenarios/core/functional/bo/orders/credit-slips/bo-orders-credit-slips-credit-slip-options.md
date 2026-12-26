@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Credit slips: Credit slip options"
-weight: 1
+weight: 4
 ---
 
 # BO - Orders - Credit slips: Credit slip options

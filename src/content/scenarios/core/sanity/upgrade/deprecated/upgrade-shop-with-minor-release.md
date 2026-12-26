@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Shop with minor release"
-weight: 15
+weight: 11
 ---
 
 # Upgrade Shop with minor release

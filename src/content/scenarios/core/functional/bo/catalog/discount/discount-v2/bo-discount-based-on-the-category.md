@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - based on the category"
-weight: 17
+weight: 7
 ---
 
 # BO - Discount - based on the category

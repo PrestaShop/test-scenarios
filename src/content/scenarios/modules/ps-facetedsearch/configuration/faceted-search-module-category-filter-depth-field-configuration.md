@@ -1,6 +1,6 @@
 ---
 title: "Faceted search module - Category filter depth field configuration"
-weight: 12
+weight: 6
 ---
 
 # Faceted search module - Category filter depth field configuration

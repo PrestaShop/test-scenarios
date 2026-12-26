@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Categories - Change position of categories"
-weight: 8
+weight: 7
 ---
 
 # BO - Catalog - Categories - Change position of categories

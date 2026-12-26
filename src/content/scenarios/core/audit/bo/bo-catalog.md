@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog"
-weight: 14
+weight: 6
 ---
 
 # BO - Catalog

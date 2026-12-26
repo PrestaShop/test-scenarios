@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Minimum word length (in characters)"
-weight: 8
+weight: 6
 ---
 
 # BO - Shop Parameters - Search : Minimum word length (in characters)
