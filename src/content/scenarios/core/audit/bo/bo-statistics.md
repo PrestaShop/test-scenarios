@@ -1,6 +1,6 @@
 ---
 title: "BO - Statistics"
-weight: 5
+weight: 6
 ---
 
 # BO - Statistics

@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Shop with local archive release"
-weight: 18
+weight: 10
 ---
 
 # Upgrade Shop with local archive release

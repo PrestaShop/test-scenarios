@@ -1,6 +1,6 @@
 ---
 title: "Wording and statistics"
-weight: 3
+weight: 1
 ---
 
 # Wording and statistics

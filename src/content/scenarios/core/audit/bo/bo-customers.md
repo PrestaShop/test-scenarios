@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers"
-weight: 2
+weight: 1
 ---
 
 # BO - Customers

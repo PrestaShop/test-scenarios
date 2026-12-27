@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Sort and pagination cart rules"
-weight: 4
+weight: 2
 ---
 
 # BO - Catalog - Discounts : Sort and pagination cart rules

@@ -1,6 +1,6 @@
 ---
 title: "FO - Account : Send a message with an ordered product"
-weight: 2
+weight: 1
 ---
 
 # FO - Account : Send a message with an ordered product

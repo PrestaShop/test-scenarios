@@ -1,6 +1,6 @@
 ---
 title: "CLDR : Edit symbol / format currency"
-weight: 6
+weight: 5
 ---
 
 # CLDR : Edit symbol / format currency

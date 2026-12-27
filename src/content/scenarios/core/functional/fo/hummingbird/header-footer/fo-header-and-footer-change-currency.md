@@ -1,6 +1,6 @@
 ---
 title: "FO - Header and Footer : Change currency"
-weight: 2
+weight: 1
 ---
 
 # FO - Header and Footer : Change currency

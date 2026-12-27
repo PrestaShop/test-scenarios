@@ -1,6 +1,6 @@
 ---
 title: "API : PUT /modules/{technicalName}/uninstall"
-weight: 10
+weight: 5
 ---
 
 # API : PUT /modules/{technicalName}/uninstall

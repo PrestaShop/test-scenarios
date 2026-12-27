@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Uninstall and install module"
-weight: 4
+weight: 6
 ---
 
 # Mail alerts module - Uninstall and install module

@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Countries : Bulk actions"
-weight: 5
+weight: 1
 ---
 
 # BO - International - Countries : Bulk actions

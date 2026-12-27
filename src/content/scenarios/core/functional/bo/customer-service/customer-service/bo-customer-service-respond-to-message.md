@@ -1,6 +1,6 @@
 ---
 title: "BO - Customer Service : Respond to message"
-weight: 6
+weight: 1
 ---
 
 # BO - Customer Service : Respond to message

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Help card"
-weight: 1
+weight: 3
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Help card

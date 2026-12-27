@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check that the customer is registred"
-weight: 10
+weight: 1
 ---
 
 # ps_emailsubscription - Check that the customer is registred

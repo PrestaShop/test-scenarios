@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips"
-weight: 3
+weight: 4
 ---
 
 # BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips

@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Addresses : Set required fields for addresses"
-weight: 2
+weight: 4
 ---
 
 # BO - Customers - Addresses : Set required fields for addresses

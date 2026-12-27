@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Change Color"
-weight: 1
+weight: 11
 ---
 
 # FO - Product page - Product page : Change Color

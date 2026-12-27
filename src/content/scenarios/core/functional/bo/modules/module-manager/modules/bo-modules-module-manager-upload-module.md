@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Module Manager : Upload module"
-weight: 1
+weight: 3
 ---
 
 # BO - Modules - Module Manager : Upload module

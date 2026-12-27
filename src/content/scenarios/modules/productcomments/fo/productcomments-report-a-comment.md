@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Report a comment"
-weight: 6
+weight: 2
 ---
 
 # productcomments - Report a comment

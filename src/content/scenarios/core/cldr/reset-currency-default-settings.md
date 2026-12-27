@@ -1,6 +1,6 @@
 ---
 title: "Reset currency default settings"
-weight: 5
+weight: 4
 ---
 
 # Reset currency default settings

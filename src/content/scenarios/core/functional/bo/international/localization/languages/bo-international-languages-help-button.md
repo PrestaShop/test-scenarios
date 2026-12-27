@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Languages : Help Button"
-weight: 3
+weight: 6
 ---
 
 # BO - International - Languages : Help Button
