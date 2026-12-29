@@ -1,6 +1,6 @@
 ---
 title: "BO - Login : Password reminder"
-weight: 2
+weight: 3
 ---
 
 # BO - Login : Password reminder

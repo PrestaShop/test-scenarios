@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Email Theme : Preview email theme"
-weight: 1
+weight: 3
 ---
 
 # BO - Design - Email Theme : Preview email theme

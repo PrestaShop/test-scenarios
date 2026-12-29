@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Zones : Sort and pagination"
-weight: 4
+weight: 1
 ---
 
 # BO - International - Zones : Sort and pagination

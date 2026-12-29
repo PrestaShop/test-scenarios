@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Delete an approved comment"
-weight: 2
+weight: 4
 ---
 
 # productcomments - Delete an approved comment

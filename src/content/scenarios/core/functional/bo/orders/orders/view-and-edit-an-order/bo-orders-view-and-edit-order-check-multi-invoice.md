@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order: Check multi invoice"
-weight: 7
+weight: 6
 ---
 
 # BO - Orders - View and edit order: Check multi invoice

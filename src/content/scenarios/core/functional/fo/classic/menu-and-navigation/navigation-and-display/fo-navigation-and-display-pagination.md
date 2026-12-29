@@ -1,6 +1,6 @@
 ---
 title: "FO - Navigation and display : Pagination"
-weight: 3
+weight: 4
 ---
 
 # FO - Navigation and display : Pagination

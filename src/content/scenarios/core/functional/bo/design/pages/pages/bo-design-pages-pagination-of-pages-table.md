@@ -1,6 +1,6 @@
 ---
 title: "BO - design - Pages : Pagination of Pages table"
-weight: 3
+weight: 1
 ---
 
 # BO - design - Pages : Pagination of Pages table

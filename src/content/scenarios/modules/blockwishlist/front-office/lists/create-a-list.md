@@ -1,6 +1,6 @@
 ---
 title: "Create a list"
-weight: 3
+weight: 5
 ---
 
 # Create a list

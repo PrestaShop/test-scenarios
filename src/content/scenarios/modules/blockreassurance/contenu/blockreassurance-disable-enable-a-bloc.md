@@ -1,6 +1,6 @@
 ---
 title: "blockreassurance - Disable/Enable a bloc"
-weight: 2
+weight: 4
 ---
 
 # blockreassurance - Disable/Enable a bloc

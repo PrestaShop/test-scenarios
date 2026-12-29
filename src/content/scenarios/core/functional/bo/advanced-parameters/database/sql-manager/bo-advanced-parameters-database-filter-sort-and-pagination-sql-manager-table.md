@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Database : Filter, sort and pagination SQL manager table"
-weight: 5
+weight: 4
 ---
 
 # BO - Advanced Parameters - Database : Filter, sort and pagination SQL manager table

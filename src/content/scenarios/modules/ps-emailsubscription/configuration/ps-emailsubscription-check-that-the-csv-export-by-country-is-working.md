@@ -1,6 +1,6 @@
 ---
 title: "ps_emailsubscription - Check that the CSV export by country is working"
-weight: 6
+weight: 3
 ---
 
 # ps_emailsubscription - Check that the CSV export by country is working

@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module : Check welcome voucher code"
-weight: 8
+weight: 5
 ---
 
 # Mail alerts module : Check welcome voucher code

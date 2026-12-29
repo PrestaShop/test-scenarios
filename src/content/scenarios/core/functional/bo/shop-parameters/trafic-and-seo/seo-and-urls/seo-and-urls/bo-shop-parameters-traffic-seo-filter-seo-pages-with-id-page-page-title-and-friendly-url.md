@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Filter SEO pages with id, page, page title and friendly url"
-weight: 2
+weight: 5
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Filter SEO pages with id, page, page title and friendly url

@@ -1,6 +1,6 @@
 ---
 title: "FO - Account : Consult return details"
-weight: 2
+weight: 1
 ---
 
 # FO - Account : Consult return details

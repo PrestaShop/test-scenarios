@@ -1,6 +1,6 @@
 ---
 title: "Enable/Disable Notification for order edition"
-weight: 3
+weight: 5
 ---
 
 # Enable/Disable Notification for order edition

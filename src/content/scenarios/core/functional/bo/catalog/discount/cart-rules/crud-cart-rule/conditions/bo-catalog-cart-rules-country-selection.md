@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Country selection"
-weight: 2
+weight: 6
 ---
 
 # BO - Catalog - Cart rules : Country selection

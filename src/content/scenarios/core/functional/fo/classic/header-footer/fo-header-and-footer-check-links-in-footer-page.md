@@ -1,6 +1,6 @@
 ---
 title: "FO - Header and Footer : Check links in footer page"
-weight: 3
+weight: 2
 ---
 
 # FO - Header and Footer : Check links in footer page

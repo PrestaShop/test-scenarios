@@ -1,6 +1,6 @@
 ---
 title: "API : POST /customers/groups"
-weight: 2
+weight: 1
 ---
 
 # API : POST /customers/groups

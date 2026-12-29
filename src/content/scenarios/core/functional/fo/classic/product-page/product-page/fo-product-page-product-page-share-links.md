@@ -1,6 +1,6 @@
 ---
 title: "FO - Product page - Product page : Share links"
-weight: 9
+weight: 10
 ---
 
 # FO - Product page - Product page : Share links

@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Alerts tab : Reset module"
-weight: 1
+weight: 3
 ---
 
 # BO - Modules - Alerts tab : Reset module

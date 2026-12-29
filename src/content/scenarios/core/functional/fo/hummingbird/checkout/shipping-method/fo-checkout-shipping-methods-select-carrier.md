@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Shipping methods : Select carrier"
-weight: 2
+weight: 1
 ---
 
 # FO - Checkout - Shipping methods : Select carrier

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo : See all theme\'s modules button"
-weight: 3
+weight: 4
 ---
 
 # BO - Design - Theme & Logo : See all theme\'s modules button

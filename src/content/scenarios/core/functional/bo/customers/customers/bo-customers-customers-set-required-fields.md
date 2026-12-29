@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Customers : Set required fields"
-weight: 11
+weight: 6
 ---
 
 # BO - Customers - Customers : Set required fields

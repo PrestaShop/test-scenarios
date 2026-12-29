@@ -1,6 +1,6 @@
 ---
 title: "FO - Account - Order history : Reorder from order list"
-weight: 2
+weight: 3
 ---
 
 # FO - Account - Order history : Reorder from order list
