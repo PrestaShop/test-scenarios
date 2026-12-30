@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Positions - Edit Hook"
-weight: 3
+weight: 1
 ---
 
 # BO - Design - Positions - Edit Hook

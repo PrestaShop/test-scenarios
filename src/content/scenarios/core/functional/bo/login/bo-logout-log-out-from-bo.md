@@ -1,6 +1,6 @@
 ---
 title: "BO - logout : log out from BO"
-weight: 2
+weight: 4
 ---
 
 # BO - logout : log out from BO

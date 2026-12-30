@@ -1,6 +1,6 @@
 ---
 title: "FO - Catalog : Filter Products by categories in Home page"
-weight: 1
+weight: 2
 ---
 
 # FO - Catalog : Filter Products by categories in Home page

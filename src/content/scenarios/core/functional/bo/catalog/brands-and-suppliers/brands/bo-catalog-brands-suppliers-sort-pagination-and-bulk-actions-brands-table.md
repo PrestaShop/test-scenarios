@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Brands & Suppliers : Sort, pagination and bulk actions Brands table"
-weight: 3
+weight: 6
 ---
 
 # BO - Catalog - Brands & Suppliers : Sort, pagination and bulk actions Brands table

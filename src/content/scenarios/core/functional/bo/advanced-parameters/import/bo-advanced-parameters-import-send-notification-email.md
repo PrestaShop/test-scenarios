@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced parameters - Import - Send notification email"
-weight: 1
+weight: 7
 ---
 
 # BO - Advanced parameters - Import - Send notification email

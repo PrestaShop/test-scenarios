@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Countries : Sort and pagination"
-weight: 2
+weight: 4
 ---
 
 # BO - International - Countries : Sort and pagination

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - General : Enable/Disable multi store"
-weight: 8
+weight: 3
 ---
 
 # BO - Shop Parameters - General : Enable/Disable multi store

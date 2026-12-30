@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout : Display of totals"
-weight: 2
+weight: 1
 ---
 
 # FO - Checkout : Display of totals

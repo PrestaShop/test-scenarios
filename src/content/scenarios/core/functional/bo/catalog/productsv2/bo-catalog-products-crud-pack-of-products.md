@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : CRUD pack of products"
-weight: 5
+weight: 12
 ---
 
 # BO - Catalog - Products : CRUD pack of products

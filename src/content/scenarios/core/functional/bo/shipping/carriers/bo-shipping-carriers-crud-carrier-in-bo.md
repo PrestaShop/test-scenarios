@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Carriers : CRUD carrier in BO"
-weight: 4
+weight: 5
 ---
 
 # BO - Shipping - Carriers : CRUD carrier in BO

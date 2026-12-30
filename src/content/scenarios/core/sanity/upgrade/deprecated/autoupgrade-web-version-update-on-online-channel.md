@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Update on online channel"
-weight: 6
+weight: 2
 ---
 
 # Autoupgrade - Web Version - Update on online channel

@@ -1,6 +1,6 @@
 ---
 title: "Wishlist module - Disable/Enable module"
-weight: 1
+weight: 5
 ---
 
 # Wishlist module - Disable/Enable module

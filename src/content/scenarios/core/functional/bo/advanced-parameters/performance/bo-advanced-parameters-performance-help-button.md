@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Performance - Help button"
-weight: 8
+weight: 6
 ---
 
 # BO - Advanced Parameters - Performance - Help button

@@ -1,6 +1,6 @@
 ---
 title: "BO - Shipping - Preferences : Update \'sort carriers by\' and \'Order carriers by\'"
-weight: 3
+weight: 1
 ---
 
 # BO - Shipping - Preferences : Update \'sort carriers by\' and \'Order carriers by\'

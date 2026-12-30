@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Contact : Bulk delete contacts"
-weight: 2
+weight: 1
 ---
 
 # BO - Shop Parameters - Contact : Bulk delete contacts

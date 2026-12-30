@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Search : Filter, sort and pagination tag in BO"
-weight: 3
+weight: 4
 ---
 
 # BO - Shop Parameters - Search : Filter, sort and pagination tag in BO

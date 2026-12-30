@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo : Install/Uninstall module"
-weight: 5
+weight: 2
 ---
 
 # BO - Design - Theme & Logo : Install/Uninstall module
