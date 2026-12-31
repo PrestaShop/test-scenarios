@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Outstanding : Filter and sort the Outstanding table"
-weight: 2
+weight: 1
 ---
 
 # BO - Customers - Outstanding : Filter and sort the Outstanding table

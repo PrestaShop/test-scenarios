@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Select a free gift product "
-weight: 13
+weight: 8
 ---
 
 # BO - Discount - Select a free gift product 

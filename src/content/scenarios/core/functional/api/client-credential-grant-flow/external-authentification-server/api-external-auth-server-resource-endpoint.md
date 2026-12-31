@@ -1,6 +1,6 @@
 ---
 title: "API : External Auth Server - Resource Endpoint"
-weight: 2
+weight: 1
 ---
 
 # API : External Auth Server - Resource Endpoint

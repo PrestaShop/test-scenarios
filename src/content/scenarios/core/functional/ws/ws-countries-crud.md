@@ -1,6 +1,6 @@
 ---
 title: "WS - Countries : CRUD"
-weight: 3
+weight: 2
 ---
 
 # WS - Countries : CRUD

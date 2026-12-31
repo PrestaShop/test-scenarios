@@ -1,6 +1,6 @@
 ---
 title: "ps_customeraccountlinks - Uninstall/Install"
-weight: 3
+weight: 2
 ---
 
 # ps_customeraccountlinks - Uninstall/Install

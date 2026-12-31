@@ -1,6 +1,6 @@
 ---
 title: "Mail alerts module - Enable/Disable send a confirmation email after subscription"
-weight: 16
+weight: 3
 ---
 
 # Mail alerts module - Enable/Disable send a confirmation email after subscription

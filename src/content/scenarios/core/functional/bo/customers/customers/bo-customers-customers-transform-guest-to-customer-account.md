@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Customers : Transform guest to customer account"
-weight: 4
+weight: 2
 ---
 
 # BO - Customers - Customers : Transform guest to customer account

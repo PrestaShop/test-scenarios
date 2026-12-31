@@ -1,6 +1,6 @@
 ---
 title: "BO - Design"
-weight: 12
+weight: 1
 ---
 
 # BO - Design

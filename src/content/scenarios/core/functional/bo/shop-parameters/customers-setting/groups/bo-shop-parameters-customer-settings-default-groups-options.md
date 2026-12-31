@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Default groups options"
-weight: 1
+weight: 2
 ---
 
 # BO - Shop Parameters - Customer Settings : Default groups options

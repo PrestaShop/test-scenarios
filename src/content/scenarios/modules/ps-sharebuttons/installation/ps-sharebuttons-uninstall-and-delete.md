@@ -1,6 +1,6 @@
 ---
 title: "ps_sharebuttons - Uninstall and delete"
-weight: 2
+weight: 3
 ---
 
 # ps_sharebuttons - Uninstall and delete

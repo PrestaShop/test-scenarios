@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders : Filter the Orders table"
-weight: 3
+weight: 11
 ---
 
 # BO - Orders : Filter the Orders table

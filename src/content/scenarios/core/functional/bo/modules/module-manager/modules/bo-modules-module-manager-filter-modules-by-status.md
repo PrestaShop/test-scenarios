@@ -1,6 +1,6 @@
 ---
 title: "BO - Modules - Module Manager : Filter modules by status"
-weight: 7
+weight: 8
 ---
 
 # BO - Modules - Module Manager : Filter modules by status

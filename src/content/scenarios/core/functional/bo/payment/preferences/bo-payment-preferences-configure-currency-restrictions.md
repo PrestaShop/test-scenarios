@@ -1,6 +1,6 @@
 ---
 title: "BO - Payment - Preferences : Configure currency restrictions"
-weight: 4
+weight: 3
 ---
 
 # BO - Payment - Preferences : Configure currency restrictions

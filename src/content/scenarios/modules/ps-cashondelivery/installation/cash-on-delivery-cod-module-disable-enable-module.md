@@ -1,6 +1,6 @@
 ---
 title: "Cash on delivery (COD) module - Disable/Enable module"
-weight: 5
+weight: 1
 ---
 
 # Cash on delivery (COD) module - Disable/Enable module

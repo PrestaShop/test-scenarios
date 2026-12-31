@@ -1,6 +1,6 @@
 ---
 title: "statsvisits - Uninstall and delete"
-weight: 3
+weight: 2
 ---
 
 # statsvisits - Uninstall and delete

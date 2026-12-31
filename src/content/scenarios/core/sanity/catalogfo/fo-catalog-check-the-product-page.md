@@ -1,6 +1,6 @@
 ---
 title: "FO - Catalog : Check the Product page"
-weight: 1
+weight: 2
 ---
 
 # FO - Catalog : Check the Product page

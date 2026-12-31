@@ -1,6 +1,6 @@
 ---
 title: "API : GET /categories"
-weight: 3
+weight: 2
 ---
 
 # API : GET /categories

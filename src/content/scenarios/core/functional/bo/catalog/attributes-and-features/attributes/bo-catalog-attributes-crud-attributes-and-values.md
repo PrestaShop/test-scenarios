@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Attributes - CRUD Attributes and Values"
-weight: 4
+weight: 7
 ---
 
 # BO - Catalog - Attributes - CRUD Attributes and Values

@@ -1,6 +1,6 @@
 ---
 title: "FO - Navigation and display : Quick view products"
-weight: 2
+weight: 4
 ---
 
 # FO - Navigation and display : Quick view products

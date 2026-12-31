@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules - CRUD - Reduction with or without taxes"
-weight: 4
+weight: 9
 ---
 
 # BO - Catalog price Rules - CRUD - Reduction with or without taxes

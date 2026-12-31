@@ -1,6 +1,6 @@
 ---
 title: "statsbestcustomers - Uninstall/Install"
-weight: 3
+weight: 1
 ---
 
 # statsbestcustomers - Uninstall/Install

@@ -1,6 +1,6 @@
 ---
 title: "productcomments - Vote for a comment"
-weight: 3
+weight: 4
 ---
 
 # productcomments - Vote for a comment

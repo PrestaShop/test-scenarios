@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Enable/Disable partner offer"
-weight: 1
+weight: 3
 ---
 
 # BO - Shop Parameters - Customer Settings : Enable/Disable partner offer

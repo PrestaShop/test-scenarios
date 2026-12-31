@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Check and edit customer block"
-weight: 13
+weight: 9
 ---
 
 # BO - Orders - View and edit order : Check and edit customer block

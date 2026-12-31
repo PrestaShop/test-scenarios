@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Theme & Logo : Enable/disable module"
-weight: 4
+weight: 3
 ---
 
 # BO - Design - Theme & Logo : Enable/disable module

@@ -1,6 +1,6 @@
 ---
 title: "CRUDStandardProductInBO"
-weight: 5
+weight: 4
 ---
 
 # CRUDStandardProductInBO

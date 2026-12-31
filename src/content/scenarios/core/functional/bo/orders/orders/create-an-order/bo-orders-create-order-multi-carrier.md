@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Create order : Multi Carrier"
-weight: 5
+weight: 3
 ---
 
 # BO - Orders - Create order : Multi Carrier

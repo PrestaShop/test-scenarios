@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Header"
-weight: 10
+weight: 21
 ---
 
 # BO - Catalog - Products : Header
