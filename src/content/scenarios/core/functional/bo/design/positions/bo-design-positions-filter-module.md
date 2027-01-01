@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Positions : Filter module"
-weight: 3
+weight: 4
 ---
 
 # BO - Design - Positions : Filter module

@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Invoices : Enable/Disable tax breakdown"
-weight: 5
+weight: 6
 ---
 
 # BO - Orders - Invoices : Enable/Disable tax breakdown

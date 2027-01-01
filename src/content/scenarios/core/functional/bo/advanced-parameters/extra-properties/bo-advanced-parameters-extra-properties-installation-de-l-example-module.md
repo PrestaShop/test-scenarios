@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Extra Properties - installation de l\'example module"
-weight: 2
+weight: 1
 ---
 
 # BO - Advanced Parameters - Extra Properties - installation de l\'example module

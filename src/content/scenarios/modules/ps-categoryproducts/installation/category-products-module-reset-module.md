@@ -1,6 +1,6 @@
 ---
 title: "Category products module - Reset module"
-weight: 4
+weight: 1
 ---
 
 # Category products module - Reset module

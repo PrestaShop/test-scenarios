@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Performance - Debug mode"
-weight: 6
+weight: 1
 ---
 
 # BO - Advanced Parameters - Performance - Debug mode

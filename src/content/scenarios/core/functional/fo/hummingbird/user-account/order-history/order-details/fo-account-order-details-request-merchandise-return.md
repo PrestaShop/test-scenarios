@@ -1,6 +1,6 @@
 ---
 title: "FO - Account - Order details : Request merchandise return"
-weight: 4
+weight: 1
 ---
 
 # FO - Account - Order details : Request merchandise return

@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Countries : Enable / Disable Countries"
-weight: 3
+weight: 2
 ---
 
 # BO - International - Countries : Enable / Disable Countries

@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - the new UI part "
-weight: 5
+weight: 3
 ---
 
 # Autoupgrade - Web Version - the new UI part 

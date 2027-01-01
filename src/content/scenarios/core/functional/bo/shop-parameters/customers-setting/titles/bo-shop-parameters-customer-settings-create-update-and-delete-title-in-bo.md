@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Customer Settings : Create, update and delete title in BO"
-weight: 1
+weight: 2
 ---
 
 # BO - Shop Parameters - Customer Settings : Create, update and delete title in BO

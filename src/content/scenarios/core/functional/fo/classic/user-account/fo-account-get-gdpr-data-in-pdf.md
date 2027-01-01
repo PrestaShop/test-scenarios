@@ -1,6 +1,6 @@
 ---
 title: "FO - Account : Get GDPR data in PDF"
-weight: 6
+weight: 2
 ---
 
 # FO - Account : Get GDPR data in PDF

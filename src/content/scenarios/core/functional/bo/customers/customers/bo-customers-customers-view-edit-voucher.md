@@ -1,6 +1,6 @@
 ---
 title: "BO - Customers - Customers : View/edit voucher"
-weight: 11
+weight: 8
 ---
 
 # BO - Customers - Customers : View/edit voucher

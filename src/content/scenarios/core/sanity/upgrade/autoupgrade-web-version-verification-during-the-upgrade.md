@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Verification during the upgrade"
-weight: 21
+weight: 8
 ---
 
 # Autoupgrade - Web Version - Verification during the upgrade

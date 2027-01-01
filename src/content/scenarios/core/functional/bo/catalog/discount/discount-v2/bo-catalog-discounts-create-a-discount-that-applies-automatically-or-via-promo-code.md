@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Create a discount that applies automatically or via promo code"
-weight: 19
+weight: 20
 ---
 
 # BO - Catalog - Discounts : Create a discount that applies automatically or via promo code

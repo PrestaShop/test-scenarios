@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages : Filter and quick edit categories table"
-weight: 2
+weight: 1
 ---
 
 # BO - Design - Pages : Filter and quick edit categories table

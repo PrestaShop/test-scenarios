@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Discounts : Trigger based on the total quantity of products in the cart"
-weight: 6
+weight: 3
 ---
 
 # BO - Catalog - Discounts : Trigger based on the total quantity of products in the cart

@@ -1,6 +1,6 @@
 ---
 title: "BO - Design - Pages : CRUD category and page"
-weight: 2
+weight: 1
 ---
 
 # BO - Design - Pages : CRUD category and page

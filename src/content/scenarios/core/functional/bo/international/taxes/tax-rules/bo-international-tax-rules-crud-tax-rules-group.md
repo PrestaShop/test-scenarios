@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Tax Rules - CRUD Tax rules group"
-weight: 4
+weight: 3
 ---
 
 # BO - International - Tax Rules - CRUD Tax rules group

@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Create/Disable/Enable and bulk delete Employees"
-weight: 2
+weight: 6
 ---
 
 # BO - Advanced Parameters - Team : Create/Disable/Enable and bulk delete Employees

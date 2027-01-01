@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Stocks : Filter stocks by status"
-weight: 6
+weight: 2
 ---
 
 # BO - Catalog - Stocks : Filter stocks by status

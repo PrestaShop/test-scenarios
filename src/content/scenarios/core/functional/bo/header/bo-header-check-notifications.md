@@ -1,6 +1,6 @@
 ---
 title: "BO - Header : Check notifications"
-weight: 4
+weight: 6
 ---
 
 # BO - Header : Check notifications

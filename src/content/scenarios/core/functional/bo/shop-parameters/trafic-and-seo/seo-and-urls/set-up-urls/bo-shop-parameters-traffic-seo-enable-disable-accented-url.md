@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Traffic & SEO : Enable/Disable accented URL"
-weight: 4
+weight: 1
 ---
 
 # BO - Shop Parameters - Traffic & SEO : Enable/Disable accented URL

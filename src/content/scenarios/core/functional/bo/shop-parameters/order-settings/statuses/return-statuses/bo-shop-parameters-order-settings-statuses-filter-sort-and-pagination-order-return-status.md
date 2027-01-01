@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Order Settings - Statuses : Filter, sort and pagination order return status"
-weight: 1
+weight: 2
 ---
 
 # BO - Shop Parameters - Order Settings - Statuses : Filter, sort and pagination order return status

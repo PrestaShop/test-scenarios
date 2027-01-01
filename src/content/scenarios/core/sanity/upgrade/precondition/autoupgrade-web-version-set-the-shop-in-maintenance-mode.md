@@ -1,6 +1,6 @@
 ---
 title: "Autoupgrade - Web Version - Set the shop in maintenance mode"
-weight: 2
+weight: 9
 ---
 
 # Autoupgrade - Web Version - Set the shop in maintenance mode

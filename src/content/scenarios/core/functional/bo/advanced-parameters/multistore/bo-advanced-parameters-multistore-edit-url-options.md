@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Multistore - Edit URL options"
-weight: 1
+weight: 2
 ---
 
 # BO - Advanced Parameters - Multistore - Edit URL options

@@ -1,6 +1,6 @@
 ---
 title: "FO - Menu and Navigation - Sort and filter : Clear filters"
-weight: 3
+weight: 1
 ---
 
 # FO - Menu and Navigation - Sort and filter : Clear filters

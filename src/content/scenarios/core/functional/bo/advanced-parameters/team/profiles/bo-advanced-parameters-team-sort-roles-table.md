@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Sort Roles table"
-weight: 2
+weight: 4
 ---
 
 # BO - Advanced Parameters - Team : Sort Roles table
