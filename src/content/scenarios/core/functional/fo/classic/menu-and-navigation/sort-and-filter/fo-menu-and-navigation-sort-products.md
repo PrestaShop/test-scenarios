@@ -1,6 +1,6 @@
 ---
 title: "FO - Menu and navigation : Sort products"
-weight: 1
+weight: 2
 ---
 
 # FO - Menu and navigation : Sort products

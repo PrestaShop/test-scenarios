@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Delivery slips : Update \'Delivery slip number\'"
-weight: 3
+weight: 2
 ---
 
 # BO - Orders - Delivery slips : Update \'Delivery slip number\'

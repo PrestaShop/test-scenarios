@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog price Rules : Bulk actions"
-weight: 8
+weight: 4
 ---
 
 # BO - Catalog price Rules : Bulk actions

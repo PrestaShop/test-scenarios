@@ -1,6 +1,6 @@
 ---
 title: "BO - Discount - Select a free gift product - Error messages"
-weight: 11
+weight: 1
 ---
 
 # BO - Discount - Select a free gift product - Error messages

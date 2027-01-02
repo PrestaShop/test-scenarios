@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button"
-weight: 13
+weight: 10
 ---
 
 # BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button

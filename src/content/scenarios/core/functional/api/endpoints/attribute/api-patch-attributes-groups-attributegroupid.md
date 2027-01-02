@@ -1,6 +1,6 @@
 ---
 title: "API : PATCH /attributes/groups/{attributeGroupId}"
-weight: 7
+weight: 6
 ---
 
 # API : PATCH /attributes/groups/{attributeGroupId}

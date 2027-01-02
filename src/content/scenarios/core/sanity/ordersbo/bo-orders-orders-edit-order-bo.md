@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Orders : Edit Order BO"
-weight: 2
+weight: 1
 ---
 
 # BO - Orders - Orders : Edit Order BO

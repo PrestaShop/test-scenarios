@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - View and edit order : Check messages block"
-weight: 11
+weight: 6
 ---
 
 # BO - Orders - View and edit order : Check messages block

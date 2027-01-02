@@ -1,6 +1,6 @@
 ---
 title: "API : PATCH /products/{productId}"
-weight: 11
+weight: 7
 ---
 
 # API : PATCH /products/{productId}

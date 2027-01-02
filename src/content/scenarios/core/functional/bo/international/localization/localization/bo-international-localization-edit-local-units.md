@@ -1,6 +1,6 @@
 ---
 title: "BO - International - Localization - Edit local units"
-weight: 7
+weight: 5
 ---
 
 # BO - International - Localization - Edit local units

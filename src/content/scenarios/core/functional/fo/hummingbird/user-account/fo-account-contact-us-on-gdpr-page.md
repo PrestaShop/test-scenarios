@@ -1,6 +1,6 @@
 ---
 title: "FO - Account : Contact us on GDPR page"
-weight: 6
+weight: 2
 ---
 
 # FO - Account : Contact us on GDPR page

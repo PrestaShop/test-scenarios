@@ -1,6 +1,6 @@
 ---
 title: "FO - Cart : Change quantity"
-weight: 2
+weight: 4
 ---
 
 # FO - Cart : Change quantity

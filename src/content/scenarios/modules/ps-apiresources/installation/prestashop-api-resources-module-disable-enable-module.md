@@ -1,6 +1,6 @@
 ---
 title: "PrestaShop API Resources module - Disable/Enable module"
-weight: 2
+weight: 1
 ---
 
 # PrestaShop API Resources module - Disable/Enable module

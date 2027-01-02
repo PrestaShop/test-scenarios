@@ -1,6 +1,6 @@
 ---
 title: "API : DELETE /products/{productId}"
-weight: 5
+weight: 11
 ---
 
 # API : DELETE /products/{productId}

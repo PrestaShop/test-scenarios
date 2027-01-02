@@ -1,6 +1,6 @@
 ---
 title: "Official GDPR module - Uninstall/Install module"
-weight: 5
+weight: 1
 ---
 
 # Official GDPR module - Uninstall/Install module

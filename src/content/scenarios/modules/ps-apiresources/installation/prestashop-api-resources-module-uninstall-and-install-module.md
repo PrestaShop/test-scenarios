@@ -1,6 +1,6 @@
 ---
 title: "PrestaShop API Resources module - Uninstall and install module"
-weight: 1
+weight: 2
 ---
 
 # PrestaShop API Resources module - Uninstall and install module

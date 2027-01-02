@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings : Display available quantities on the product page"
-weight: 3
+weight: 6
 ---
 
 # BO - Shop Parameters - Product Settings : Display available quantities on the product page

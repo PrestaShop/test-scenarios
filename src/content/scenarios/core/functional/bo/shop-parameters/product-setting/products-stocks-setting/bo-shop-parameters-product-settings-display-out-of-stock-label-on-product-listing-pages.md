@@ -1,6 +1,6 @@
 ---
 title: "BO - Shop Parameters - Product Settings - Display out-of-stock label on product listing pages"
-weight: 8
+weight: 1
 ---
 
 # BO - Shop Parameters - Product Settings - Display out-of-stock label on product listing pages

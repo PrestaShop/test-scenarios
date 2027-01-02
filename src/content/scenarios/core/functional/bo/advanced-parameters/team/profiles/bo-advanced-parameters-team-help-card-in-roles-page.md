@@ -1,6 +1,6 @@
 ---
 title: "BO - Advanced Parameters - Team : Help card in Roles page"
-weight: 3
+weight: 5
 ---
 
 # BO - Advanced Parameters - Team : Help card in Roles page

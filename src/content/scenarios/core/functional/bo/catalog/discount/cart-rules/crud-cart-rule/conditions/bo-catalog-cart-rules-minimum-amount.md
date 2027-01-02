@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Cart rules : Minimum amount"
-weight: 2
+weight: 10
 ---
 
 # BO - Catalog - Cart rules : Minimum amount

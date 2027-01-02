@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Products : Combination tab"
-weight: 17
+weight: 8
 ---
 
 # BO - Catalog - Products : Combination tab

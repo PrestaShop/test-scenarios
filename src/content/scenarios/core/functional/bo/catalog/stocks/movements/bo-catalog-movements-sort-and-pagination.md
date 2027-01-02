@@ -1,6 +1,6 @@
 ---
 title: "BO - Catalog - Movements : Sort and pagination"
-weight: 2
+weight: 1
 ---
 
 # BO - Catalog - Movements : Sort and pagination

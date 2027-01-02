@@ -1,6 +1,6 @@
 ---
 title: "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS"
-weight: 1
+weight: 2
 ---
 
 # BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS

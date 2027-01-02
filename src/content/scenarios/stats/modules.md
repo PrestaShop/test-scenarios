@@ -13,7 +13,16 @@ disableToc: true
 | Modules > ps_themecusto > Installation | 5 | - | - | - | - | 1 | - | 4 | - | 
 | Modules > ps_banner > Installation | 3 | - | - | - | - | 3 | - | - | - | 
 | Modules > ps_banner > Configuration | 1 | - | - | - | - | - | - | - | - | 
+| Modules > ps_customersignin > Installation | 3 | - | - | - | - | 3 | - | - | - | 
 | Modules > ps_customersignin > FO | 4 | - | - | - | - | - | - | - | - | 
+| Modules > dashtrends | 2 | - | - | - | - | - | - | - | - | 
+| Modules > blockreassurance > Installation | 3 | - | - | - | - | 3 | - | - | - | 
+| Modules > blockreassurance > Contenu | 5 | - | - | - | - | - | - | - | - | 
+| Modules > blockreassurance > Apparence | 1 | - | - | - | - | - | - | - | - | 
+| Modules > blockreassurance > Affichage > Paramètres généraux | 2 | - | - | - | - | - | - | - | - | 
+| Modules > blockreassurance > Affichage > Pages de commande | 1 | - | - | - | - | - | - | - | - | 
+| Modules > blockreassurance > Affichage > Pages produits | 1 | - | - | - | - | - | - | - | - | 
+| Modules > blockwishlist > Installation | 6 | - | - | - | - | 3 | - | 2 | 1 | 
 | Modules > blockwishlist > Configuration | 4 | - | - | - | - | 1 | - | 2 | 1 | 
 | Modules > blockwishlist > Front Office > Lists | 6 | - | - | - | - | 2 | - | 1 | 3 | 
 | Modules > blockwishlist > Front Office > Products | 6 | - | - | - | - | 2 | - | 1 | 3 | 
@@ -85,5 +94,5 @@ disableToc: true
 | Modules > ps_mainmenu > configuration | 2 | - | - | - | - | 2 | - | - | - | 
 | Modules > ps_supplierlist > configure | 1 | - | - | - | - | - | - | 1 | - | 
 | Modules > ps_apiresources > Installation | 2 | - | - | - | - | - | - | 2 | - | 
-| **Total** | **278** | **0** | **0** | **8** | **0** | **97** | **0** | **56** | **32** | 
-| **Total** |  | **0%** | **0%** | **2.88%** | **0%** | **34.89%** | **0%** | **20.14%** | **0%** | 
+| **Total** | **302** | **0** | **0** | **8** | **0** | **106** | **0** | **58** | **33** | 
+| **Total** |  | **0%** | **0%** | **2.65%** | **0%** | **35.10%** | **0%** | **19.21%** | **0%** | 

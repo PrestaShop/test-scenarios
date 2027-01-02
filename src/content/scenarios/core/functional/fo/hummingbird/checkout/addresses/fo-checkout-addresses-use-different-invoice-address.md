@@ -1,6 +1,6 @@
 ---
 title: "FO - Checkout - Addresses: Use different invoice address"
-weight: 2
+weight: 5
 ---
 
 # FO - Checkout - Addresses: Use different invoice address

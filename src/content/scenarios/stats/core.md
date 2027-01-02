@@ -58,7 +58,11 @@ disableToc: true
 | Core > Functional > BO > Catalog > Stocks | 8 | - | - | - | - | 2 | - | 6 | - | 
 | Core > Functional > BO > Catalog > Stocks > Movements | 2 | - | - | - | - | - | - | 2 | - | 
 | Core > Functional > BO > Catalog > ProductsV2 | 22 | - | - | - | - | 1 | - | 20 | 1 | 
+| Core > Functional > BO > Catalog > Attributes And Features > Attributes | 7 | - | - | - | - | 3 | - | 4 | - | 
 | Core > Functional > BO > Catalog > Attributes And Features > Features | 8 | - | - | - | - | 1 | - | 7 | - | 
+| Core > Functional > BO > Catalog > Brands and Suppliers > Brands | 7 | - | - | - | - | 1 | - | 6 | - | 
+| Core > Functional > BO > Catalog > Brands and Suppliers > Suppliers | 4 | - | - | - | - | - | - | 4 | - | 
+| Core > Functional > BO > Catalog > Discount > Cart rules | 4 | - | - | - | - | - | - | 3 | 1 | 
 | Core > Functional > BO > Catalog > Discount > Cart rules > CRUD Cart rule > Informations | 4 | - | - | - | - | - | - | 4 | - | 
 | Core > Functional > BO > Catalog > Discount > Cart rules > CRUD Cart rule > Conditions | 11 | - | - | - | - | - | - | 10 | - | 
 | Core > Functional > BO > Catalog > Discount > Cart rules > CRUD Cart rule > Actions | 11 | - | - | - | - | - | - | 11 | - | 
@@ -76,12 +80,15 @@ disableToc: true
 | Core > Functional > BO > Design > Pages > Categories | 2 | - | - | - | - | - | - | 2 | - | 
 | Core > Functional > BO > Design > Positions | 7 | - | - | - | - | 4 | - | 3 | - | 
 | Core > Functional > BO > Design > Image Settings | 14 | - | - | 1 | - | 1 | - | 11 | - | 
+| Core > Functional > BO > Design > Link list | 3 | - | - | - | - | 1 | - | 2 | - | 
 | Core > Functional > BO > Design > Theme & Logo > Theme & Logo | 6 | - | - | - | - | 2 | - | 2 | 1 | 
 | Core > Functional > BO > Design > Theme & Logo > Page Configuration | 5 | - | - | - | - | 1 | - | 4 | - | 
 | Core > Functional > BO > Design > Theme & Logo > Advanced Customization | 3 | - | - | - | - | - | 3 | - | - | 
 | Core > Functional > BO > Shipping > Carriers | 8 | - | - | - | - | - | - | 8 | - | 
 | Core > Functional > BO > Shipping > Preferences | 3 | - | - | - | - | - | - | 3 | - | 
 | Core > Functional > BO > Payment > Preferences | 4 | - | - | - | - | - | - | 4 | - | 
+| Core > Functional > BO > Payment > Payment methods | 1 | - | - | - | - | - | - | 1 | - | 
+| Core > Functional > BO > International > Translations | 5 | - | - | - | - | 1 | - | - | - | 
 | Core > Functional > BO > International > Localization > Localization | 8 | - | - | - | - | 2 | - | 6 | - | 
 | Core > Functional > BO > International > Localization > Languages | 6 | - | - | - | - | 2 | - | 4 | - | 
 | Core > Functional > BO > International > Localization > Currencies | 6 | - | - | - | - | 1 | 1 | 4 | - | 
@@ -195,5 +202,6 @@ disableToc: true
 | Core > Orders Campaign > Create order FO | 6 | - | - | - | - | - | - | - | - | 
 | Core > Audit > BO | 14 | - | - | - | - | - | - | 14 | - | 
 | Core > Audit > FO > classic | 3 | - | - | - | - | - | - | 3 | - | 
-| **Total** | **983** | **0** | **0** | **9** | **1** | **67** | **19** | **659** | **37** | 
-| **Total** |  | **0%** | **0%** | **0.92%** | **0.10%** | **6.82%** | **1.93%** | **67.04%** | **0%** | 
+| Core > Audit > FO > hummingbird | 3 | - | - | - | - | - | - | 3 | - | 
+| **Total** | **1017** | **0** | **0** | **9** | **1** | **73** | **19** | **682** | **38** | 
+| **Total** |  | **0%** | **0%** | **0.88%** | **0.10%** | **7.18%** | **1.87%** | **67.06%** | **0%** | 

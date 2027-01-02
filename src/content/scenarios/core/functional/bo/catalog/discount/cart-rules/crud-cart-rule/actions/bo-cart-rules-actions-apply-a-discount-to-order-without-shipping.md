@@ -1,6 +1,6 @@
 ---
 title: "BO - Cart rules - Actions : Apply a discount to Order (without shipping)"
-weight: 2
+weight: 4
 ---
 
 # BO - Cart rules - Actions : Apply a discount to Order (without shipping)

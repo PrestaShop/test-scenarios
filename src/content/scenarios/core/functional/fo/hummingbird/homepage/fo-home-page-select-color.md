@@ -1,6 +1,6 @@
 ---
 title: "FO - Home Page : Select color"
-weight: 4
+weight: 1
 ---
 
 # FO - Home Page : Select color

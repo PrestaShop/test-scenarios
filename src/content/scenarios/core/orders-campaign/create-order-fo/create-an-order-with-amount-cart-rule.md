@@ -1,6 +1,6 @@
 ---
 title: "Create an order with amount cart rule"
-weight: 1
+weight: 5
 ---
 
 # Create an order with amount cart rule

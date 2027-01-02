@@ -1,6 +1,6 @@
 ---
 title: "FO - Navigation and display : Display tags"
-weight: 2
+weight: 1
 ---
 
 # FO - Navigation and display : Display tags

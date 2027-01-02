@@ -1,6 +1,6 @@
 ---
 title: "Trigger based on an attribute"
-weight: 12
+weight: 6
 ---
 
 # Trigger based on an attribute

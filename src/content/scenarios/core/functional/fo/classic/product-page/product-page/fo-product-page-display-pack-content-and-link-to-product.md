@@ -1,6 +1,6 @@
 ---
 title: "FO - Product Page : Display pack content and link to product"
-weight: 3
+weight: 1
 ---
 
 # FO - Product Page : Display pack content and link to product

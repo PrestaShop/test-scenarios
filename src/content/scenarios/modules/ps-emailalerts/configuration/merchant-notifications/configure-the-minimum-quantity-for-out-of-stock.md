@@ -1,6 +1,6 @@
 ---
 title: "Configure the minimum quantity for out of stock"
-weight: 6
+weight: 10
 ---
 
 # Configure the minimum quantity for out of stock

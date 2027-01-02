@@ -1,6 +1,6 @@
 ---
 title: "BO - Header : View My Shop"
-weight: 5
+weight: 6
 ---
 
 # BO - Header : View My Shop
